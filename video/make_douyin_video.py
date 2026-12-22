@@ -279,24 +279,24 @@ def build_base_frame(scene: Scene, fonts: dict) -> Image.Image:
 
     # Visual Area (y: 392..1310)
     if scene.layout == "single":
-        fit_paste_image(canvas, scene.image_paths[0], (left_x, 420, right_x, 1265), radius=30, pad=16, border_color=ac)
+        fit_paste_image(canvas, scene.image_paths[0], (left_x, 510, right_x, 1120), radius=30, pad=14, border_color=ac)
         # Small key-highlight tags below image for scene 1 & 8
         draw = ImageDraw.Draw(canvas)
         if scene.idx == 1:
             tags = [("6 阶科学路径", (20, 184, 166)), ("30 幅高清图示", (37, 99, 235)), ("小/初/高分级", (249, 115, 22))]
             tx = 82
             for label, col in tags:
-                draw.rounded_rectangle((tx, 1286, tx + 266, 1344), radius=29, fill=(255, 255, 255), outline=col, width=3)
+                draw.rounded_rectangle((tx, 1168, tx + 266, 1232), radius=32, fill=(255, 255, 255), outline=col, width=3)
                 tb = draw.textbbox((0, 0), label, font=fonts["tag"])
-                draw.text((tx + (266 - (tb[2] - tb[0])) / 2, 1298), label, font=fonts["tag"], fill=col)
+                draw.text((tx + (266 - (tb[2] - tb[0])) / 2, 1183), label, font=fonts["tag"], fill=col)
                 tx += 296
         elif scene.idx == 8:
             tags = [("可打印 PDF", (37, 99, 235)), ("互动网页版", (20, 184, 166)), ("公约+自评表", (202, 138, 4))]
             tx = 82
             for label, col in tags:
-                draw.rounded_rectangle((tx, 1286, tx + 266, 1344), radius=29, fill=(255, 255, 255), outline=col, width=3)
+                draw.rounded_rectangle((tx, 1168, tx + 266, 1232), radius=32, fill=(255, 255, 255), outline=col, width=3)
                 tb = draw.textbbox((0, 0), label, font=fonts["tag"])
-                draw.text((tx + (266 - (tb[2] - tb[0])) / 2, 1298), label, font=fonts["tag"], fill=col)
+                draw.text((tx + (266 - (tb[2] - tb[0])) / 2, 1183), label, font=fonts["tag"], fill=col)
                 tx += 296
 
     elif scene.layout == "stack2":
