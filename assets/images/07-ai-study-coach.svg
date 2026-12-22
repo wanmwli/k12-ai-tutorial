@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <radialGradient id="bulbAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FACC15" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="robotBlue8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="sh8" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E3A8A" flood-opacity="0.11"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg8)"/>
+
+  <!-- Warm Study Room Backdrop -->
+  <rect x="64" y="64" width="230" height="270" rx="18" fill="#E0F2FE" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M74,262 Q145,215 215,245 Q265,220 284,258 L284,324 L74,324 Z" fill="#86EFAC" opacity="0.72"/>
+  <circle cx="132" cy="138" r="28" fill="#FDE047" opacity="0.88"/>
+  <!-- Cute potted plant on windowsill -->
+  <rect x="218" y="294" width="46" height="40" rx="8" fill="#F97316" stroke="#7C2D12" stroke-width="2.6"/>
+  <path d="M241,294 C216,262 214,234 241,226 C268,234 266,262 241,294 Z" fill="#14B8A6" stroke="#0F766E" stroke-width="2.6"/>
+
+  <!-- Bookshelf corner right -->
+  <rect x="942" y="130" width="194" height="16" rx="6" fill="#FDBA74" stroke="#9A3412" stroke-width="2.6"/>
+  <rect x="960" y="68" width="26" height="62" rx="4" fill="#2563EB" stroke="#1E3A8A" stroke-width="2.2"/>
+  <rect x="990" y="78" width="24" height="52" rx="4" fill="#14B8A6" stroke="#0F766E" stroke-width="2.2"/>
+  <rect x="1018" y="64" width="28" height="66" rx="4" fill="#F97316" stroke="#9A3412" stroke-width="2.2"/>
+  <rect x="1052" y="84" width="22" height="46" rx="4" fill="#FACC15" stroke="#A16207" stroke-width="2.2"/>
+
+  <!-- Glowing Lightbulb Moment above Student's Head! -->
+  <circle cx="445" cy="146" r="108" fill="url(#bulbAura)"/>
+  <g filter="url(#sh8)" transform="translate(445,142)">
+    <!-- Rays -->
+    <g stroke="#EAB308" stroke-width="6" stroke-linecap="round">
+      <line x1="0" y1="-82" x2="0" y2="-64"/>
+      <line x1="-58" y1="-58" x2="-44" y2="-44"/>
+      <line x1="58" y1="-58" x2="44" y2="-44"/>
+      <line x1="-80" y1="-4" x2="-62" y2="-4"/>
+      <line x1="80" y1="-4" x2="62" y2="-4"/>
+    </g>
+    <path d="M-38,-8 A38,38 0 1,1 38,-8 C38,14 22,22 20,38 L-20,38 C-22,22 -38,14 -38,-8 Z"
+          fill="#FEF08A" stroke="#CA8A04" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-12,38 L-10,10 Q0,-4 10,10 L12,38" fill="none" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="-18" y="38" width="36" height="12" rx="4" fill="#94A3B8" stroke="#334155" stroke-width="3"/>
+    <rect x="-14" y="50" width="28" height="10" rx="5" fill="#64748B" stroke="#334155" stroke-width="2.6"/>
+  </g>
+
+  <!-- Study Desk Surface -->
+  <g filter="url(#sh8)">
+    <rect x="78" y="476" width="1044" height="156" rx="22" fill="#FDBA74" stroke="#9A3412" stroke-width="4"/>
+    <rect x="78" y="502" width="1044" height="130" rx="16" fill="#FDE68A" stroke="#9A3412" stroke-width="3"/>
+  </g>
+
+  <!-- Open Math Grid Notebook on Desk (Geometry triangle & coordinate plane) -->
+  <g filter="url(#sh8)" transform="translate(455,542)">
+    <!-- Left Page -->
+    <path d="M-196,-54 L0,-44 L0,62 L-196,52 Z" fill="#FFFFFF" stroke="#334155" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Right Page -->
+    <path d="M0,-44 L196,-54 L196,52 L0,62 Z" fill="#F8FAFC" stroke="#334155" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Left page: Grid & Right Triangle -->
+    <g stroke="#CBD5E1" stroke-width="1.2">
+      <line x1="-168" y1="-34" x2="-168" y2="38"/><line x1="-128" y1="-32" x2="-128" y2="40"/>
+      <line x1="-88" y1="-30" x2="-88" y2="42"/><line x1="-48" y1="-28" x2="-48" y2="44"/>
+      <line x1="-182" y1="-12" x2="-18" y2="-4"/><line x1="-182" y1="18" x2="-18" y2="26"/>
+    </g>
+    <polygon points="-152,32 -52,36 -152,-26" fill="#DBEAFE" stroke="#2563EB" stroke-width="3.4" stroke-linejoin="round"/>
+    <rect x="-152" y="18" width="14" height="14" fill="none" stroke="#2563EB" stroke-width="2.4"/>
+    <!-- Right page: Coordinate axes & rising curve -->
+    <line x1="36" y1="36" x2="170" y2="30" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+    <line x1="60" y1="48" x2="60" y2="-32" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+    <path d="M40,26 Q106,22 152,-28" fill="none" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="106" cy="10" r="5" fill="#14B8A6"/>
+    <circle cx="136" cy="-12" r="5" fill="#14B8A6"/>
+  </g>
+
+  <!-- Focused Student Writing with Own Pencil -->
+  <g filter="url(#sh8)" transform="translate(445,392)">
+    <!-- Back torso -->
+    <rect x="-78" y="-36" width="156" height="144" rx="46" fill="#2563EB" stroke="#1E3A8A" stroke-width="3.8"/>
+    <path d="M-24,-34 L0,20 L24,-34 Z" fill="#FFFDF7"/>
+    <!-- Left arm steadying notebook -->
+    <path d="M-66,24 Q-108,82 -86,120" fill="none" stroke="#1E3A8A" stroke-width="26" stroke-linecap="round"/>
+    <path d="M-66,24 Q-108,82 -86,120" fill="none" stroke="#2563EB" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="-82" cy="122" r="15" fill="#FCD9B6" stroke="#7C2D12" stroke-width="2.8"/>
+    <!-- Right arm holding yellow pencil -->
+    <path d="M68,26 Q98,84 48,118" fill="none" stroke="#1E3A8A" stroke-width="26" stroke-linecap="round"/>
+    <path d="M68,26 Q98,84 48,118" fill="none" stroke="#2563EB" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="44" cy="118" r="15" fill="#FCD9B6" stroke="#7C2D12" stroke-width="2.8"/>
+    <!-- Yellow pencil actively held by student -->
+    <g transform="translate(26,120) rotate(148)">
+      <rect x="-64" y="-7" width="66" height="14" rx="3" fill="#FACC15" stroke="#854D0E" stroke-width="2.4"/>
+      <polygon points="2,-7 18,0 2,7" fill="#FDE68A" stroke="#854D0E" stroke-width="2.2" stroke-linejoin="round"/>
+      <polygon points="13,-2.5 19,0 13,2.5" fill="#1E293B"/>
+      <rect x="-74" y="-7" width="12" height="14" rx="3" fill="#FB7185" stroke="#854D0E" stroke-width="2.2"/>
+    </g>
+    <!-- Head gently tilted toward notebook with smile -->
+    <g transform="translate(0,-92) rotate(4)">
+      <circle cx="0" cy="0" r="64" fill="#FCD9B6" stroke="#7C2D12" stroke-width="3.6"/>
+      <path d="M-64,-12 C-66,-82 66,-82 64,-12 C46,-32 22,-42 -2,-36 C-26,-42 -50,-32 -64,-12 Z" fill="#1E293B"/>
+      <!-- Focused happy eyes looking down-right slightly -->
+      <circle cx="-18" cy="4" r="5.5" fill="#0F172A"/>
+      <circle cx="22" cy="4" r="5.5" fill="#0F172A"/>
+      <circle cx="-16" cy="2" r="1.8" fill="#FFFFFF"/>
+      <circle cx="24" cy="2" r="1.8" fill="#FFFFFF"/>
+      <circle cx="-32" cy="18" r="8" fill="#FB7185" opacity="0.4"/>
+      <circle cx="34" cy="18" r="8" fill="#FB7185" opacity="0.4"/>
+      <path d="M-10,24 Q2,36 16,24" fill="none" stroke="#7C2D12" stroke-width="3.6" stroke-linecap="round"/>
+      <!-- Round glasses -->
+      <circle cx="-18" cy="4" r="17" fill="none" stroke="#334155" stroke-width="3"/>
+      <circle cx="22" cy="4" r="17" fill="none" stroke="#334155" stroke-width="3"/>
+      <line x1="-1" y1="4" x2="5" y2="4" stroke="#334155" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- Original Cute Robot Coach holding ONLY a wooden signpost/hint card (NOT touching pencil!) -->
+  <g filter="url(#sh8)" transform="translate(880,352)">
+    <!-- Hover flame -->
+    <ellipse cx="0" cy="148" rx="34" ry="12" fill="#F97316" opacity="0.28"/>
+    <path d="M-16,124 Q0,154 16,124 Z" fill="#FACC15"/>
+    <!-- Wooden Signpost Hint Card held in robot's left hand pointing toward student's notebook -->
+    <g transform="translate(-168,28) rotate(-8)">
+      <rect x="-6" y="-20" width="12" height="118" rx="6" fill="#B45309" stroke="#78350F" stroke-width="3"/>
+      <path d="M-86,-42 L56,-42 L84,-10 L56,22 L-86,22 Z" fill="#14B8A6" stroke="#0F766E" stroke-width="3.6" stroke-linejoin="round"/>
+      <!-- Crisp directional chevron/arrow hint icon (no text) -->
+      <path d="M-54,-10 L36,-10 M12,-28 L38,-10 L12,8" fill="none" stroke="#FFFDF7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="-64" cy="-10" r="8" fill="#FACC15"/>
+    </g>
+    <!-- Body -->
+    <rect x="-54" y="34" width="108" height="94" rx="40" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="4"/>
+    <rect x="-28" y="60" width="56" height="32" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.6"/>
+    <circle cx="-10" cy="76" r="5" fill="#14B8A6"/>
+    <circle cx="10" cy="76" r="5" fill="#FACC15"/>
+    <!-- Left arm holding signpost handle -->
+    <path d="M-54,64 Q-108,78 -154,66" fill="none" stroke="#1E3A8A" stroke-width="20" stroke-linecap="round"/>
+    <path d="M-54,64 Q-108,78 -154,66" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+    <!-- Right arm politely tucked back behind body -->
+    <path d="M54,62 Q78,84 62,102" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linecap="round"/>
+    <path d="M54,62 Q78,84 62,102" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <!-- Antennas -->
+    <line x1="-40" y1="-82" x2="-48" y2="-108" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-50" cy="-114" r="9" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/>
+    <line x1="40" y1="-82" x2="48" y2="-108" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="50" cy="-114" r="9" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/>
+    <!-- Ears -->
+    <rect x="-90" y="-50" width="24" height="54" rx="12" fill="url(#robotBlue8)" stroke="#1E3A8A" stroke-width="3.2"/>
+    <rect x="66" y="-50" width="24" height="54" rx="12" fill="url(#robotBlue8)" stroke="#1E3A8A" stroke-width="3.2"/>
+    <!-- Head -->
+    <rect x="-76" y="-92" width="152" height="128" rx="54" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="4"/>
+    <path d="M-58,-58 C-44,-92 44,-92 58,-58 C30,-70 -30,-70 -58,-58 Z" fill="#2563EB"/>
+    <rect x="-56" y="-60" width="112" height="76" rx="30" fill="#0F172A"/>
+    <path d="M-34,-24 Q-20,-40 -6,-24" fill="none" stroke="#38BDF8" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M6,-24 Q20,-40 34,-24" fill="none" stroke="#38BDF8" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M-14,-4 Q0,9 14,-4" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F6F9FF"/>
+    </linearGradient>
+    <linearGradient id="glassBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#DBEAFE" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#CCFBF1" stop-opacity="0.80"/>
+    </linearGradient>
+    <linearGradient id="robotBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="basketCat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="basketDog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <filter id="softSh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1E3A8A" flood-opacity="0.10"/>
+    </filter>
+    <!-- Cute Cat Icon -->
+    <g id="catIcon">
+      <circle cx="0" cy="4" r="21" fill="#FDBA74" stroke="#334155" stroke-width="2.4"/>
+      <polygon points="-18,-6 -16,-24 -2,-13" fill="#F97316" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+      <polygon points="18,-6 16,-24 2,-13" fill="#F97316" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+      <circle cx="-7" cy="2" r="2.8" fill="#1E293B"/>
+      <circle cx="7" cy="2" r="2.8" fill="#1E293B"/>
+      <polygon points="-3,7 3,7 0,10.5" fill="#BE123C"/>
+      <path d="M-4,12 Q0,16 4,12" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-12,7 L-23,5 M-12,11 L-22,12 M12,7 L23,5 M12,11 L22,12" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <!-- Cute Gray Cat -->
+    <g id="catGrayIcon">
+      <circle cx="0" cy="4" r="21" fill="#CBD5E1" stroke="#334155" stroke-width="2.4"/>
+      <polygon points="-18,-6 -16,-24 -2,-13" fill="#94A3B8" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+      <polygon points="18,-6 16,-24 2,-13" fill="#94A3B8" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M-9,2 Q-6,-2 -3,2 M3,2 Q6,-2 9,2" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+      <polygon points="-3,7 3,7 0,10.5" fill="#F43F5E"/>
+      <path d="M-12,8 L-23,6 M12,8 L23,6" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <!-- Cute Dog Icon -->
+    <g id="dogIcon">
+      <ellipse cx="-18" cy="4" rx="8" ry="15" transform="rotate(-12 -18 4)" fill="#B45309" stroke="#334155" stroke-width="2.3"/>
+      <ellipse cx="18" cy="4" rx="8" ry="15" transform="rotate(12 18 4)" fill="#B45309" stroke="#334155" stroke-width="2.3"/>
+      <circle cx="0" cy="3" r="20" fill="#FDE68A" stroke="#334155" stroke-width="2.4"/>
+      <ellipse cx="0" cy="11" rx="9" ry="7" fill="#FFFDF7" stroke="#334155" stroke-width="1.8"/>
+      <circle cx="-7" cy="0" r="2.8" fill="#1E293B"/>
+      <circle cx="7" cy="0" r="2.8" fill="#1E293B"/>
+      <ellipse cx="0" cy="9" rx="4.2" ry="3" fill="#1E293B"/>
+      <path d="M0,12 L0,15 M-3.5,14.5 Q0,17.5 3.5,14.5" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <!-- Cute Blue-Collar Dog -->
+    <g id="dogWhiteIcon">
+      <ellipse cx="-17" cy="3" rx="8" ry="14" transform="rotate(-18 -17 3)" fill="#64748B" stroke="#334155" stroke-width="2.3"/>
+      <ellipse cx="17" cy="3" rx="8" ry="14" transform="rotate(18 17 3)" fill="#64748B" stroke="#334155" stroke-width="2.3"/>
+      <circle cx="0" cy="3" r="20" fill="#F8FAFC" stroke="#334155" stroke-width="2.4"/>
+      <circle cx="8" cy="-2" r="7" fill="#CBD5E1"/>
+      <circle cx="-7" cy="0" r="2.8" fill="#1E293B"/>
+      <circle cx="7" cy="0" r="2.8" fill="#1E293B"/>
+      <ellipse cx="0" cy="8.5" rx="4.5" ry="3.2" fill="#0F172A"/>
+      <path d="M-2,13 Q0,18 3,13" fill="#FB7185" stroke="#334155" stroke-width="1.6"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg3)"/>
+  <!-- Soft decorative clouds & blobs -->
+  <ellipse cx="210" cy="140" rx="150" ry="70" fill="#FEF3C7" opacity="0.45"/>
+  <ellipse cx="980" cy="150" rx="170" ry="75" fill="#CCFBF1" opacity="0.45"/>
+  <ellipse cx="600" cy="605" rx="490" ry="36" fill="#E2E8F0" opacity="0.48"/>
+  <!-- Sparkles -->
+  <g fill="#FACC15">
+    <path d="M355,115 l5,12 l12,5 l-12,5 l-5,12 l-5,-12 l-12,-5 l12,-5 z"/>
+    <path d="M845,108 l4,9 l9,4 l-9,4 l-4,9 l-4,-9 l-9,-4 l9,-4 z" fill="#14B8A6"/>
+    <path d="M905,270 l4,10 l10,4 l-10,4 l-4,10 l-4,-10 l-10,-4 l10,-4 z" fill="#F97316"/>
+    <path d="M265,495 l3.5,8.5 l8.5,3.5 l-8.5,3.5 l-3.5,8.5 l-3.5,-8.5 l-8.5,-3.5 l8.5,-3.5 z" fill="#2563EB"/>
+  </g>
+
+  <!-- Curved input flow stream -->
+  <path d="M120,230 C235,230 285,305 425,318" fill="none" stroke="#93C5FD" stroke-width="58" stroke-linecap="round" opacity="0.32"/>
+  <path d="M120,390 C235,390 285,355 425,340" fill="none" stroke="#FDBA74" stroke-width="50" stroke-linecap="round" opacity="0.28"/>
+  <!-- Dashed flow arrows left -->
+  <path d="M135,260 C230,260 280,315 395,326" fill="none" stroke="#2563EB" stroke-width="3.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <polygon points="402,327 386,317 388,336" fill="#2563EB"/>
+  <path d="M140,425 C235,425 280,375 395,352" fill="none" stroke="#F97316" stroke-width="3.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <polygon points="402,350 385,344 389,362" fill="#F97316"/>
+
+  <!-- Left Input Cards Stack -->
+  <g filter="url(#softSh)">
+    <g transform="translate(115,175) rotate(-10)">
+      <rect x="-46" y="-52" width="92" height="104" rx="16" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+      <use href="#catIcon" transform="translate(0,-6) scale(0.95)"/>
+      <rect x="-24" y="29" width="48" height="10" rx="5" fill="#FED7AA"/>
+    </g>
+    <g transform="translate(225,215) rotate(8)">
+      <rect x="-44" y="-50" width="88" height="100" rx="16" fill="#FFFFFF" stroke="#14B8A6" stroke-width="3"/>
+      <use href="#dogIcon" transform="translate(0,-6) scale(0.92)"/>
+      <rect x="-22" y="27" width="44" height="10" rx="5" fill="#99F6E4"/>
+    </g>
+    <g transform="translate(135,345) rotate(6)">
+      <rect x="-46" y="-52" width="92" height="104" rx="16" fill="#FFFFFF" stroke="#14B8A6" stroke-width="3"/>
+      <use href="#dogWhiteIcon" transform="translate(0,-6) scale(0.94)"/>
+      <rect x="-24" y="29" width="48" height="10" rx="5" fill="#CCFBF1"/>
+    </g>
+    <g transform="translate(250,382) rotate(-7)">
+      <rect x="-44" y="-50" width="88" height="100" rx="16" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+      <use href="#catGrayIcon" transform="translate(0,-6) scale(0.92)"/>
+      <rect x="-22" y="27" width="44" height="10" rx="5" fill="#FFEDD5"/>
+    </g>
+    <g transform="translate(185,500) rotate(-3)">
+      <rect x="-42" y="-47" width="84" height="94" rx="15" fill="#FFFFFF" stroke="#F97316" stroke-width="2.8"/>
+      <use href="#catIcon" transform="translate(0,-5) scale(0.86)"/>
+      <rect x="-20" y="26" width="40" height="9" rx="4.5" fill="#FED7AA"/>
+    </g>
+  </g>
+
+  <!-- Central Transparent Glass Helper Robot -->
+  <!-- Funnel left -->
+  <polygon points="392,265 456,302 456,396 392,434" fill="#BFDBFE" stroke="#1E3A8A" stroke-width="3" stroke-linejoin="round" opacity="0.88"/>
+  <ellipse cx="392" cy="349.5" rx="15" ry="85" fill="#93C5FD" stroke="#1E3A8A" stroke-width="3"/>
+
+  <!-- Output Chutes right -->
+  <path d="M742,320 C815,310 835,245 925,240" fill="none" stroke="#F97316" stroke-width="26" stroke-linecap="round" opacity="0.22"/>
+  <path d="M742,380 C815,390 835,475 925,480" fill="none" stroke="#14B8A6" stroke-width="26" stroke-linecap="round" opacity="0.22"/>
+  <path d="M744,316 C815,306 838,242 908,240" fill="none" stroke="#F97316" stroke-width="3.5" stroke-dasharray="10 9" stroke-linecap="round"/>
+  <polygon points="916,240 899,231 900,250" fill="#F97316"/>
+  <path d="M744,384 C815,394 838,476 908,480" fill="none" stroke="#0D9488" stroke-width="3.5" stroke-dasharray="10 9" stroke-linecap="round"/>
+  <polygon points="916,480 899,470 899,489" fill="#0D9488"/>
+
+  <!-- Hover glow under robot -->
+  <ellipse cx="600" cy="542" rx="76" ry="18" fill="#F97316" opacity="0.22"/>
+  <ellipse cx="600" cy="536" rx="46" ry="10" fill="#FACC15" opacity="0.5"/>
+
+  <g filter="url(#softSh)">
+    <!-- Robot Arms -->
+    <rect x="434" y="344" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+    <rect x="728" y="344" width="38" height="22" rx="11" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+
+    <!-- Transparent Glass Torso -->
+    <rect x="458" y="246" width="284" height="266" rx="68" fill="url(#glassBody)" stroke="#1E3A8A" stroke-width="4"/>
+    <!-- Glass reflection sheen -->
+    <path d="M492,286 Q478,340 486,422" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.72"/>
+    <circle cx="502" cy="272" r="5" fill="#FFFFFF" opacity="0.85"/>
+
+    <!-- Neural Network Inside Glass Torso -->
+    <g stroke-width="3" opacity="0.86">
+      <line x1="518" y1="305" x2="600" y2="290" stroke="#2563EB"/>
+      <line x1="518" y1="305" x2="600" y2="352" stroke="#14B8A6"/>
+      <line x1="518" y1="365" x2="600" y2="290" stroke="#F97316"/>
+      <line x1="518" y1="365" x2="600" y2="352" stroke="#2563EB"/>
+      <line x1="518" y1="365" x2="600" y2="412" stroke="#FACC15"/>
+      <line x1="518" y1="425" x2="600" y2="352" stroke="#14B8A6"/>
+      <line x1="518" y1="425" x2="600" y2="412" stroke="#2563EB"/>
+
+      <line x1="600" y1="290" x2="682" y2="322" stroke="#F97316"/>
+      <line x1="600" y1="352" x2="682" y2="322" stroke="#2563EB"/>
+      <line x1="600" y1="352" x2="682" y2="394" stroke="#14B8A6"/>
+      <line x1="600" y1="412" x2="682" y2="394" stroke="#F97316"/>
+    </g>
+    <!-- Nodes -->
+    <g stroke="#1E3A8A" stroke-width="2.5">
+      <circle cx="518" cy="305" r="14" fill="#60A5FA"/>
+      <circle cx="518" cy="365" r="14" fill="#FACC15"/>
+      <circle cx="518" cy="425" r="14" fill="#5EEAD4"/>
+      <circle cx="600" cy="290" r="16" fill="#FDBA74"/>
+      <circle cx="600" cy="352" r="19" fill="#2563EB"/>
+      <circle cx="600" cy="412" r="16" fill="#FACC15"/>
+      <circle cx="682" cy="322" r="16" fill="#F97316"/>
+      <circle cx="682" cy="394" r="16" fill="#14B8A6"/>
+    </g>
+    <circle cx="600" cy="352" r="7" fill="#FFFFFF"/>
+
+    <!-- Three Orange Adjustment Knobs at bottom of torso -->
+    <rect x="498" y="454" width="204" height="40" rx="20" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2.6" opacity="0.95"/>
+    <g transform="translate(540,474)">
+      <circle r="13" fill="#F97316" stroke="#7C2D12" stroke-width="2.2"/>
+      <line x1="0" y1="0" x2="7" y2="-8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(600,474)">
+      <circle r="13" fill="#FACC15" stroke="#854D0E" stroke-width="2.2"/>
+      <line x1="0" y1="0" x2="-7" y2="-8" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(660,474)">
+      <circle r="13" fill="#14B8A6" stroke="#115E59" stroke-width="2.2"/>
+      <line x1="0" y1="0" x2="8" y2="-5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Original Cute Robot Head -->
+    <!-- Antennas -->
+    <line x1="548" y1="100" x2="538" y2="70" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="536" cy="64" r="9" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/>
+    <line x1="652" y1="100" x2="662" y2="70" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="664" cy="64" r="9" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/>
+    <!-- Ears -->
+    <rect x="488" y="138" width="26" height="60" rx="13" fill="url(#robotBlue)" stroke="#1E3A8A" stroke-width="3.2"/>
+    <rect x="686" y="138" width="26" height="60" rx="13" fill="url(#robotBlue)" stroke="#1E3A8A" stroke-width="3.2"/>
+    <!-- Head Shell -->
+    <rect x="506" y="96" width="188" height="142" rx="64" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="4"/>
+    <!-- Blue Top Cap -->
+    <path d="M524,132 C540,94 660,94 676,132 C642,118 558,118 524,132 Z" fill="#2563EB"/>
+    <!-- Face Screen -->
+    <rect x="530" y="128" width="140" height="86" rx="36" fill="#0F172A" stroke="#1E3A8A" stroke-width="2.5"/>
+    <!-- Happy Glowing Eyes & Smile -->
+    <path d="M558,168 Q572,150 586,168" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M614,168 Q628,150 642,168" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M585,188 Q600,203 615,188" fill="none" stroke="#5EEAD4" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="550" cy="184" r="6" fill="#FB7185" opacity="0.55"/>
+    <circle cx="650" cy="184" r="6" fill="#FB7185" opacity="0.55"/>
+  </g>
+
+  <!-- Right Basket 1: Cat Basket -->
+  <g filter="url(#softSh)" transform="translate(1015,248)">
+    <!-- Sorted Cat Cards peeking inside -->
+    <g transform="translate(-32,-56) rotate(-12)">
+      <rect x="-32" y="-36" width="64" height="72" rx="11" fill="#FFFFFF" stroke="#F97316" stroke-width="2.6"/>
+      <use href="#catIcon" transform="translate(0,-2) scale(0.7)"/>
+    </g>
+    <g transform="translate(28,-52) rotate(10)">
+      <rect x="-32" y="-36" width="64" height="72" rx="11" fill="#FFFFFF" stroke="#F97316" stroke-width="2.6"/>
+      <use href="#catGrayIcon" transform="translate(0,-2) scale(0.7)"/>
+    </g>
+    <!-- Basket Body -->
+    <path d="M-96,-14 L96,-14 L76,84 Q72,98 56,98 L-56,98 Q-72,98 -76,84 Z" fill="url(#basketCat)" stroke="#7C2D12" stroke-width="3.2" stroke-linejoin="round"/>
+    <rect x="-104" y="-26" width="208" height="22" rx="11" fill="#FB923C" stroke="#7C2D12" stroke-width="3"/>
+    <!-- Woven Lines -->
+    <path d="M-86,16 L86,16 M-81,46 L81,46 M-76,74 L76,74" stroke="#FED7AA" stroke-width="2.5" opacity="0.7"/>
+    <!-- Cat Ear Badge -->
+    <circle cx="0" cy="44" r="30" fill="#FFFDF7" stroke="#7C2D12" stroke-width="2.8"/>
+    <polygon points="-14,38 -12,24 -2,32" fill="#F97316" stroke="#7C2D12" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="14,38 12,24 2,32" fill="#F97316" stroke="#7C2D12" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="0" cy="47" r="14" fill="#FDBA74" stroke="#7C2D12" stroke-width="1.8"/>
+    <circle cx="-5" cy="45" r="2" fill="#1E293B"/>
+    <circle cx="5" cy="45" r="2" fill="#1E293B"/>
+  </g>
+
+  <!-- Right Basket 2: Dog Basket -->
+  <g filter="url(#softSh)" transform="translate(1015,498)">
+    <!-- Sorted Dog Cards peeking inside -->
+    <g transform="translate(-30,-56) rotate(-10)">
+      <rect x="-32" y="-36" width="64" height="72" rx="11" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2.6"/>
+      <use href="#dogIcon" transform="translate(0,-2) scale(0.7)"/>
+    </g>
+    <g transform="translate(28,-54) rotate(12)">
+      <rect x="-32" y="-36" width="64" height="72" rx="11" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2.6"/>
+      <use href="#dogWhiteIcon" transform="translate(0,-2) scale(0.7)"/>
+    </g>
+    <!-- Basket Body -->
+    <path d="M-96,-14 L96,-14 L76,84 Q72,98 56,98 L-56,98 Q-72,98 -76,84 Z" fill="url(#basketDog)" stroke="#115E59" stroke-width="3.2" stroke-linejoin="round"/>
+    <rect x="-104" y="-26" width="208" height="22" rx="11" fill="#2DD4BF" stroke="#115E59" stroke-width="3"/>
+    <!-- Woven Lines -->
+    <path d="M-86,16 L86,16 M-81,46 L81,46 M-76,74 L76,74" stroke="#CCFBF1" stroke-width="2.5" opacity="0.7"/>
+    <!-- Dog Badge -->
+    <circle cx="0" cy="44" r="30" fill="#FFFDF7" stroke="#115E59" stroke-width="2.8"/>
+    <ellipse cx="-14" cy="45" rx="6" ry="11" fill="#B45309" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="14" cy="45" rx="6" ry="11" fill="#B45309" stroke="#115E59" stroke-width="1.8"/>
+    <circle cx="0" cy="45" r="14" fill="#FDE68A" stroke="#115E59" stroke-width="1.8"/>
+    <circle cx="-5" cy="43" r="2" fill="#1E293B"/>
+    <circle cx="5" cy="43" r="2" fill="#1E293B"/>
+    <ellipse cx="0" cy="49" rx="3.2" ry="2.2" fill="#1E293B"/>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="450" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">机器怎么“练本领”：三大拜师门派 + 神经网络投票小组</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">不用背数学公式，用刷习题、理玩具、训小狗和班会投票一眼看懂</text>
+
+  <!-- Top Row: 3 Learning Paradigms -->
+  <rect x="28" y="78" width="302" height="122" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="44" y="92" width="146" height="26" rx="13" fill="#2563EB"/>
+  <text x="117" y="110" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#FFFFFF">① 监督学习（有答案）</text>
+  <text x="44" y="138" class="f" font-size="12.5" font-weight="700" fill="#1E3A8A">比喻：刷带标准答案的习题册</text>
+  <text x="44" y="159" class="f" font-size="11.4" fill="#334155">
+    <tspan x="44" dy="0">喂“照片 + 猫/狗标签”，猜错就</tspan>
+    <tspan x="44" dy="18">微调旋钮，越练认得越准。</tspan>
+  </text>
+  <text x="200" y="110" class="f" font-size="10.8" font-weight="600" fill="#1D4ED8">例：识植物 / 拦垃圾信</text>
+
+  <rect x="349" y="78" width="302" height="122" rx="14" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <rect x="365" y="92" width="154" height="26" rx="13" fill="#14B8A6"/>
+  <text x="442" y="110" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#FFFFFF">② 无监督学习（无标签）</text>
+  <text x="365" y="138" class="f" font-size="12.5" font-weight="700" fill="#115E59">比喻：自己把玩具按相似分堆</text>
+  <text x="365" y="159" class="f" font-size="11.4" fill="#334155">
+    <tspan x="365" dy="0">不告诉它名字，自己按颜色、形状</tspan>
+    <tspan x="365" dy="18">把相似数据聚成好几个小圈子。</tspan>
+  </text>
+  <text x="528" y="110" class="f" font-size="10.8" font-weight="600" fill="#0F766E">例：新闻聚类 / 查异常</text>
+
+  <rect x="670" y="78" width="302" height="122" rx="14" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <rect x="686" y="92" width="146" height="26" rx="13" fill="#F97316"/>
+  <text x="759" y="110" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#FFFFFF">③ 强化学习（靠奖惩）</text>
+  <text x="686" y="138" class="f" font-size="12.5" font-weight="700" fill="#9A3412">比喻：训练小狗接飞盘加小饼干</text>
+  <text x="686" y="159" class="f" font-size="11.4" fill="#334155">
+    <tspan x="686" dy="0">走对加分、撞墙扣分，反复试玩</tspan>
+    <tspan x="686" dy="18">几百万局，自己练出绝招。</tspan>
+  </text>
+  <text x="842" y="110" class="f" font-size="10.8" font-weight="600" fill="#C2410C">例：AlphaGo / 机器狗</text>
+
+  <!-- Bottom Box: Neural Network Voting Committee -->
+  <rect x="28" y="218" width="944" height="214" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="500" y="244" text-anchor="middle" class="f" font-size="15.5" font-weight="700" fill="#0F172A">什么是“神经网络”？—— 识别“是不是校车”的分层投票小组</text>
+
+  <!-- Input Layer -->
+  <rect x="48" y="264" width="182" height="134" rx="12" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.8"/>
+  <text x="139" y="286" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#0F766E">第 1 排 · 输入层（盯像素）</text>
+  <circle cx="96" cy="316" r="14" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="122" y="320" class="f" font-size="11.2" fill="#334155">“这里黄色!”</text>
+  <circle cx="96" cy="350" r="14" fill="#334155"/>
+  <text x="122" y="354" class="f" font-size="11.2" fill="#334155">“这里深灰!”</text>
+  <circle cx="96" cy="382" r="12" fill="#93C5FD" stroke="#2563EB" stroke-width="2"/>
+  <text x="122" y="386" class="f" font-size="11.2" fill="#334155">“有亮反光!”</text>
+
+  <!-- Connection lines Input -> Hidden -->
+  <g stroke="#94A3B8" stroke-width="2">
+    <line x1="230" y1="316" x2="314" y2="306"/>
+    <line x1="230" y1="316" x2="314" y2="342"/>
+    <line x1="230" y1="350" x2="314" y2="342"/>
+    <line x1="230" y1="350" x2="314" y2="378"/>
+    <line x1="230" y1="382" x2="314" y2="306"/>
+    <line x1="230" y1="382" x2="314" y2="378"/>
+  </g>
+
+  <!-- Hidden Layer -->
+  <rect x="314" y="264" width="236" height="134" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="432" y="286" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1D4ED8">中间排 · 隐藏层（认特征）</text>
+  <rect x="334" y="298" width="196" height="24" rx="12" fill="#FFFFFF" stroke="#60A5FA"/>
+  <text x="432" y="314" text-anchor="middle" class="f" font-size="11.2" fill="#1E293B">专员 A：有一排方窗户（权重大）</text>
+  <rect x="334" y="330" width="196" height="24" rx="12" fill="#FFFFFF" stroke="#60A5FA"/>
+  <text x="432" y="346" text-anchor="middle" class="f" font-size="11.2" fill="#1E293B">专员 B：底下有圆轮子（权重大）</text>
+  <rect x="334" y="362" width="196" height="24" rx="12" fill="#FFFFFF" stroke="#60A5FA"/>
+  <text x="432" y="378" text-anchor="middle" class="f" font-size="11.2" fill="#1E293B">专员 C：长方形黄色大车身</text>
+
+  <!-- Connection lines Hidden -> Output -->
+  <line x1="550" y1="310" x2="626" y2="328" stroke="#2563EB" stroke-width="3.2"/>
+  <line x1="550" y1="342" x2="626" y2="328" stroke="#2563EB" stroke-width="3.2"/>
+  <line x1="550" y1="374" x2="626" y2="328" stroke="#F97316" stroke-width="2.6"/>
+
+  <!-- Output Layer -->
+  <rect x="626" y="264" width="176" height="134" rx="12" fill="#FEFCE8" stroke="#CA8A04" stroke-width="2"/>
+  <text x="714" y="286" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#A16207">最后一排 · 输出层</text>
+  <text x="714" y="316" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#0F172A">综合投票宣布</text>
+  <rect x="646" y="328" width="136" height="28" rx="8" fill="#16A34A"/>
+  <text x="714" y="347" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#FFFFFF">校车：92%</text>
+  <rect x="646" y="362" width="136" height="22" rx="6" fill="#E2E8F0"/>
+  <text x="714" y="377" text-anchor="middle" class="f" font-size="10.8" fill="#475569">黄面包车：8%</text>
+
+  <!-- Backprop feedback arrow -->
+  <path d="M886,372 L886,418 L432,418 L432,402" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arN)"/>
+  <line x1="802" y1="322" x2="816" y2="322" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="4 4"/>
+  <rect x="816" y="274" width="140" height="96" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.6"/>
+  <text x="886" y="297" text-anchor="middle" class="f" font-size="12" font-weight="700" fill="#B91C1C">↺ 反向传播</text>
+  <text x="828" y="317" class="f" font-size="10.8" fill="#7F1D1D">
+    <tspan x="828" dy="0">万一猜错（把柠檬</tspan>
+    <tspan x="828" dy="16">看成校车），就把</tspan>
+    <tspan x="828" dy="16">错因传回上一排，</tspan>
+    <tspan x="828" dy="16">调低乱投票权重！</tspan>
+  </text>
+</svg>

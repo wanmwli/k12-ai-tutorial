@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <linearGradient id="tempBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <marker id="arDrop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="400" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">两个超实用生活比喻：上下文窗口 &amp; 温度旋钮</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">看懂“为什么聊太久 AI 会忘事”以及“为什么同样提问每次回答不完全一样”</text>
+
+  <!-- Left Half: Context Window = Study Desk -->
+  <rect x="28" y="82" width="462" height="292" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="44" y="96" width="234" height="30" rx="15" fill="#2563EB"/>
+  <text x="161" y="116" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">① 上下文窗口 = 书桌桌面大小</text>
+
+  <!-- Falling old note -->
+  <g transform="translate(88,242) rotate(-18)">
+    <rect x="-36" y="-26" width="72" height="52" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="0" y="-4" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#B91C1C">第 1 轮约定</text>
+    <text x="0" y="13" text-anchor="middle" class="f" font-size="10" fill="#991B1B">被挤掉啦!</text>
+  </g>
+  <path d="M126,204 Q102,208 98,220" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arDrop)"/>
+
+  <!-- Desk surface -->
+  <rect x="136" y="156" width="322" height="122" rx="12" fill="#FDE68A" stroke="#B45309" stroke-width="3"/>
+  <text x="297" y="177" text-anchor="middle" class="f" font-size="11.5" font-weight="700" fill="#78350F">AI 眼前能同时摆下的对话纸张总量</text>
+
+  <!-- Paper cards on desk -->
+  <rect x="150" y="190" width="66" height="72" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <text x="183" y="218" text-anchor="middle" class="f" font-size="10.5" fill="#475569">第 8 轮</text>
+  <text x="183" y="236" text-anchor="middle" class="f" font-size="10.5" fill="#475569">草稿</text>
+
+  <rect x="226" y="190" width="66" height="72" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <text x="259" y="218" text-anchor="middle" class="f" font-size="10.5" fill="#475569">第 9 轮</text>
+  <text x="259" y="236" text-anchor="middle" class="f" font-size="10.5" fill="#475569">修改</text>
+
+  <rect x="302" y="190" width="66" height="72" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <text x="335" y="218" text-anchor="middle" class="f" font-size="10.5" fill="#475569">第 10 轮</text>
+  <text x="335" y="236" text-anchor="middle" class="f" font-size="10.5" fill="#475569">追问</text>
+
+  <rect x="378" y="190" width="66" height="72" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.2"/>
+  <text x="411" y="218" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#1D4ED8">最新</text>
+  <text x="411" y="236" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#1D4ED8">提问</text>
+
+  <!-- Desk tips -->
+  <rect x="44" y="294" width="430" height="64" rx="10" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="58" y="317" class="f" font-size="11.8" font-weight="700" fill="#1D4ED8">实用小技巧</text>
+  <text x="58" y="337" class="f" font-size="11.3" fill="#334155">
+    <tspan x="58" dy="0">对话聊太长时，最前面的规则容易被挤出桌面！</tspan>
+    <tspan x="58" dy="17">记得适时开启新窗口，或重新把核心要求贴一遍。</tspan>
+  </text>
+
+  <!-- Right Half: Temperature Knob -->
+  <rect x="510" y="82" width="462" height="292" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+  <rect x="526" y="96" width="246" height="30" rx="15" fill="#F97316"/>
+  <text x="649" y="116" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">② 温度旋钮 = 稳重 vs 脑洞开关</text>
+
+  <!-- Slider Track -->
+  <rect x="556" y="162" width="370" height="22" rx="11" fill="url(#tempBar)"/>
+  <circle cx="578" cy="173" r="14" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="4"/>
+  <circle cx="741" cy="173" r="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="4"/>
+  <circle cx="904" cy="173" r="14" fill="#FFFFFF" stroke="#C2410C" stroke-width="4"/>
+
+  <text x="578" y="150" text-anchor="middle" class="f" font-size="11.5" font-weight="700" fill="#1D4ED8">低温 0.0–0.2</text>
+  <text x="741" y="150" text-anchor="middle" class="f" font-size="11.5" font-weight="700" fill="#0F766E">中温 0.5–0.7</text>
+  <text x="904" y="150" text-anchor="middle" class="f" font-size="11.5" font-weight="700" fill="#C2410C">高温 0.9–1.2</text>
+
+  <!-- 3 Mode Cards -->
+  <rect x="528" y="200" width="134" height="92" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="595" y="222" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1D4ED8">🧊 严谨学霸</text>
+  <text x="538" y="244" class="f" font-size="10.8" fill="#334155">
+    <tspan x="538" dy="0">每次几乎只挑</tspan>
+    <tspan x="538" dy="16">概率最高词。</tspan>
+    <tspan x="538" dy="18">适合：解题/代码</tspan>
+  </text>
+
+  <rect x="674" y="200" width="134" height="92" rx="10" fill="#F0FDFA" stroke="#5EEAD4"/>
+  <text x="741" y="222" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#0F766E">⚖️ 均衡助手</text>
+  <text x="684" y="244" class="f" font-size="10.8" fill="#334155">
+    <tspan x="684" dy="0">兼顾准确与自</tspan>
+    <tspan x="684" dy="16">然语言表达。</tspan>
+    <tspan x="684" dy="18">适合：日常问答</tspan>
+  </text>
+
+  <rect x="820" y="200" width="134" height="92" rx="10" fill="#FFFFFF" stroke="#FB923C"/>
+  <text x="887" y="222" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#C2410C">🔥 脑洞诗人</text>
+  <text x="830" y="244" class="f" font-size="10.8" fill="#334155">
+    <tspan x="830" dy="0">敢选排第二、</tspan>
+    <tspan x="830" dy="16">第三的新奇词。</tspan>
+    <tspan x="830" dy="18">适合：科幻/诗歌</tspan>
+  </text>
+
+  <rect x="528" y="304" width="426" height="54" rx="10" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="741" y="326" text-anchor="middle" class="f" font-size="11.6" font-weight="700" fill="#C2410C">例子：“春天来了，花儿 ___”</text>
+  <text x="741" y="346" text-anchor="middle" class="f" font-size="11.2" fill="#334155">低温稳稳接“开了”  |  高温可能会惊喜接出“笑了 / 跳起舞来”！</text>
+</svg>

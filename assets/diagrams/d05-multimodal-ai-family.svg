@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="420" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">多模态 AI 大家族：像人一样拥有“六大感官绝活”</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">新一代 AI 不再只会打字聊天，它能把文字、图片、声音、视频与代码全部打通</text>
+
+  <circle cx="500" cy="238" r="140" fill="url(#hubGlow)"/>
+
+  <!-- Connector Lines -->
+  <g stroke-width="3.5" stroke-linecap="round">
+    <line x1="418" y1="205" x2="312" y2="146" stroke="#2563EB"/>
+    <line x1="410" y1="240" x2="312" y2="240" stroke="#14B8A6"/>
+    <line x1="418" y1="275" x2="312" y2="334" stroke="#F97316"/>
+    <line x1="582" y1="205" x2="688" y2="146" stroke="#7C3AED"/>
+    <line x1="590" y1="240" x2="688" y2="240" stroke="#0EA5E9"/>
+    <line x1="582" y1="275" x2="688" y2="334" stroke="#CA8A04"/>
+  </g>
+
+  <!-- Central Hub -->
+  <circle cx="500" cy="238" r="82" fill="#0F172A" stroke="#2563EB" stroke-width="5"/>
+  <circle cx="500" cy="238" r="70" fill="#1E293B"/>
+  <text x="500" y="226" text-anchor="middle" class="f" font-size="18" font-weight="700" fill="#FFFFFF">多模态 AI</text>
+  <text x="500" y="248" text-anchor="middle" class="f" font-size="12.5" font-weight="600" fill="#5EEAD4">融会贯通大脑</text>
+  <text x="500" y="269" text-anchor="middle" class="f" font-size="10.8" fill="#CBD5E1">看 · 听 · 读 · 说 · 画 · 算</text>
+
+  <!-- Left 1: Text -->
+  <rect x="30" y="96" width="282" height="84" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="48" y="121" class="f" font-size="14.5" font-weight="700" fill="#1D4ED8">📝 文字聊天 AI（大模型）</text>
+  <text x="48" y="143" class="f" font-size="11.6" fill="#334155">收/出：问题、文章、提纲、总结表格</text>
+  <text x="48" y="164" class="f" font-size="11.2" fill="#1E40AF">校园场景：拆解难点、头脑风暴、改作文</text>
+
+  <!-- Left 2: Vision -->
+  <rect x="30" y="198" width="282" height="84" rx="13" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2"/>
+  <text x="48" y="223" class="f" font-size="14.5" font-weight="700" fill="#0F766E">👁️ 视觉理解 AI（看图识物）</text>
+  <text x="48" y="245" class="f" font-size="11.6" fill="#334155">收/出：照片/草图 → 名称、OCR 文字</text>
+  <text x="48" y="266" class="f" font-size="11.2" fill="#115E59">校园场景：认识校园花草、整理读书摘抄</text>
+
+  <!-- Left 3: Image Gen -->
+  <rect x="30" y="300" width="282" height="84" rx="13" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <text x="48" y="325" class="f" font-size="14.5" font-weight="700" fill="#C2410C">🎨 图像创作 AI（文生图）</text>
+  <text x="48" y="347" class="f" font-size="11.6" fill="#334155">收/出：文字描述 → 插画、绘本配图</text>
+  <text x="48" y="368" class="f" font-size="11.2" fill="#9A3412">校园场景：原创绘本插画（需保留标识）</text>
+
+  <!-- Right 1: Audio -->
+  <rect x="688" y="96" width="282" height="84" rx="13" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="706" y="121" class="f" font-size="14.5" font-weight="700" fill="#6D28D9">🎧 语音与音乐 AI（听说）</text>
+  <text x="706" y="143" class="f" font-size="11.6" fill="#334155">收/出：说话/哼唱 ↔ 转文字、朗读、伴奏</text>
+  <text x="706" y="164" class="f" font-size="11.2" fill="#5B21B6">校园场景：英语口语陪练、校园播客配音</text>
+
+  <!-- Right 2: Video -->
+  <rect x="688" y="198" width="282" height="84" rx="13" fill="#F0F9FF" stroke="#0EA5E9" stroke-width="2"/>
+  <text x="706" y="223" class="f" font-size="14.5" font-weight="700" fill="#0369A1">🎬 视频与动态 AI（演动画）</text>
+  <text x="706" y="245" class="f" font-size="11.6" fill="#334155">收/出：剧本/首尾帧 → 科普动态短片段</text>
+  <text x="706" y="266" class="f" font-size="11.2" fill="#075985">校园场景：演示水循环或地球公转动画</text>
+
+  <!-- Right 3: Code -->
+  <rect x="688" y="300" width="282" height="84" rx="13" fill="#FEFCE8" stroke="#CA8A04" stroke-width="2"/>
+  <text x="706" y="325" class="f" font-size="14.5" font-weight="700" fill="#A16207">💻 代码与工具 AI（动手算）</text>
+  <text x="706" y="347" class="f" font-size="11.6" fill="#334155">收/出：需求/报错 → 程序、图表与分析</text>
+  <text x="706" y="368" class="f" font-size="11.2" fill="#854D0E">校园场景：高中 Python 实验、统计问卷</text>
+
+  <!-- Bottom note -->
+  <text x="500" y="405" text-anchor="middle" class="f" font-size="11.8" fill="#475569">提醒：能力越逼真越要保持清醒 —— 涉及人像/声音合成务必防诈骗、留标识（详见第四阶）。</text>
+</svg>

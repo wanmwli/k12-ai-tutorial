@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="410" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">火眼金睛：“三看辨别口诀”分清普通自动化 vs 真 AI</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">“会自动运行”不等于“真 AI”，用下面 3 个照妖镜问题一测就现形！</text>
+
+  <!-- Top Row: 3 Check Lenses -->
+  <rect x="34" y="80" width="296" height="92" rx="14" fill="#ECFDF5" stroke="#14B8A6" stroke-width="2"/>
+  <circle cx="72" cy="126" r="24" fill="#14B8A6"/>
+  <text x="72" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">认</text>
+  <text x="108" y="114" class="f" font-size="14.5" font-weight="700" fill="#0F766E">一看会不会“认”</text>
+  <text x="108" y="136" class="f" font-size="11.8" fill="#334155">
+    <tspan x="108" dy="0">能不能听懂不同口音，</tspan>
+    <tspan x="108" dy="18">看懂不同角度的照片？</tspan>
+  </text>
+
+  <rect x="352" y="80" width="296" height="92" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="390" cy="126" r="24" fill="#2563EB"/>
+  <text x="390" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">学</text>
+  <text x="426" y="114" class="f" font-size="14.5" font-weight="700" fill="#1D4ED8">二看会不会“学”</text>
+  <text x="426" y="136" class="f" font-size="11.8" fill="#334155">
+    <tspan x="426" dy="0">多给它喂新的好例子，</tspan>
+    <tspan x="426" dy="18">判断会不会越来越准？</tspan>
+  </text>
+
+  <rect x="670" y="80" width="296" height="92" rx="14" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <circle cx="708" cy="126" r="24" fill="#F97316"/>
+  <text x="708" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">变</text>
+  <text x="744" y="114" class="f" font-size="14.5" font-weight="700" fill="#C2410C">三看会不会“变”</text>
+  <text x="744" y="136" class="f" font-size="11.8" fill="#334155">
+    <tspan x="744" dy="0">遇到没见过的新情况，</tspan>
+    <tspan x="744" dy="18">能不能灵活推断或创作？</tspan>
+  </text>
+
+  <!-- Bottom Left: Ordinary Automation -->
+  <rect x="34" y="196" width="446" height="190" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="34" y="196" width="446" height="40" rx="12" fill="#475569"/>
+  <rect x="34" y="220" width="446" height="16" fill="#475569"/>
+  <text x="257" y="222" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">普通自动化机器（规则写死，不会自己学）</text>
+
+  <g font-size="12.2" class="f" fill="#1E293B">
+    <rect x="52" y="252" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="64" y="273" font-weight="700">⏰ 电子闹钟</text>
+    <text x="64" y="291" font-size="11" fill="#64748B">到点就响，不懂你累不累</text>
+
+    <rect x="264" y="252" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="276" y="273" font-weight="700">💡 走廊声控灯</text>
+    <text x="276" y="291" font-size="11" fill="#64748B">音量超标就亮，打雷也亮</text>
+
+    <rect x="52" y="314" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="64" y="335" font-weight="700">🧮 电子计算器</text>
+    <text x="64" y="353" font-size="11" fill="#64748B">算术规则由数学家写死</text>
+
+    <rect x="264" y="314" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="276" y="335" font-weight="700">🚪 超市自动门</text>
+    <text x="276" y="353" font-size="11" fill="#64748B">感应到移动物体就滑开</text>
+  </g>
+
+  <!-- VS Badge -->
+  <circle cx="500" cy="291" r="24" fill="#0F172A" stroke="#FFFDF7" stroke-width="4"/>
+  <text x="500" y="296" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FACC15">VS</text>
+
+  <!-- Bottom Right: True AI -->
+  <rect x="520" y="196" width="446" height="190" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="520" y="196" width="446" height="40" rx="12" fill="#2563EB"/>
+  <rect x="520" y="220" width="446" height="16" fill="#2563EB"/>
+  <text x="743" y="222" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">真 AI 应用（会认 · 会学 · 会灵活应对）</text>
+
+  <g font-size="12.2" class="f" fill="#1E293B">
+    <rect x="538" y="252" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="550" y="273" font-weight="700" fill="#1D4ED8">🌸 拍照识花草</text>
+    <text x="550" y="291" font-size="11" fill="#475569">看海量照片学会辨花瓣特征</text>
+
+    <rect x="750" y="252" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="762" y="273" font-weight="700" fill="#1D4ED8">🎙️ 方言语音输入</text>
+    <text x="762" y="291" font-size="11" fill="#475569">听懂不同口音与说话快慢</text>
+
+    <rect x="538" y="314" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="550" y="335" font-weight="700" fill="#1D4ED8">🗑️ 垃圾邮件拦截</text>
+    <text x="550" y="353" font-size="11" fill="#475569">不断从新骗局里总结规律</text>
+
+    <rect x="750" y="314" width="198" height="50" rx="8" fill="#FFFFFF" stroke="#BFDBFE"/>
+    <text x="762" y="335" font-weight="700" fill="#1D4ED8">🎨 文生图 / 对话</text>
+    <text x="762" y="353" font-size="11" fill="#475569">按全新描述创作故事与插画</text>
+  </g>
+</svg>

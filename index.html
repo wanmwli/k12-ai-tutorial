@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中小学生 AI 成长全图解教程（v2 六阶螺旋 30 图精编版）</title>
+  <style>
+    :root {
+      --bg: #FFFDF7;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --blue: #2563EB;
+      --teal: #14B8A6;
+      --orange: #F97316;
+      --yellow: #EAB308;
+      --sidebar-w: 296px;
+      --font-sans: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+      --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: var(--font-sans); line-height: 1.82; font-size: 15.5px;
+    }
+    #progress-bar {
+      position: fixed; top: 0; left: 0; height: 4px; width: 0%;
+      background: linear-gradient(90deg, var(--teal), var(--blue), #7C3AED, var(--orange), var(--yellow));
+      z-index: 1000; transition: width 0.08s linear;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 900;
+      background: rgba(255, 253, 247, 0.95); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 18px; gap: 10px; flex-wrap: wrap;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 8px; }
+    .menu-btn {
+      border: 1px solid var(--border); background: var(--surface);
+      border-radius: 8px; padding: 5px 10px; cursor: pointer;
+      font-family: var(--font-sans); font-size: 12.8px; font-weight: 600; color: var(--ink);
+    }
+    .brand { font-weight: 700; font-size: 14px; color: var(--ink); white-space: nowrap; }
+    .stage-nav { display: flex; flex-wrap: wrap; gap: 5px; }
+    .stage-pill {
+      text-decoration: none; font-size: 12px; font-weight: 600;
+      padding: 3px 9px; border-radius: 999px;
+      background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE;
+      transition: all 0.15s ease;
+    }
+    .stage-pill:hover { background: #2563EB; color: #FFFFFF; }
+    .topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .grade-filter {
+      display: inline-flex; align-items: center; gap: 3px;
+      background: #F1F5F9; padding: 3px; border-radius: 9px; border: 1px solid #CBD5E1;
+    }
+    .grade-btn {
+      border: none; background: transparent; color: #334155;
+      font-family: var(--font-sans); font-size: 12px; font-weight: 600;
+      padding: 3px 8px; border-radius: 6px; cursor: pointer;
+    }
+    .grade-btn.active { background: #0F172A; color: #FFFFFF; }
+    .print-btn {
+      border: none; background: var(--blue); color: #FFFFFF;
+      border-radius: 8px; padding: 6px 12px; font-family: var(--font-sans);
+      font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap;
+    }
+    .print-btn:hover { background: #1D4ED8; }
+    .layout { display: flex; max-width: 1460px; margin: 0 auto; }
+    .sidebar {
+      width: var(--sidebar-w); flex-shrink: 0;
+      position: sticky; top: 55px; height: calc(100vh - 55px);
+      overflow-y: auto; border-right: 1px solid var(--border);
+      background: #FBF9F2; padding: 16px 12px 36px;
+      transition: width 0.2s ease, padding 0.2s ease;
+    }
+    .sidebar.collapsed { width: 0; padding: 0; overflow: hidden; border-right: none; }
+    .toc-title { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; margin: 0 0 8px 8px; }
+    .toc-link {
+      display: block; text-decoration: none; color: #334155;
+      border-radius: 7px; padding: 4px 8px; margin-bottom: 2px; line-height: 1.45;
+    }
+    .toc-h1 { font-size: 12.8px; font-weight: 700; margin-top: 9px; color: var(--ink); }
+    .toc-h2 { font-size: 12px; padding-left: 16px; color: #475569; }
+    .toc-link:hover { background: #EFF6FF; color: var(--blue); }
+    .toc-link.active { background: #DBEAFE; color: #1D4ED8; font-weight: 700; }
+    .stats-box {
+      margin: 16px 6px 0; padding: 10px 12px; border-radius: 10px;
+      background: #FFFFFF; border: 1px solid var(--border);
+      font-size: 12px; color: var(--muted); line-height: 1.65;
+    }
+    .content {
+      flex: 1; min-width: 0; max-width: 960px;
+      margin: 0 auto; padding: 28px 40px 72px;
+    }
+    .chapter-section {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 34px 40px; margin-bottom: 32px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      font-size: 27px; line-height: 1.35; margin: 0 0 18px;
+      padding-bottom: 13px; border-bottom: 3px solid var(--blue); color: #0F172A;
+      scroll-margin-top: 82px;
+    }
+    h2 {
+      font-size: 20.5px; line-height: 1.4; margin: 32px 0 13px;
+      padding-left: 12px; border-left: 4px solid var(--teal); color: #0F172A;
+      scroll-margin-top: 82px;
+    }
+    h3 { font-size: 16.8px; margin: 22px 0 9px; color: #1E3A8A; }
+    h4 { font-size: 15.2px; margin: 16px 0 7px; color: #C2410C; }
+    p { margin: 10px 0; }
+    hr { border: none; border-top: 1px dashed #CBD5E1; margin: 26px 0; }
+    a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+    .figure-card {
+      margin: 20px auto; padding: 10px;
+      background: #FFFDF7; border: 1px solid #E2E8F0; border-radius: 14px;
+      text-align: center; break-inside: avoid; page-break-inside: avoid;
+    }
+    .figure-card img { max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 9px; }
+    .figure-svg { padding: 4px; background: transparent; border: none; }
+    blockquote {
+      margin: 13px 0; padding: 11px 16px;
+      border-left: 4px solid #94A3B8; background: #F8FAFC;
+      border-radius: 0 10px 10px 0; color: #334155; font-size: 14.3px;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    blockquote p:first-child { margin-top: 0; }
+    blockquote p:last-child { margin-bottom: 0; }
+    .callout {
+      margin: 17px 0; border-radius: 12px; overflow: hidden;
+      border: 1.5px solid var(--border);
+      transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    .callout.grade-dim { opacity: 0.34; }
+    .callout.grade-focus { box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.28); transform: translateY(-1px); }
+    .callout-title { padding: 7px 15px; font-weight: 700; font-size: 13.8px; }
+    .callout-body { padding: 11px 15px; background: #FFFFFF; font-size: 14.3px; }
+    .callout-body p:first-child { margin-top: 0; }
+    .callout-body p:last-child { margin-bottom: 0; }
+    .callout-primary { border-color: #5EEAD4; }
+    .callout-primary .callout-title { background: #CCFBF1; color: #0F766E; }
+    .callout-junior { border-color: #93C5FD; }
+    .callout-junior .callout-title { background: #DBEAFE; color: #1D4ED8; }
+    .callout-senior { border-color: #C4B5FD; }
+    .callout-senior .callout-title { background: #EDE9FE; color: #6D28D9; }
+    .callout-lab { border-color: #FDBA74; }
+    .callout-lab .callout-title { background: #FFEDD5; color: #C2410C; }
+    .callout-safety { border-color: #FCA5A5; }
+    .callout-safety .callout-title { background: #FEE2E2; color: #B91C1C; }
+    .callout-warn { border-color: #FDE047; }
+    .callout-warn .callout-title { background: #FEF9C3; color: #854D0E; }
+    .callout-think { border-color: #7DD3FC; }
+    .callout-think .callout-title { background: #E0F2FE; color: #0369A1; }
+    .callout-parent { border-color: #A7F3D0; }
+    .callout-parent .callout-title { background: #D1FAE5; color: #065F46; }
+    .table-wrap { overflow-x: auto; margin: 15px 0; break-inside: avoid; page-break-inside: avoid; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.55; }
+    th {
+      background: #0F172A; color: #FFFFFF; font-weight: 700;
+      text-align: left; padding: 8px 10px; border: 1px solid #1E293B;
+    }
+    td { padding: 7px 10px; border: 1px solid #CBD5E1; vertical-align: top; }
+    tbody tr:nth-child(even) { background: #F8FAFC; }
+    /* Interactive Rubric */
+    .rubric-banner {
+      position: sticky; top: 58px; z-index: 40;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      padding: 10px 14px; border-radius: 12px; margin: 12px 0;
+      background: #0F172A; color: #F8FAFC; font-size: 13px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
+    }
+    .rubric-score strong { color: #FDE047; font-size: 14.5px; }
+    .reset-btn {
+      border: 1px solid #475569; background: #1E293B; color: #F8FAFC;
+      border-radius: 6px; padding: 3px 10px; font-family: var(--font-sans);
+      font-size: 12px; cursor: pointer;
+    }
+    .score-radios { display: flex; flex-wrap: wrap; gap: 6px; }
+    .score-radios label {
+      display: inline-flex; align-items: center; gap: 3px; cursor: pointer;
+      padding: 2px 7px; border-radius: 6px; border: 1px solid #CBD5E1; background: #FFFFFF; font-size: 12px;
+    }
+    .score-radios input:checked + span { font-weight: 700; color: #1D4ED8; }
+    .print-score-box { display: none; white-space: nowrap; font-size: 12px; }
+    /* Lists */
+    ul, ol { padding-left: 24px; margin: 9px 0; }
+    li { margin: 4px 0; }
+    li.task-item { list-style: none; margin-left: -20px; }
+    .checkbox-item { display: inline-flex; align-items: flex-start; gap: 7px; cursor: pointer; }
+    .checkbox-item input { margin-top: 6px; }
+    /* Code cards */
+    code {
+      font-family: var(--font-mono); font-size: 0.9em;
+      background: #F1F5F9; color: #0F172A; padding: 1px 5px; border-radius: 5px;
+    }
+    .code-card {
+      margin: 15px 0; border-radius: 12px; overflow: hidden;
+      border: 1.5px solid #BFDBFE; background: #F8FAFC;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    .code-card[data-lang="python"] { border-color: #CBD5E1; background: #0F172A; }
+    .code-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 6px 13px; background: #EFF6FF; border-bottom: 1px solid #BFDBFE;
+    }
+    .code-card[data-lang="python"] .code-bar { background: #1E293B; border-bottom-color: #334155; }
+    .code-badge { font-size: 11.4px; font-weight: 700; color: #1D4ED8; letter-spacing: 0.04em; }
+    .code-card[data-lang="python"] .code-badge { color: #93C5FD; }
+    .copy-btn {
+      border: 1px solid #93C5FD; background: #FFFFFF; color: #1D4ED8;
+      border-radius: 6px; padding: 3px 10px; font-family: var(--font-sans);
+      font-size: 11.8px; font-weight: 600; cursor: pointer;
+    }
+    .copy-btn:hover { background: #2563EB; color: #FFFFFF; }
+    .copy-btn.copied { background: #16A34A; border-color: #16A34A; color: #FFFFFF; }
+    pre { margin: 0; padding: 13px 15px; overflow-x: auto; font-size: 13.2px; line-height: 1.62; }
+    pre code { background: transparent; padding: 0; font-family: var(--font-mono); white-space: pre-wrap; word-break: break-word; }
+    .code-card[data-lang="python"] pre code { color: #E2E8F0; white-space: pre; }
+    .quiz-answer {
+      margin: 13px 0; border: 1.5px solid #93C5FD; border-radius: 10px;
+      background: #EFF6FF; padding: 8px 14px;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    .quiz-answer summary { cursor: pointer; font-weight: 700; color: #1D4ED8; }
+    .quiz-answer-body { margin-top: 8px; padding-top: 8px; border-top: 1px solid #BFDBFE; }
+    .page-footer {
+      text-align: center; font-size: 12.2px; color: var(--muted);
+      padding: 16px 20px 36px; line-height: 1.7;
+    }
+    @media (max-width: 1080px) {
+      .stage-nav { display: none; }
+    }
+    @media (max-width: 900px) {
+      .sidebar { position: fixed; left: 0; top: 54px; z-index: 850; box-shadow: 4px 0 18px rgba(0,0,0,0.08); }
+      .content { padding: 16px 12px 48px; }
+      .chapter-section { padding: 20px 16px; }
+    }
+    @media print {
+      @page { size: A4; margin: 13mm 11mm; }
+      body { background: #FFFFFF; font-size: 10pt; line-height: 1.56; }
+      #progress-bar, .topbar, .sidebar, .copy-btn, .rubric-banner, .score-radios { display: none !important; }
+      .print-score-box { display: inline !important; }
+      .callout.grade-dim { opacity: 1 !important; }
+      .callout.grade-focus { box-shadow: none !important; transform: none !important; }
+      .layout { display: block; }
+      .content { max-width: 100%; padding: 0; margin: 0; }
+      .chapter-section {
+        border: none; box-shadow: none; padding: 0; margin: 0;
+        page-break-after: always; break-after: page;
+      }
+      .chapter-section:last-child { page-break-after: auto; break-after: auto; }
+      h1 { font-size: 17pt; margin-top: 0; }
+      h2 { font-size: 13pt; break-after: avoid; }
+      h3, h4 { break-after: avoid; }
+      .figure-card, .callout, .code-card, .table-wrap, blockquote, .quiz-answer {
+        break-inside: avoid; page-break-inside: avoid;
+      }
+      .figure-card img { max-height: 112mm; width: auto; }
+      .code-card[data-lang="python"] { background: #F1F5F9; border-color: #94A3B8; }
+      .code-card[data-lang="python"] .code-bar { background: #E2E8F0; }
+      .code-card[data-lang="python"] .code-badge { color: #0F172A; }
+      .code-card[data-lang="python"] pre code { color: #0F172A; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="menu-btn" onclick="toggleSidebar()">☰ 目录</button>
+      <span class="brand">中小学生 AI 成长全图解教程 v2</span>
+    </div>
+    <nav class="stage-nav"><a class="stage-pill" href="#中小学生-AI-成长全图解教程-v2-六阶螺旋-30-图精编版">导读</a><a class="stage-pill" href="#第一阶-发现与初体验-把-AI-请出-科幻屏幕">①发现</a><a class="stage-pill" href="#第二阶-把想法变成好提问-速赢沟通与多轮迭代">②提问</a><a class="stage-pill" href="#第三阶-拆开黑盒子看懂原理-原来它这样-思考">③懂理</a><a class="stage-pill" href="#第四阶-辨伪防骗与守界合规-穿上-AI-时代的防身铠甲">④辨伪</a><a class="stage-pill" href="#第五阶-全学科赋能与效率工具箱-把-AI-变成-24-小时私教">⑤赋能</a><a class="stage-pill" href="#第六阶-动手造-AI-与创意项目-从使用者跃迁为造物者">⑥造物</a><a class="stage-pill" href="#附录-速查卡片-白话词典与家校共育百宝袋">附录</a></nav>
+    <div class="topbar-right">
+      <div class="grade-filter" title="聚焦查看对应学段专属挑战">
+        <button type="button" class="grade-btn active" data-filter="all" onclick="setGradeFilter('all')">全部</button>
+        <button type="button" class="grade-btn" data-filter="primary" onclick="setGradeFilter('primary')">小学</button>
+        <button type="button" class="grade-btn" data-filter="junior" onclick="setGradeFilter('junior')">初中</button>
+        <button type="button" class="grade-btn" data-filter="senior" onclick="setGradeFilter('senior')">高中</button>
+      </div>
+      <button type="button" class="print-btn" onclick="window.print()">🖨️ 打印 / PDF</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="toc-title">六阶螺旋大纲目录</div>
+      <a class="toc-link toc-h1" href="#中小学生-AI-成长全图解教程-v2-六阶螺旋-30-图精编版">中小学生 AI 成长全图解教程（v2 六阶螺旋 30 图精编版）</a>
+<a class="toc-link toc-h2" href="#写给同学的话-为什么这本教程的顺序不一样">写给同学的话：为什么这本教程的顺序不一样？</a>
+<a class="toc-link toc-h2" href="#全书学习地图-六阶螺旋成长全景">全书学习地图：六阶螺旋成长全景</a>
+<a class="toc-link toc-h2" href="#分学段选路指南-你是哪支-探索小队">分学段选路指南：你是哪支“探索小队”？</a>
+<a class="toc-link toc-h2" href="#写给家长与老师的话">写给家长与老师的话</a>
+<a class="toc-link toc-h2" href="#起飞安检-打开-AI-前的第一分钟必读">起飞安检：打开 AI 前的第一分钟必读！</a>
+<a class="toc-link toc-h2" href="#补充站-起飞前常见小疑问与-三分钟亲子开场对话">补充站：起飞前常见小疑问与“三分钟亲子开场对话”</a>
+<a class="toc-link toc-h1" href="#第一阶-发现与初体验-把-AI-请出-科幻屏幕">第一阶 · 发现与初体验：把 AI 请出“科幻屏幕”</a>
+<a class="toc-link toc-h2" href="#1-1-清晨醒来-你已经遇见多少个-AI-了">1.1 清晨醒来，你已经遇见多少个 AI 了？</a>
+<a class="toc-link toc-h2" href="#1-2-火眼金睛-用-三看口诀-分清普通自动化-vs-真-AI">1.2 火眼金睛：用“三看口诀”分清普通自动化 vs 真 AI</a>
+<a class="toc-link toc-h2" href="#1-3-认识多模态-AI-大家族-不只是会-打字聊天">1.3 认识多模态 AI 大家族：不只是会“打字聊天”</a>
+<a class="toc-link toc-h2" href="#1-4-第一次正式对话-像交一位博学的新笔友">1.4 第一次正式对话：像交一位博学的新笔友</a>
+<a class="toc-link toc-h2" href="#1-5-小彩蛋-故意把-AI-问卡壳-一次-埋下悬念">1.5 小彩蛋：故意把 AI “问卡壳”一次！（埋下悬念）</a>
+<a class="toc-link toc-h2" href="#1-6-分学段破冰小挑战">1.6 分学段破冰小挑战</a>
+<a class="toc-link toc-h2" href="#1-7-第一阶通关小测验-5-题">1.7 第一阶通关小测验（5 题）</a>
+<a class="toc-link toc-h2" href="#1-8-真实对话实况示例-看看-第一句怎么接-第二句怎么追">1.8 真实对话实况示例：看看“第一句怎么接、第二句怎么追”</a>
+<a class="toc-link toc-h2" href="#1-9-课后拓展-带爸爸妈妈一起玩的-3-分钟家庭-AI-观察站">1.9 课后拓展：带爸爸妈妈一起玩的“3 分钟家庭 AI 观察站”</a>
+<a class="toc-link toc-h1" href="#第二阶-把想法变成好提问-速赢沟通与多轮迭代">第二阶 · 把想法变成好提问：速赢沟通与多轮迭代</a>
+<a class="toc-link toc-h2" href="#2-1-为什么换一句话问-回答就差这么远">2.1 为什么换一句话问，回答就差这么远？</a>
+<a class="toc-link toc-h2" href="#2-2-跨学科实战-5-组-青铜-王者-提示词逐句改造">2.2 跨学科实战：5 组“青铜 → 王者”提示词逐句改造</a>
+<a class="toc-link toc-h2" href="#2-3-六大进阶提问组合技-从-会问-跃迁为-提问高手">2.3 六大进阶提问组合技：从“会问”跃迁为“提问高手”</a>
+<a class="toc-link toc-h2" href="#2-4-完整实录-一次真实的-5-轮-打乒乓球-迭代对话">2.4 完整实录：一次真实的 5 轮“打乒乓球”迭代对话</a>
+<a class="toc-link toc-h2" href="#2-5-第二阶提问自评表-满分-8-分">2.5 第二阶提问自评表（满分 8 分）</a>
+<a class="toc-link toc-h2" href="#2-6-急救诊所-AI-回答不理想时-立刻用这-5-句-返工指令">2.6 “急救诊所”：AI 回答不理想时，立刻用这 5 句“返工指令”！</a>
+<a class="toc-link toc-h2" href="#2-7-跨场景对比-同一份-R-C-T-F-小学-初中-高中怎么写">2.7 跨场景对比：“同一份 R-C-T-F”，小学 / 初中 / 高中怎么写？</a>
+<a class="toc-link toc-h2" href="#2-8-真实前后对比档案-把-3-份-普通初稿-改写成-高质量指令">2.8 真实前后对比档案：把 3 份“普通初稿”改写成“高质量指令”</a>
+<a class="toc-link toc-h1" href="#第三阶-拆开黑盒子看懂原理-原来它这样-思考">第三阶 · 拆开黑盒子看懂原理：原来它这样“思考”！</a>
+<a class="toc-link toc-h2" href="#3-1-四层俄罗斯套娃-70-年-造脑-接力史">3.1 四层俄罗斯套娃 &amp; 70 年“造脑”接力史</a>
+<a class="toc-link toc-h2" href="#3-2-传统程序-vs-机器学习-vs-生成式大模型">3.2 传统程序 vs 机器学习 vs 生成式大模型</a>
+<a class="toc-link toc-h2" href="#3-3-机器怎么-练本领-三大拜师门派-神经网络投票小组">3.3 机器怎么“练本领”？三大拜师门派 + 神经网络投票小组</a>
+<a class="toc-link toc-h2" href="#3-4-彻底揭秘大语言模型-超级-词语接龙机">3.4 彻底揭秘大语言模型：超级“词语接龙机”！</a>
+<a class="toc-link toc-h2" href="#3-5-上下文窗口-温度旋钮-决定它-忘不忘事-稳不稳重">3.5 上下文窗口 &amp; 温度旋钮：决定它“忘不忘事、稳不稳重”</a>
+<a class="toc-link toc-h2" href="#3-6-人机能力大对照-AI-强在哪里-你又凭什么不可替代">3.6 人机能力大对照：AI 强在哪里，你又凭什么不可替代？</a>
+<a class="toc-link toc-h2" href="#3-7-第三阶通关测验-6-题">3.7 第三阶通关测验（6 题）</a>
+<a class="toc-link toc-h2" href="#3-8-常见-误解粉碎机-破除关于-AI-原理的-6-个流行谣言">3.8 常见“误解粉碎机”：破除关于 AI 原理的 6 个流行谣言！</a>
+<a class="toc-link toc-h2" href="#3-9-深度答疑室-同学最爱追问的-4-个-为什么">3.9 深度答疑室：同学最爱追问的 4 个“为什么？”</a>
+<a class="toc-link toc-h1" href="#第四阶-辨伪防骗与守界合规-穿上-AI-时代的防身铠甲">第四阶 · 辨伪防骗与守界合规：穿上 AI 时代的防身铠甲</a>
+<a class="toc-link toc-h2" href="#4-1-正式认识-AI-的四大天生盲区">4.1 正式认识 AI 的四大天生盲区</a>
+<a class="toc-link toc-h2" href="#4-2-防幻觉两大法宝-三步查证法-喂材料闭卷约束">4.2 防幻觉两大法宝：三步查证法 + 喂材料闭卷约束</a>
+<a class="toc-link toc-h2" href="#4-3-国家新规与防诈骗-看懂这两张-安全牌">4.3 国家新规与防诈骗：看懂这两张“安全牌”！</a>
+<a class="toc-link toc-h2" href="#4-4-校园与家庭学习-红绿灯法则-什么时候用才算数">4.4 校园与家庭学习“红绿灯法则”：什么时候用才算数？</a>
+<a class="toc-link toc-h2" href="#4-5-第四阶实战判案-6-道校园情景选择题">4.5 第四阶实战判案：6 道校园情景选择题</a>
+<a class="toc-link toc-h2" href="#4-6-随时抽查的-AI-侦探-5-项核验清单-开源字体速查表">4.6 随时抽查的“AI 侦探 5 项核验清单”+ 开源字体速查表</a>
+<a class="toc-link toc-h2" href="#4-7-深度补课-青少年使用-AI-的-心理健康与社交守护线">4.7 深度补课：青少年使用 AI 的“心理健康与社交守护线”</a>
+<a class="toc-link toc-h1" href="#第五阶-全学科赋能与效率工具箱-把-AI-变成-24-小时私教">第五阶 · 全学科赋能与效率工具箱：把 AI 变成 24 小时私教</a>
+<a class="toc-link toc-h2" href="#5-1-全学科万能节奏-四步黄金学习闭环">5.1 全学科万能节奏：四步黄金学习闭环</a>
+<a class="toc-link toc-h2" href="#5-2-五大学科-AI-实战剧本-即抄即用王牌提示词">5.2 五大学科 AI 实战剧本（即抄即用王牌提示词）</a>
+<a class="toc-link toc-h2" href="#5-3-效率工具箱-4-套让复习省力又牢靠的-学习魔法">5.3 效率工具箱：4 套让复习省力又牢靠的“学习魔法”</a>
+<a class="toc-link toc-h2" href="#5-4-一周实战示例-怎么把-AI-无痛融入每天放学后的-20-分钟">5.4 一周实战示例：怎么把 AI 无痛融入每天放学后的 20 分钟？</a>
+<a class="toc-link toc-h2" href="#5-5-学科进阶锦囊-6-个-只有会学的人才知道-的隐藏技巧">5.5 学科进阶锦囊：6 个“只有会学的人才知道”的隐藏技巧</a>
+<a class="toc-link toc-h1" href="#第六阶-动手造-AI-与创意项目-从使用者跃迁为造物者">第六阶 · 动手造 AI 与创意项目：从使用者跃迁为造物者</a>
+<a class="toc-link toc-h2" href="#6-1-分学段动手造-AI-实验室-亲眼摸到-智能-的螺丝钉">6.1 分学段动手造 AI 实验室：亲眼摸到“智能”的螺丝钉！</a>
+<a class="toc-link toc-h2" href="#6-2-少年-AI-创意工坊-三大跨学科-PBL-标杆项目">6.2 少年 AI 创意工坊：三大跨学科 PBL 标杆项目</a>
+<a class="toc-link toc-h2" href="#6-3-展望未来-AI-越强大-哪-5-项人类核心力越珍贵">6.3 展望未来：AI 越强大，哪 5 项人类核心力越珍贵？</a>
+<a class="toc-link toc-h2" href="#6-4-你的-工程级-实验记录表与-PBL-评分自检表">6.4 你的“工程级”实验记录表与 PBL 评分自检表</a>
+<a class="toc-link toc-h2" href="#6-5-真实排查锦囊-动手做实验卡住了怎么办">6.5 真实排查锦囊：动手做实验卡住了怎么办？</a>
+<a class="toc-link toc-h1" href="#附录-速查卡片-白话词典与家校共育百宝袋">附录 · 速查卡片、白话词典与家校共育百宝袋</a>
+<a class="toc-link toc-h2" href="#附录-A-36-张按场景分类的黄金提示词速查卡">附录 A：36 张按场景分类的黄金提示词速查卡</a>
+<a class="toc-link toc-h2" href="#附录-B-25-个-AI-高频术语白话图鉴">附录 B：25 个 AI 高频术语白话图鉴</a>
+<a class="toc-link toc-h2" href="#附录-C-家校-10-问-10-答-可打印-家庭-AI-友好使用公约">附录 C：家校 10 问 10 答 + 可打印《家庭 AI 友好使用公约》</a>
+<a class="toc-link toc-h2" href="#附录-D-24-项六阶-AI-素养自测评估表-网页版支持一键自动算分">附录 D：24 项六阶 AI 素养自测评估表（网页版支持一键自动算分！）</a>
+<a class="toc-link toc-h2" href="#附录-E-通关证书-延伸资源与合规声明">附录 E：通关证书、延伸资源与合规声明</a>
+<a class="toc-link toc-h2" href="#附录-F-教师与社团课教学参考-6-节标准-40-分钟社团课排期">附录 F：教师与社团课教学参考：6 节标准 40 分钟社团课排期</a>
+      <div class="stats-box">
+        <strong>v2 精编统计</strong><br>
+        8 篇文档 · <strong>30 幅高清图文</strong><br>
+        （10 幅场景插画 + 20 张中文图示）<br>
+        全书有效字词：约 36,675 字
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="chapter-section"><h1 id="中小学生-AI-成长全图解教程-v2-六阶螺旋-30-图精编版">中小学生 AI 成长全图解教程（v2 六阶螺旋 30 图精编版）</h1>
+<figure class="figure-card figure-img"><img src="assets/images/00-cover-ai-journey.png" alt="中小学生 AI 成长全图解教程封面主视觉" loading="eager"></figure>
+<blockquote><p><em>图 0-1：从拿起望远镜好奇发现，到学会提问、拆开黑盒子看懂原理、守住安全辨伪底线，最后请 AI 当学习教练并亲手创造作品！（注：本封面与图 1-1、1-4 由生成式 AI 工具辅助生成，其余 27 幅插画与中文知识图示为原创矢量作品）</em></p></blockquote>
+<hr>
+<h2 id="写给同学的话-为什么这本教程的顺序不一样">写给同学的话：为什么这本教程的顺序不一样？</h2>
+<p>嗨，未来的探索者！</p>
+<p>很多人学 AI 时，习惯按大人教材的顺序来：“先背一大堆历史和抽象原理 → 再学提问 → 最后才让你用。”可咱们中小学生学任何好玩的新本领——比如骑自行车、学滑板或者搭积木——真实顺手的顺序从来不是先背力学公式，而是：</p>
+<ol><li><strong>先戴好头盔和护膝（卷首 · 起飞安检）</strong>：骑车前先把隐私保护、账号安全与使用时间约定好！</li><li><strong>先推车玩两圈（第一阶 · 发现与初体验）</strong>：去家里和校园里找出隐藏的 AI，和它聊上人生中第一场有趣的破冰对话，顺便故意把它“问卡壳”一次！</li><li><strong>马上学会拐弯刹车（第二阶 · 把想法变成好提问）</strong>：趁着好奇心最旺，学一套超好用的提问积木法，亲眼看见“换句话问，回答瞬间升级”的速赢成就感！</li><li><strong>心里有疑问了再拆车看齿轮（第三阶 · 拆开黑盒子看懂原理）</strong>：你刚亲眼见过它一会儿像博士、一会儿数错字母——这时候再来揭秘它怎么玩“词语接龙”、怎么“打聚光灯”，你一定会拍桌子喊：“哦！原来是这么回事！”</li><li><strong>学会看红绿灯走斑马线（第四阶 · 辨伪防骗与守界合规）</strong>：懂了它为什么爱“一本正经胡说”，紧接着练成三步查证法、防换脸诈骗三招，认识国家标识新规 <strong>GB 45438-2025</strong> 和学习红绿灯！</li><li><strong>骑着它去远行（第五阶 · 全学科赋能）</strong>：安全合规地把 AI 请上书桌，变成五大学科的不剧透教练与复习管家！</li><li><strong>最后自己设计一辆更酷的车（第六阶 · 动手造 AI 与创意项目）</strong>：小学做零代码视觉分类，初中画决策树抓过拟合，高中亲手跑通纯 Python 情绪分类器并搞懂 RAG/Agent，再带队交付属于你的跨学科创意作品！</li></ol>
+<p><strong>记住全书最核心的一句话：工具越强大，驾驭工具的“人类大脑”就越珍贵。</strong></p>
+<hr>
+<h2 id="全书学习地图-六阶螺旋成长全景">全书学习地图：六阶螺旋成长全景</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d01-six-stage-spiral-roadmap.svg" alt="六阶螺旋真实学习路径全景地图" loading="eager"></figure>
+<p><em>图 0-2：六阶螺旋真实学习路径。最下方深蓝绿色底座是“起飞安检”，先筑牢隐私与公约再出发；往上六阶环环相扣，每爬高一阶，都可以用更清醒的眼光回头看懂上一阶。</em></p>
+<h3 id="篇章速览与建议时长">篇章速览与建议时长</h3>
+<div class="table-wrap"><table><thead><tr><th>篇章</th><th>核心主题</th><th>本阶收获</th><th>配套图示</th><th>建议时长</th></tr></thead><tbody><tr><td><strong>导读篇</strong></td><td>地图与起飞安检</td><td>选定学段路线，开机前先学会隐私五不发与脱敏</td><td>4 幅</td><td>20 分钟</td></tr><tr><td><strong>第一阶</strong></td><td>发现与初体验</td><td>分辨真 AI 与自动化，认识多模态，完成破冰三连</td><td>4 幅</td><td>1–1.5 小时</td></tr><tr><td><strong>第二阶</strong></td><td>把想法变成好提问</td><td>掌握 R-C-T-F、六大进阶技与 5 轮乒乓球迭代</td><td>4 幅</td><td>2 小时</td></tr><tr><td><strong>第三阶</strong></td><td>拆开黑盒子看懂原理</td><td>看懂套娃/简史/三轨机制/神经网络/Token/窗口/温度</td><td>7 幅</td><td>2.5 小时</td></tr><tr><td><strong>第四阶</strong></td><td>辨伪防骗与守界合规</td><td>掌握三步查证、防换脸、GB 45438-2025 与红绿灯</td><td>4 幅</td><td>2 小时</td></tr><tr><td><strong>第五阶</strong></td><td>全学科赋能与工具箱</td><td>四步学习闭环 + 五大学科教练剧本 + 4 套复习工具</td><td>2 幅</td><td>2–3 小时</td></tr><tr><td><strong>第六阶</strong></td><td>动手造 AI 与创意项目</td><td>小/初/高分级实验 + RAG/Agent + 三大 PBL 项目</td><td>5 幅</td><td>3–5 小时</td></tr><tr><td><strong>附录篇</strong></td><td>速查卡、词典与家校包</td><td>36 张提示词卡、25 词图鉴、公约、24 项互动自评</td><td>交互表</td><td>随时查阅</td></tr></tbody></table></div>
+<hr>
+<h2 id="分学段选路指南-你是哪支-探索小队">分学段选路指南：你是哪支“探索小队”？</h2>
+<p>网页版顶部还贴心地提供了 <strong>“全部 / 小学 / 初中 / 高中”</strong> 一键聚焦切换按钮！你可以随时只高亮自己年级的专属挑战：</p>
+<ul><li><strong><code>[小学探索角]</code></strong>：画面感强、零代码也能玩转。低年级（1–3 年级）建议家长共读操作；高年级（4–6 年级）可尝试独立记录。</li><li><strong><code>[初中进阶站]</code></strong>：加入结构化思维、多轮迭代、决策树与校园微调研，培养批判核验与跨学科合作力。</li><li><strong><code>[高中深潜区]</code></strong>：直通纯 Python 微型分类器代码、RAG 与智能体架构、法规思辨与专属学科智能体工程评测。</li></ul>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d02-grade-learning-matrix.svg" alt="分学段六阶学习规划矩阵" loading="eager"></figure>
+<p><em>图 0-3：从小学低段到高中的四档规划矩阵。请特别留意“每周建议时长”——用好 AI 靠的是每次清醒动脑，而不是熬夜刷屏幕。</em></p>
+<hr>
+<h2 id="写给家长与老师的话">写给家长与老师的话</h2>
+<aside class="callout callout-parent" data-grade="all"><div class="callout-title">👪 家长与老师导读</div><div class="callout-body"><p>本书既适合孩子自主阅读，也适合作为家庭亲子共读手册或学校信息科技/综合实践课拓展教材。我们建议您重点把握三条原则：</p>
+<ol><li><strong>先立边界，再给账号</strong>：在孩子发出第一句 AI 提问之前，请先花 10 分钟陪孩子一起看完下方的“起飞安检图”，并共同翻阅附录 C 里的《家庭 AI 友好使用公约》。</li><li><strong>多问过程，少盯答案</strong>：比起直接判断“是不是 AI 帮写的”，更有力量的提问是：“这个主意最开始你怎么想到的？”“你改了 AI 的哪几句？”“合上屏幕能讲给我听吗？”</li><li><strong>循序渐进，护眼优先</strong>：尊重孩子的认知发展阶段，不必让低年级硬背技术名词，也别让高中生只停留在语音讲笑话。同时坚持“20-20-20”护眼原则（每看屏幕 20 分钟，远眺约 6 米外 20 秒）。</li></ol>
+<p><strong>合规说明</strong>：本教程所有案例坚持客观审慎与青少年保护原则，不使用夸张极限宣传语；提及的第三方工具仅作客观举例，无商业推广合作关系。</p></div></aside>
+<hr>
+<h2 id="起飞安检-打开-AI-前的第一分钟必读">起飞安检：打开 AI 前的第一分钟必读！</h2>
+<p>就像飞行员起飞前一定会逐项检查安全带和仪表盘，在正式认识第一阶的 AI 之前，请先和爸爸妈妈一起过完这三道安全关！</p>
+<h3 id="安检-1-背熟-隐私五不发-并学会脱敏替换">安检 1：背熟“隐私五不发”并学会脱敏替换</h3>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d03-privacy-five-donts.svg" alt="起飞安检图：隐私五不发与数据脱敏小技巧" loading="eager"></figure>
+<p><em>图 0-4：左边五类信息坚决不能输入或上传给任何 AI；右边是超实用的“脱敏替换法”——想请 AI 帮改日记或作文时，先把真名、校名和小区门牌号换成化名！</em></p>
+<aside class="callout callout-safety" data-grade="all"><div class="callout-title">🛡️ 安全警示</div><div class="callout-body"><p><strong>未满 14 周岁及各平台规定的未成年人</strong>，请不要擅自注册陌生 AI 网站、小程序或下载山寨收费 App，也<strong>不要</strong>把身份证、验证码、正脸照或班级成绩表传给 AI。本教程全部练习只需家长协助选定 <strong>1–2 个正规合规平台的免费基础版</strong> 就能完整体验！</p></div></aside>
+<h3 id="安检-2-挑选正规合规的练习工具">安检 2：挑选正规合规的练习工具</h3>
+<div class="table-wrap"><table><thead><tr><th>工具类别</th><th>常见合规平台举例（客观列举，按需选用）</th><th>适用阶段与场景</th><th>使用提示</th></tr></thead><tbody><tr><td><strong>国内主流通用大模型</strong></td><td>豆包、Kimi、通义千问、文心一言、DeepSeek、智谱清言、腾讯元宝等</td><td>中文科普问答、古诗词理解、苏格拉底辅导、文档梳理</td><td>开启青少年/内容过滤模式，遵守各平台年龄条款</td></tr><tr><td><strong>国际主流学习平台</strong></td><td>Google Gemini、ChatGPT 等（须遵守所在地区合规要求与年龄政策）</td><td>英文口语阅读陪练、跨语言对照、开源编程学习</td><td>严格由家长管理账号与隐私设置</td></tr><tr><td><strong>零代码分类体验工具</strong></td><td>Teachable Machine（图像/声音分类）、Scratch 及其合规教学扩展</td><td>小学至初中体验“采集样本→训练→测试→泛化”</td><td>仅拍塑料瓶、纸团、树叶等物品，不拍他人正脸</td></tr><tr><td><strong>代码与排版工具</strong></td><td>Python 3（官方免费开源）、VS Code、支持开源字体的排版软件</td><td>高中运行 Python 分类器、制作科普绘本与展板</td><td>排版选用思源黑体 / 阿里巴巴普惠体等免费可商用字体</td></tr></tbody></table></div>
+<h3 id="安检-3-3-分钟检查清单-备好纸质-AI-探索笔记本">安检 3：3 分钟检查清单 + 备好纸质《AI 探索笔记本》</h3>
+<p>别怀疑，学 AI 最好的搭档是一本<strong>纸质笔记本和一支笔</strong>！建议把它分成 4 个标签区：<strong>① 神奇发现页　② 翻车捉虫页　③ 王牌提问页　④ 灵感火花页</strong>。</p>
+<p>出发前逐项打勾：</p>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我已经知道了自己所属的学习小队（小学低段 / 小学高段 / 初中 / 高中）</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我和家长/老师已经定好了每周练习时间与公共区域使用规则</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我已经选好 1–2 个正规工具并检查了隐私设置（昵称不含真名学校）</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我记住了“隐私五不发”，学会了发日记前先把真名住址换成化名</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我已经备好了《AI 探索笔记本》</span></label></li></ul>
+<p>头盔戴好了吗？安检绿灯亮起！<strong>“AI 探索号”正式起飞——先进入第一阶，去现实世界里发现身边隐藏的 AI 吧！</strong></p>
+<hr>
+<h2 id="补充站-起飞前常见小疑问与-三分钟亲子开场对话">补充站：起飞前常见小疑问与“三分钟亲子开场对话”</h2>
+<p>很多家长和同学在开机第一天心里还有几个小嘀咕，先花两分钟理清楚，出发会踏实得多！</p>
+<h3 id="给同学的-起飞约定-4-句小口诀">给同学的“起飞约定 4 句小口诀”</h3>
+<ol><li><strong>先问自己再问机</strong>：遇到新问题，哪怕只在草稿纸上写两个词，也比空着脑子直接发给 AI 强十倍。</li><li><strong>隐私脱敏成习惯</strong>：凡是要粘贴出去的日记、作文或表格，先扫描一遍有没有真名、班级、住址、电话与照片。</li><li><strong>不信“自信的语气”</strong>：AI 说话客气又流利，不代表它每句话都查过字典；重要的数字、诗句、史实和实验安全条件永远回头查教材。</li><li><strong>闹钟一响就合屏</strong>：每看屏幕 20 分钟起来喝口水、远眺窗外绿树 20 秒；AI 只是课余工具，球场、图书馆和好朋友的笑声永远排在前面！</li></ol>
+<h3 id="推荐的-3-分钟亲子共读开场对话-家长照着问就行">推荐的“3 分钟亲子共读开场对话”（家长照着问就行）</h3>
+<ul><li><strong>第 1 分钟（聊好奇）</strong>：“你觉得 AI 像动画片里的机器人，还是更像手机里的一个聪明助手？你最想让它帮你弄懂哪件平时不好意思问人的事？”</li><li><strong>第 2 分钟（立护盾）</strong>：“如果屏幕里突然弹出来一句‘告诉我你家住几楼几号，我给你寄礼物’，你会怎么做？”（陪孩子大声说一遍：<em>不填！关掉！喊爸妈！</em>）</li><li><strong>第 3 分钟（定小目标）</strong>：“这周我们不贪多，只在周三和周末各玩 20 分钟，完成第一阶的《家里 5 个 AI 大寻宝》贴纸记录，好不好？”</li></ul>
+<h3 id="不同设备怎么读这本教程最舒服">不同设备怎么读这本教程最舒服？</h3>
+<div class="table-wrap"><table><thead><tr><th>你手头的设备</th><th>推荐打开方式</th><th>特别好用的小功能</th></tr></thead><tbody><tr><td><strong>Windows / Mac 电脑</strong></td><td>双击桌面 <code>中小学生AI教程-网页版.lnk</code></td><td>左侧目录实时高亮、顶部<strong>小学/初中/高中</strong>一键聚焦、提示词一键复制、附录 D 自动计分</td></tr><tr><td><strong>平板电脑 / 手机</strong></td><td>把 <code>中小学生AI全链路成长教程.pdf</code> 传进文件/图书 App</td><td>护眼大字翻页顺滑，适合晚饭后亲子共读</td></tr><tr><td><strong>纸质彩印装订</strong></td><td>用 PDF 双面彩印（A4 留白已专门调优）</td><td>《家庭 AI 友好使用公约》、24 项自评表、通关证书可直接动笔勾画签字</td></tr></tbody></table></div>
+<h3 id="一年级到高三的-避坑心法速查">一年级到高三的“避坑心法速查”</h3>
+<ul><li><strong>小学低段（1–3 年级）</strong>：把 AI 当成会讲故事的“大百科播音员”，千万别让孩子独自刷开放社交式 AI 聊天频道，重点练<strong>口头表达清楚</strong>和<strong>分清真人与机器</strong>。</li><li><strong>小学高段（4–6 年级）</strong>：正是好奇心爆棚的黄金期！重点带孩子玩<strong>找错抓包游戏</strong>和<strong>零代码垃圾分类小识别器</strong>，建立“数据决定效果、机器也会出错”的科学直觉。</li><li><strong>初中（7–9 年级）</strong>：作业压力开始上来，最容易误踩“拍照搜答案/整篇代写”红灯！务必提前把<strong>苏格拉底不剧透提示词</strong>和<strong>四步学习闭环</strong>练成肌肉记忆。</li><li><strong>高中（10–12 年级）</strong>：把视野打开到<strong>系统思维、数据核验、代码实践与合规伦理</strong>——不仅会用工具，更学会评测工具、设计自己的学科智能体，并用真实研究性项目证明原创价值！</li></ul></section>
+<section class="chapter-section"><h1 id="第一阶-发现与初体验-把-AI-请出-科幻屏幕">第一阶 · 发现与初体验：把 AI 请出“科幻屏幕”</h1>
+<blockquote><p><strong>本阶目标</strong>：不急着背术语，先用眼睛和嘴巴去感受！跟踪小明普通的一天，用“三看口诀”辨清真 AI 与普通自动化，认识多模态 AI 六大感官家族，再完成人生中第一次有趣的<strong>破冰三连对话</strong>——最后故意把 AI “问卡壳”一次，为第三阶的拆盒解密埋下好奇小种子！</p></blockquote>
+<hr>
+<h2 id="1-1-清晨醒来-你已经遇见多少个-AI-了">1.1 清晨醒来，你已经遇见多少个 AI 了？</h2>
+<figure class="figure-card figure-img"><img src="assets/images/01-everyday-ai-world.png" alt="生活中的 AI 全景图" loading="eager"></figure>
+<blockquote><p><em>图 1-1：AI 不一定长着金属胳膊和两条腿，它早就悄悄藏进了书桌智能音箱、车内导航、公园拍照识花和天气预报云里。</em></p></blockquote>
+<p>跟着五年级的小明，一起给普通的一天装上“AI 探测雷达”：</p>
+<ul><li><strong>07:00 起床时刻</strong>：小明对着床头音箱喊：“今天要带雨伞吗？”音箱听懂他的童声（<strong>语音识别</strong>），结合最新气象判断降水概率（<strong>数据预测</strong>），用温暖的声音提醒：“上午十点后有阵雨，记得带伞哦！”（<strong>语音合成</strong>）</li><li><strong>07:35 上学路上</strong>：车载导航突然改道：“前方路段拥堵，已重新规划路线，预计节省 8 分钟。”它靠海量车辆实时速度变化预测拥堵趋势，悄悄替全家抢回了早读时间。</li><li><strong>08:10 校门口</strong>：妈妈刷脸解开共享单车或门禁（<strong>计算机视觉 / 人脸识别</strong>）。（小提醒：人脸属于敏感信息，正规系统应加密保护并允许改用刷卡/密码。）</li><li><strong>12:20 午休阅览室</strong>：小明遇到读不懂的英文绘本句子，用词典笔轻轻一扫，机器瞬间识别印刷字（<strong>OCR 光学字符识别</strong>），再结合上下文翻译成自然的中文。</li><li><strong>16:40 公园观察</strong>：科学课布置“认识校园植物”。小明拍了一朵路边小黄花，识花 App 1 秒内给出 3 个候选答案：“迎春花 / 连翘 / 探春”，还贴心提醒小明去数花瓣片数二次确认——你看，它知道自己有时会拿不准！</li><li><strong>18:30 晚餐后看视频</strong>：视频软件首页自动排出了《宇宙大探索》和折纸教程。这是<strong>推荐算法</strong>记住了全家平时的观看偏好。</li><li><strong>20:00 写完作业聊脑洞</strong>：小明在家长协助登录的 AI 对话工具里提问：“如果恐龙没有灭绝，它们会踢足球吗？”屏幕里的 AI 竟然现编了一段霸王龙当守门员、三角龙当后卫的爆笑故事！</li></ul>
+<aside class="callout callout-think" data-grade="all"><div class="callout-title">💡 思考小问号</div><div class="callout-body"><p><strong>推荐算法</strong>帮你找到爱看的科普视频，可如果它天天只推同样类型的搞笑短剧和小游戏，可能把你关进<strong>“信息茧房”</strong>——就像一只只装满同样东西的蚕茧，让你的眼界越来越窄、时间不知不觉溜走。聪明的同学会<strong>主动搜不同领域的新知识</strong>，并定好闹钟准时合上屏幕！</p></div></aside>
+<hr>
+<h2 id="1-2-火眼金睛-用-三看口诀-分清普通自动化-vs-真-AI">1.2 火眼金睛：用“三看口诀”分清普通自动化 vs 真 AI</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d04-real-ai-vs-automation.svg" alt="三看辨别口诀分清普通自动化 vs 真 AI" loading="eager"></figure>
+<p><em>图 1-2：记住“三看辨别口诀”——<strong>一看会不会认，二看会不会学，三看会不会变</strong>。如果规则是工程师完全写死的，它只是勤劳的“普通自动化机器”！</em></p>
+<h3 id="家庭与校园-10-项大寻宝挑战-先猜再核对">家庭与校园 10 项大寻宝挑战（先猜再核对！）</h3>
+<div class="table-wrap"><table><thead><tr><th>序号</th><th>生活中的设备或现象</th><th>答案判定</th><th>破案线索（用三看口诀检验）</th></tr></thead><tbody><tr><td>1</td><td>早上 7 点准时响起的电子闹钟</td><td>普通自动化</td><td>只死板判断“时间 == 7:00”，永远不会学习你的作息</td></tr><tr><td>2</td><td>走廊里有人拍手就亮的声控灯</td><td>普通自动化</td><td>音量超过门槛就通电，打雷也亮，不懂“是不是人”</td></tr><tr><td>3</td><td>手机相册自动把所有“猫猫”照片归到一起</td><td><strong>真 AI</strong></td><td>猫有各种花色姿态，写死几条规则办不到，它从样本学会认猫</td></tr><tr><td>4</td><td>按一下“=”秒算 <code>12345 × 67890</code> 的计算器</td><td>普通自动化</td><td>算得飞快，但算术规则完全写死，无需“学”</td></tr><tr><td>5</td><td>邮箱自动把骗子邮件扔进“垃圾箱”</td><td><strong>真 AI</strong></td><td>骗子每天换花招，系统不断从新举报邮件总结规律</td></tr><tr><td>6</td><td>空调设定 26°C，升到 28°C 自动制冷</td><td>普通自动化</td><td>经典温控开关，数值越界就触发制冷</td></tr><tr><td>7</td><td>超市门口你一靠近就滑开的自动门</td><td>普通自动化</td><td>感应物体移动就开门，推车纸箱飘过也照开</td></tr><tr><td>8</td><td>能听懂四川话、东北话的语音输入法</td><td><strong>真 AI</strong></td><td>每个人口音语速差异巨大，需要机器学习“听懂”千变万化声波</td></tr><tr><td>9</td><td>医院里帮医生在 X 光片圈出可疑阴影的系统</td><td><strong>真 AI</strong></td><td>学过海量脱敏医学影像特征，辅助医生把关</td></tr><tr><td>10</td><td>输入“在月球弹吉他的柴犬”现画出一幅插画</td><td><strong>真 AI（生成式）</strong></td><td>它没见过真柴犬上月球，却能把新概念组合创作出新画面</td></tr></tbody></table></div>
+<aside class="callout callout-lab" data-grade="all"><div class="callout-title">🧪 动手小实验</div><div class="callout-body"><p><strong>周末“家里 AI 大寻宝”</strong>：打开你的《AI 探索笔记本》“神奇发现页”，在家和上学路上再找 <strong>5 个</strong>上面表格没出现过的设备（例如扫地机器人、输入法联想词、洗衣机定时、智能门锁、天气预报），用“认 / 学 / 变”三个小标签判定它们；拿不准的先画个小问号，第三阶学完再回来破案！</p></div></aside>
+<hr>
+<h2 id="1-3-认识多模态-AI-大家族-不只是会-打字聊天">1.3 认识多模态 AI 大家族：不只是会“打字聊天”</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d05-multimodal-ai-family.svg" alt="多模态 AI 大家族：像人一样拥有六大感官绝活" loading="eager"></figure>
+<p><em>图 1-3：过去老软件往往“偏科”严重（画图只会画线、写字只会打字）；如今的<strong>多模态 AI（Multimodal AI）</strong>就像同时长了眼睛、耳朵、嘴巴和画笔，能打通文字、图像、声音、视频与代码！</em></p>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p>把图 1-3 里的六大感官连线到你自己的身体：文字 ↔ 读和写，视觉 ↔ 眼睛，图像 ↔ 手里的彩笔，语音 ↔ 耳朵和嘴巴，视频 ↔ 会动的小剧场，代码工具 ↔ 尺子和计算器。下次见到新工具，猜猜它用到了几项感官？</p></div></aside>
+<hr>
+<h2 id="1-4-第一次正式对话-像交一位博学的新笔友">1.4 第一次正式对话：像交一位博学的新笔友</h2>
+<figure class="figure-card figure-img"><img src="assets/images/02-first-chat-with-ai.png" alt="第一次与 AI 对话" loading="eager"></figure>
+<blockquote><p><em>图 1-4：屏幕里没有住着有血有肉的人，但它像一位随时乐意陪你聊恐龙、土星、古卷轴和音乐的智能百科笔友。</em></p></blockquote>
+<p>现在请打开家长协助选好的正规 AI 对话工具（小学低年级由家长打字、你来口述），完成这套超有趣的<strong>“破冰三连体验”</strong>：</p>
+<h3 id="体验-①-解锁-十万个为什么">体验 ①：解锁“十万个为什么”</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我是一名【小学/初中/高中】学生。请你用像讲睡前冒险故事一样有趣的语气，给我讲清楚：为什么天空在白天是蓝色的，到了傍晚日落时又会变成橘红色？字数 250 字以内，最后请反过来考我 1 道有趣的小问题。</code></pre></div>
+<p><strong>观察</strong>：它有没有在最后真的反问你？试着认真作答，看看它怎么互动！</p>
+<h3 id="体验-②-穿越时空-采访历史人物">体验 ②：穿越时空“采访历史人物”</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请你现在扮演北宋时期的科学家沈括（也可换成李白、张衡、居里夫人或牛顿）。我是一名穿越时空来采访你的小记者。请用符合人物性格但现代学生容易听懂的口吻打个招呼，分享你最自豪的 2 件观察或发明，每次回答简短一点，等我继续追问。</code></pre></div>
+<p><strong>观察</strong>：接着追问“写《梦溪笔谈》时你最难忘的一件怪事是什么？”——<strong>记住，和 AI 对话不是一问一答就关掉，而是你来我往！</strong>（顺手记住：后面我们会核查历史人物说的话是不是都真实发生过！）</p>
+<h3 id="体验-③-脑洞-科幻故事接龙">体验 ③：脑洞“科幻故事接龙”</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我们玩“科幻故事接龙”游戏！规则：每次你只写 3 句话，结尾留下悬念，再轮到我接 3 句话。主题是：《书包里的铅笔盒突然变成了一艘迷你潜水艇》。你先开个头！</code></pre></div>
+<p><strong>观察</strong>：轮到你接龙时，别只说“继续”，试着扔进一个超酷脑洞（比如“一只戴圆框眼镜的发光水母游过来，手里拿着我昨天弄丢的橡皮擦”）！</p>
+<hr>
+<h2 id="1-5-小彩蛋-故意把-AI-问卡壳-一次-埋下悬念">1.5 小彩蛋：故意把 AI “问卡壳”一次！（埋下悬念）</h2>
+<p>在跳进第二阶学习“怎么把话问得更漂亮”之前，先做一个超好玩的小测试，把你亲眼看到的现象抄进笔记本“翻车捉虫页”：</p>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请不要写代码，直接数一数：英文单词 &quot;blueberry&quot; 里有几个字母 b？&quot;strawberry&quot; 里有几个字母 r？&quot;assessment&quot; 里有几个字母 s？</code></pre></div>
+<p>然后再试试这一句：</p>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请告诉我我们学校门口最左边那家早餐铺明天早上 7 点卖不卖豆浆？</code></pre></div>
+<aside class="callout callout-think" data-grade="all"><div class="callout-title">💡 思考小问号</div><div class="callout-body"><p>哇！它刚刚明明能现编超精彩的潜水艇科幻故事，怎么遇到“数几个字母”或“明天早餐铺”却可能答错或者支支吾吾呢？先别急着查答案——记好你的<strong>第一现场证据</strong>！第二阶我们会先教你把它“用顺手”，到了<strong>第三阶</strong>拆开黑盒子时，你就会瞬间恍然大悟！</p></div></aside>
+<hr>
+<h2 id="1-6-分学段破冰小挑战">1.6 分学段破冰小挑战</h2>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p><strong>“猜动物”是/否小游戏</strong>：心里偷偷想一种动物（企鹅、水豚、穿山甲），告诉 AI：“每次只能问我 1 个‘是或否’的问题，最多问 10 次来猜我想的动物！”看看它怎么从大范围一步步缩小范围。</p></div></aside>
+<aside class="callout callout-junior" data-grade="junior"><div class="callout-title">🧭 初中进阶站</div><div class="callout-body"><p><strong>同一概念“三种语气大变身”</strong>：选一个课堂新概念（如“惯性”“细胞膜”或“商鞅变法”），分别让 AI 用 ① 给 8 岁小孩听的童话版、② 3 行考前速记清单、③ 辩论赛台词演绎版各讲一遍，对比哪版最好懂、哪版最怕牺牲严谨性。</p></div></aside>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p><strong>类比边界初探</strong>：选一个抽象概念（如“熵增定律”或“边际效用”），让 AI 给出定义和生活比喻后，追问一句：“<em>请自己指出刚才那个比喻在哪些地方不够严谨，甚至可能误导初学者？</em>”提前感受批判追问的威力！</p></div></aside>
+<hr>
+<h2 id="1-7-第一阶通关小测验-5-题">1.7 第一阶通关小测验（5 题）</h2>
+<ol><li><strong>下列哪项最符合“真 AI”的特征？</strong>   A. 到点就响的闹钟　B. 天黑亮起的光敏灯　C. 能听懂方言口音的语音输入法　D. 电子计算器</li><li><strong>推荐算法一直只推送你最爱看的游戏视频，最可能带来什么隐患？</strong>   A. 手机自动变蓝　B. 陷入“信息茧房”，视野变窄且耗费时间　C. 屏幕失灵　D. 电池变重</li><li><strong>关于“多模态 AI”，以下说法正确的是？</strong>   A. 只能输出纯文字　B. 能打通文字、图像、声音、视频等多种信息形式　C. 不需要提示词　D. 永远不出错</li><li><strong>以下哪项信息在首次体验 AI 对话时，绝不能发给它？</strong>   A. “为什么天空是蓝色的”　B. “扮演沈括打个招呼”　C. 自己真名、家庭住址和短信验证码　D. “我们玩故事接龙吧”</li><li><strong>在“体验②采访历史人物”结束后，最稳妥的心态是？</strong>   A. AI 演的故事肯定句句是正史　B. 觉得好玩，关键史实后面会去查课本或百科核实　C. 认为屏幕里真住着古人　D. 觉得 AI 是骗子再也不用了</li></ol>
+<details class="quiz-answer"><summary><strong>点击核对答案与解析</strong></summary><div class="quiz-answer-body"><ol><li><strong>C</strong>（A/B/D 均是规则写死的普通自动化，方言语音识别需从海量声波样本中学习规律）。</li><li><strong>B</strong>（推荐算法易让人困在单一偏好信息茧房，应主动搜索新领域并管理时间）。</li><li><strong>B</strong>（多模态打通“看听读写画算”等多种媒介渠道）。</li><li><strong>C</strong>（牢记导读篇的“隐私五不发”）。</li><li><strong>B</strong>（把 AI 当有趣助手，关键事实仍须回归权威资料核验）。</li></ol></div></details>
+<h3 id="第一阶打卡勋章">第一阶打卡勋章</h3>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我能用“三看口诀”分辨真 AI 和普通自动化，并在家里找出 5 个新例子</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我认识了多模态 AI 的六大感官绝活</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我完成了破冰三连体验 + 故意问卡壳测试，记进了《AI 探索笔记本》</span></label></li></ul>
+<p>体验完第一阶，是不是觉得 AI 特别有趣，但又觉得它有时候“听不太懂我真正想要什么”？立刻进入<strong>第二阶——学一套超爽的提问积木法，让你的每一次开口都正中靶心！</strong></p>
+<hr>
+<h2 id="1-8-真实对话实况示例-看看-第一句怎么接-第二句怎么追">1.8 真实对话实况示例：看看“第一句怎么接、第二句怎么追”</h2>
+<p>很多同学打开聊天框时容易“突然冷场”——打了一句“你好”以后就不知道该聊啥了。下面这段是三年级同学和妈妈一起完成的<strong>真实破冰接龙实录片段</strong>，照着这种轻松节奏玩就行：</p>
+<blockquote><p><strong>小朋友口述（妈妈代打）</strong>：<code>你好！我上小学三年级，特别喜欢恐龙。请你用不超过 100 字告诉我，霸王龙的短胳膊到底有没有用？最后反过来考我一个小问题。</code><br>
+<strong>AI</strong>：<code>霸王龙的前爪虽然短短的，但肌肉非常结实，能抓稳滑溜溜的猎物，也能在它趴着起身时帮忙撑一把！不过科学家现在还在继续研究它们是不是还有别的小本领。考考你：霸王龙每天吃肉还是吃树叶呀？</code><br>
+<strong>小朋友回答</strong>：<code>吃肉！它的牙齿像大锯子一样！那它跑得比我们学校的体育老师快吗？</code><br>
+<strong>AI</strong>：<code>你答对啦，霸王龙是凶猛的肉食恐龙！关于它能跑多快，科学家根据腿骨受力估算，成年霸王龙可能更擅长大步快走而不是像猎豹那样飞奔——所以如果是在操场赛跑，有些体育老师也许还能跟它拼一拼哦！你还可以去科学绘本或博物馆里查查最新研究怎么说。</code></p></blockquote>
+<p><strong>这段对话的 3 个加分小亮点</strong>：</p>
+<ol><li><strong>小朋友主动交代了自己的年级和兴趣</strong>（小学三年级 + 恐龙），所以 AI 用词刚刚好不晦涩；</li><li><strong>听到 AI 的回答后没有关掉，而是用生活里的“体育老师”继续追问</strong>，把抽象的奔跑速度一下子变成画面感满满的趣味对比；</li><li><strong>遇到科学界仍在争论的问题时</strong>，AI 坦诚说了“还在研究/可能”，你也养成顺手去博物馆或百科复核的好习惯！</li></ol>
+<h3 id="拓展寻宝小档案-校园和路上容易-看走眼-的-6-个设备">拓展寻宝小档案：校园和路上容易“看走眼”的 6 个设备</h3>
+<p>除了表格里的 10 项，下面这 6 个设备经常让人吵起来“它到底算不算真 AI”——来看看真相吧！</p>
+<div class="table-wrap"><table><thead><tr><th>容易看走眼的设备</th><th>它算真 AI 吗？</th><th>真实揭秘</th></tr></thead><tbody><tr><td><strong>定时自动浇花器</strong></td><td>普通自动化</td><td>按设定小时开水阀；除非接上土壤+气象预测学习模型，否则只是定时器</td></tr><tr><td><strong>输入法打字联想下一个词</strong></td><td><strong>真 AI（轻量语言模型）</strong></td><td>根据海量中文句子习惯和你的常用词，动态预测下一字/词的概率！</td></tr><tr><td><strong>微波炉“高火 2 分钟”</strong></td><td>普通自动化</td><td>倒计时结束就停，不管里面的牛奶有没有热过头</td></tr><tr><td><strong>扫地机器人规划避障路线</strong></td><td><strong>含 AI（视觉/建图算法）</strong></td><td>高端型号会用摄像头识别拖鞋、电线、猫砂盆并绕开（简单碰撞回弹型则只是普通自动化）</td></tr><tr><td><strong>银行 ATM 机吐钞票</strong></td><td>主体是传统程序</td><td>数钞、验证密码由严谨固定程序完成；但钞票真伪影像检测与可疑交易风控常融入 AI</td></tr><tr><td><strong>拍照美颜自动瘦脸/虚化背景</strong></td><td><strong>真 AI（计算机视觉）</strong></td><td>自动分辨哪部分像素是头发人物、哪部分是背后墙壁并精准抠图虚化</td></tr></tbody></table></div>
+<h3 id="AI-探索笔记本-第-1-页记录模板-可直接抄在纸本上">《AI 探索笔记本》第 1 页记录模板（可直接抄在纸本上）</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">【第一阶 · 我的发现与问号档案】
+记录日期：____ 年 __ 月 __ 日    我的小队：小学低 / 小学高 / 初中 / 高中
+
+1. 我新找到的 3 个真 AI 设备：① ________  ② ________  ③ ________
+   我判定它们是真 AI 的理由（认/学/变）：____________________________________
+2. 我找到的 2 个“假装很聪明”的普通自动化设备：① ________  ② ________
+3. 今天和 AI 聊天时最让我惊喜的一句话：____________________________________
+4. 今天我故意“问卡壳”它的地方（翻车现场）：________________________________
+5. 我最想在后面几阶弄明白的一个大问号：____________________________________</code></pre></div>
+<aside class="callout callout-parent" data-grade="all"><div class="callout-title">👪 家长与老师导读</div><div class="callout-body"><p>如果孩子在“故意问卡壳”测试里笑得特别开心（比如发现它居然数错 <code>strawberry</code> 里有几个 <code>r</code>），请顺势鼓励一句：“<strong>太厉害啦！连那么博学的 AI 都会犯这种小迷糊，以后我们用它是不是得多长个心眼？</strong>”——这份来自亲身体验的好奇与警惕，比枯燥叮嘱十遍“别全信 AI”有效得多！</p></div></aside>
+<hr>
+<h2 id="1-9-课后拓展-带爸爸妈妈一起玩的-3-分钟家庭-AI-观察站">1.9 课后拓展：带爸爸妈妈一起玩的“3 分钟家庭 AI 观察站”</h2>
+<p>除了自己找设备，其实爷爷奶奶、爸爸妈妈每天也在不知不觉用着 AI！今晚吃过晚饭，你可以当“家庭小小采访员”，问家里人下面 3 个问题并记在笔记本里：</p>
+<ol><li><strong>问爸爸/妈妈</strong>：“您平时在手机上用过最省事的智能小功能是什么？（比如语音转文字、拍照翻译菜单、车机避堵、扫账单记账）您有没有遇到过它认错闹笑话的时候？”</li><li><strong>问爷爷/奶奶</strong>：“如果手机可以帮您做一件小事（比如放大字朗读新闻、提醒吃药天气、识别菜谱），您最希望它帮什么？您又最担心它哪一点不安全？”（提示：顺便帮长辈复习一次“<strong>不信 AI 换脸假急电、不随便念短信验证码</strong>”！）</li><li><strong>写下你的观察小结</strong>：你会惊喜地发现——<strong>AI 最温暖的价值，从来不是炫技，而是悄悄帮身边的普通人省一点力、多一份便利！</strong></li></ol>
+<h3 id="小朋友常问的-3-个-脑洞十万个为什么">小朋友常问的 3 个“脑洞十万个为什么”</h3>
+<ul><li><strong>问：语音助手为什么叫它“嘿，小X”它才醒，平时不叫它会不会偷听？</strong>   <strong>答</strong>：正规合格的智能音箱通常在机身内部用一块极小的低功耗芯片，只在本地循环监听那一两个“唤醒词”；只有听到唤醒词、指示灯亮起来后，才开始把后面的正式提问发送到服务器处理。如果还不放心，很多音箱机身背面都有<strong>物理关闭麦克风按钮</strong>，一按就安心！</li><li><strong>问：为什么有时候我说四川话或语速特别快，AI 会把“吃饭没”听成“气炸没”？</strong>   <strong>答</strong>：因为语音识别也要靠“训练样本”。如果它听过的普通话录音特别多、听过的某地土话录音比较少，遇到口音重或环境吵时就容易猜偏——这也是第四阶要讲的“数据样本不均衡”带来的小毛病。</li><li><strong>问：同样叫 AI，为什么有的软件能画画、有的只能聊天？</strong>   <strong>答</strong>：就像学校里音乐老师擅长弹琴、体育老师擅长打篮球一样，不同工具背后接入的模型“专长模块”不一样；而现在越来越多的多模态工具开始把“听、说、读、写、画、算”整合进同一个窗口里啦！</li></ul></section>
+<section class="chapter-section"><h1 id="第二阶-把想法变成好提问-速赢沟通与多轮迭代">第二阶 · 把想法变成好提问：速赢沟通与多轮迭代</h1>
+<blockquote><p><strong>本阶目标</strong>：趁着好奇心最旺，马上收获“用好 AI 的第一份巨大成就感”！掌握<strong>万能提问法 R-C-T-F</strong>、看懂 5 组跨学科“青铜 → 王者”逐句改造、解锁<strong>六大进阶组合技</strong>，再跟着一次真实的 <strong>5 轮乒乓球式迭代对话</strong>，学会把脑子里的模糊想法一点点打磨成惊艳作品！</p></blockquote>
+<hr>
+<h2 id="2-1-为什么换一句话问-回答就差这么远">2.1 为什么换一句话问，回答就差这么远？</h2>
+<figure class="figure-card figure-img"><img src="assets/images/03-prompt-magic-formula.svg" alt="提示词工坊：四块拼图蓝图" loading="eager"></figure>
+<blockquote><p><em>图 2-1：提示词（Prompt）不是玄学咒语，而是你递给 AI 的“施工蓝图”。蓝图拼图越严丝合缝，AI 帮你搭出的成果就越贴近你心中的理想模样！</em></p></blockquote>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d06-prompt-rcft-framework.svg" alt="万能提问法 R-C-T-F 四色积木拆解图" loading="eager"></figure>
+<p><em>图 2-2：把任何稍复杂的学习或创作愿望拆成 4 块积木——<strong>角色（R）+ 背景（C）+ 任务（T）+ 格式与约束（F）</strong>。就像去面馆点餐：只喊“来碗好吃的”，厨师只能瞎蒙；说清“微辣、少盐、不要香菜、加个荷包蛋”，端上来的才是刚刚好！</em></p>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d07-bad-vs-good-prompt-compare.svg" alt="一眼看穿差距：青铜模糊提问 vs 王者精准提问" loading="eager"></figure>
+<p><em>图 2-3：左右一对比，效果立竿见影！同样的 10 秒打字时间，多了“不要剧透 / 不要重写 / 说清年级和卡点”这几个小约束，AI 就从“害你偷懒的代写机器”摇身一变成了“点醒你的超级私教”。</em></p>
+<hr>
+<h2 id="2-2-跨学科实战-5-组-青铜-王者-提示词逐句改造">2.2 跨学科实战：5 组“青铜 → 王者”提示词逐句改造</h2>
+<p>直接对照下面五组校园真实案例，看看 R-C-T-F 怎么逐块拼装起来：</p>
+<h3 id="案例-1-语文-作文不代写评改">案例 1（语文 · 作文不代写评改）</h3>
+<ul><li><strong>青铜</strong>：<code>帮我改一下这篇作文。</code>（结果：被整篇重写，不像你的声音。）</li><li><strong>王者</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位擅长鼓励学生的语文作文评改老师。
+[C] 我上小学五年级，下面是我自己写的 400 字草稿《第一次炒鸡蛋》（已脱敏），我觉得中间过程有点干巴巴。
+[T] 请绝不要替我重写整篇！先肯定我写得最生动的 2 个句子，再指出 3 个可以加入“动作、声音或心理描写”的位置，每个位置只给我 1 个五感提问启发。
+[F] 用编号清单呈现，语气亲切，300 字以内。
+我的草稿：【粘贴草稿】</code></pre></div>
+<h3 id="案例-2-数学-错题诊断不剧透">案例 2（数学 · 错题诊断不剧透）</h3>
+<ul><li><strong>青铜</strong>：<code>解方程 3(x-2)+4 = 2x+5</code>（结果：抄得爽，下次照样漏乘！）</li><li><strong>王者</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位耐心的初中数学苏格拉底教练。
+[C] 我上初一，这是我自己的步骤：3x-2+4=2x+5 → 3x+2=2x+5 → x=3。老师判错了，但我找不到错在哪。
+[T] 请不要直接给正确解法！先肯定我对的部分，再用 1 个提示问题引导我自己发现第一步去括号时漏掉了什么。
+[F] 一次只问 1 个引导问题，80 字以内，等我回复再继续。</code></pre></div>
+<h3 id="案例-3-英语-易混单词区分">案例 3（英语 · 易混单词区分）</h3>
+<ul><li><strong>青铜</strong>：<code>给我 20 个中考单词。</code>（结果：冷冰冰中文表，三天忘光！）</li><li><strong>王者</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位幽默的双语记忆教练。
+[C] 我是初三学生，总混淆 achieve、receive、believe、deceive 四个拼写相近的动词。
+[T] 请用“拼写规律口诀 + 一句校园搞笑例句”帮我区分，再出 4 道挖空小测验。
+[F] 先用表格对比易错字母，再列 4 道题，暂不公布答案，等我作答后批改。</code></pre></div>
+<h3 id="案例-4-物理-反直觉概念解密">案例 4（物理 · 反直觉概念解密）</h3>
+<ul><li><strong>青铜</strong>：<code>什么叫摩擦力？</code>（结果：背定义，走路摩擦力方向照样错。）</li><li><strong>王者</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位爱做趣味实验的初中物理老师。
+[C] 我总是搞不明白为什么人向前走路时，地面对鞋底的摩擦力反而是向前的！
+[T] 请用“穿滑溜溜袜子在冰面想往前迈步”的体感解释原因，并对比静摩擦与滑动摩擦的判断方法。
+[F] 分“生活体感 → 原理解密 → 1 道快问快答”三段，350 字以内。</code></pre></div>
+<h3 id="案例-5-历史-因果时空梳理">案例 5（历史 · 因果时空梳理）</h3>
+<ul><li><strong>青铜</strong>：<code>说说丝绸之路的作用。</code>（结果：大段抄书腔，考场用不上。）</li><li><strong>王者</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位擅长画知识地图的历史编辑。
+[C] 我是高中生，需要从“政治、经济、文化、物种”四个维度复习汉代丝绸之路的双向影响。
+[T] 请做一张双向交流对比表（中国输出 / 传入中国），再加 1 条答题最易写偏的误区提醒。
+[F] 表格 + 1 条提醒，并注明哪些具体年份或物产传入朝代需要我对照统编版教材核实。</code></pre></div>
+<hr>
+<h2 id="2-3-六大进阶提问组合技-从-会问-跃迁为-提问高手">2.3 六大进阶提问组合技：从“会问”跃迁为“提问高手”</h2>
+<p>当你觉得 R-C-T-F 已经得心应手，试着给它叠加下面任意一招“技能卡”：</p>
+<div class="table-wrap"><table><thead><tr><th>组合技</th><th>一句话玩法</th><th>什么时候最管用？</th></tr></thead><tbody><tr><td><strong>① 给例子法（Few-shot）</strong></td><td>先丢给它 2 个你喜欢的样例，再让它照样生成</td><td>想要统一格式、文风、科普卡片风格时</td></tr><tr><td><strong>② 思维链（CoT）</strong></td><td>加上“请一步一步写出思考过程并自检前提”</td><td>做复杂逻辑推理题、应用题分析时</td></tr><tr><td><strong>③ 苏格拉底反问法</strong></td><td>规定“不许直接给答案，每次只问我 1 个小提示”</td><td>自己想真正学懂难题、拒绝被动抄写时</td></tr><tr><td><strong>④ 大任务拆解法</strong></td><td>把大报告拆成“定假设 → 列问卷 → 理数据 → 写大纲”分 4 次问</td><td>一次要太多导致 AI 回答敷衍空洞时</td></tr><tr><td><strong>⑤ 费曼反转角色</strong></td><td>让 AI 演二年级好奇宝宝，由<strong>你来讲课、它来追问漏洞</strong></td><td>考前检验自己是不是“真懂而非背熟”时</td></tr><tr><td><strong>⑥ 红队自我纠错</strong></td><td>追问“换上严格评委帽子，狠狠挑出你刚才方案最弱的 3 个漏洞”</td><td>打磨演讲稿、辩论词、科创项目方案时</td></tr></tbody></table></div>
+<h4 id="复制即试-少样本-Few-shot-费曼反转示范">复制即试：少样本（Few-shot）+ 费曼反转示范</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请仿照下面 2 个样例的格式，把“惯性、光合作用、日食”写成科普小卡片：
+【示例 1】概念：回声 ｜ 一句话比喻：声音撞到山壁弹回来的“乒乓球” ｜ 生活线索：空旷体育馆喊话
+【示例 2】概念：霜 ｜ 一句话比喻：水蒸气太冷直接跳级结成的“冰晶小毯子” ｜ 生活线索：深秋清晨草叶</code></pre></div>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我们玩“我当小老师”游戏！请你扮演一位聪明好奇、但完全没学过《水循环》的小学二年级学生。我来给你讲蒸发、凝结和降水；只要我说得太深奥、跳过步骤或讲错了，你就举手礼貌追问我！现在开始听我讲……</code></pre></div>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p>记住一个超短的<strong>“三句话魔法咒语”</strong>就够你横着走啦：<strong>“我上 X 年级，请用 ______ 的比喻讲 ______，最后考我 1 道小题！”</strong> 不必一开始硬凑 4 个字母，好玩有效最重要！</p></div></aside>
+<hr>
+<h2 id="2-4-完整实录-一次真实的-5-轮-打乒乓球-迭代对话">2.4 完整实录：一次真实的 5 轮“打乒乓球”迭代对话</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d08-multi-turn-iteration-flow.svg" alt="像打乒乓球一样对话：5 轮多轮迭代打磨流程图" loading="eager"></figure>
+<p><em>图 2-4：真正用好 AI 的秘密不是“憋出一句神仙提示词”，而是像打乒乓球一样你来我往打 3–5 轮！看看初一同学林小夏怎么把《校园垃圾分类 3 分钟演讲稿》从空白打磨到能自信登台：</em></p>
+<ul><li><strong>第 1 轮（定骨架，先不写全文）</strong>   &gt; <strong>小夏</strong>：<code>你是校园环保演讲老师。我要在初一班会做 3 分钟垃圾分类演讲，同学们常把奶茶杯和沾油餐盒扔错进可回收桶。先别写全文，给我 2 个不同的切入角度和三段式提纲。</code> &gt; <strong>AI</strong>：提供角度 A（悬念痛点：“你刚扔进蓝色桶的奶茶杯，正在毁掉一车废纸”）和角度 B（拟人故事：“一只塑料瓶的奇幻自白”）。</li><li><strong>第 2 轮（人类拍板，塞进真见闻）</strong>   &gt; <strong>小夏</strong>：<code>喜欢角度 A 的悬念 + 角度 B 的一点幽默！我昨天午休亲眼看到食堂蓝色桶里泡了半杯柠檬水。按 3 分钟（约 550 字口语）起草初稿，结尾用“倒、擦、分”三字口诀。</code> &gt; <strong>AI</strong>：生成融入“柠檬水泡坏废纸”画面的 560 字初稿。</li><li><strong>第 3 轮（敏感抓包！剔除可疑假数字）</strong>   &gt; <strong>小夏</strong>：<code>等等，你写“一杯污渍能让 100 公斤再生纸报废”——这个数字有权威来源吗？如果不确定就立刻删掉，改成严谨定性表述，或者提醒我去查哪个官网。</code> &gt; <strong>AI</strong>：立刻致歉承认“100 公斤”系未经核实的估算数字，改为“<em>一杯没倒空的饮料一旦泼洒，就可能污染周围一整叠干净废纸，让它们失去回收价值</em>”，并建议核查本地环卫局官方指引。</li><li><strong>第 4 轮（红队挑刺 + 口语化）</strong>   &gt; <strong>小夏</strong>：<code>扮演台下容易走神的初一男生听一遍，圈出哪 2 句像“背课文/说教”，改成更轻松自然能逗笑大家的口语，并在合适位置标出 [停顿][举奶茶杯道具]。</code></li><li><strong>第 5 轮（人类终稿 + 模拟答辩）</strong>   &gt; <strong>小夏</strong>：<code>我读了两遍，按自己的习惯改好了终稿。最后请帮我想 2 个同学可能会反问的刁钻问题，让我提前练练！</code> &gt; <strong>AI</strong>：抛出 <em>“洗奶茶杯不是浪费水吗？”</em> 与 <em>“实在分不清放哪类怎么办？”</em>，帮小夏把环保逻辑彻底想透！</li></ul>
+<aside class="callout callout-junior" data-grade="junior"><div class="callout-title">🧭 初中进阶站</div><div class="callout-body"><p><strong>立刻复盘第 3 轮！</strong> 你有没有发现，哪怕你问得再标准，AI 还是顺嘴编了一个听起来特像真的“100 公斤”？<strong>它为什么会这么干？</strong> 记下这个大大的问号，翻到下一阶，我们马上用工具拆开它的黑盒子！</p></div></aside>
+<hr>
+<h2 id="2-5-第二阶提问自评表-满分-8-分">2.5 第二阶提问自评表（满分 8 分）</h2>
+<p>选出你刚才练过的最得意的一次对话，逐条打分（做到 1 项得 1 分）：</p>
+<div class="table-wrap"><table><thead><tr><th>序号</th><th>自评检查项</th><th>打勾</th></tr></thead><tbody><tr><td>1</td><td>设定了合适的角色（R）或语气要求</td><td>[ ]</td></tr><tr><td>2</td><td>说清了年级、基础、受众或卡点背景（C）</td><td>[ ]</td></tr><tr><td>3</td><td>使用了清晰的任务动词（T）</td><td>[ ]</td></tr><tr><td>4</td><td>限定了格式、字数或“先别剧透/别重写”约束（F）</td><td>[ ]</td></tr><tr><td>5</td><td>进行过至少 2 轮来回追问打磨，而非第 1 句直接抄走</td><td>[ ]</td></tr><tr><td>6</td><td>主动加入了自己真实的观察、草稿或已知条件</td><td>[ ]</td></tr><tr><td>7</td><td>警惕并核查了数字/出处/步骤是否合理</td><td>[ ]</td></tr><tr><td>8</td><td>全程未输入个人或他人隐私信息</td><td>[ ]</td></tr></tbody></table></div>
+<ul><li><strong>6–8 分</strong>：恭喜晋级“提示词小指挥官”！</li><li><strong>3–5 分</strong>：很棒的起步，下次多加一条“禁止剧透”或“红队挑刺”试试。</li><li><strong>0–2 分</strong>：照着 2.2 节的 5 组模板选 1 个你自己的学习难题改写一遍吧！</li></ul>
+<h3 id="第二阶打卡勋章">第二阶打卡勋章</h3>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我能流畅用 R-C-T-F 改造模糊提问</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我亲手试过至少 2 种进阶组合技（如少样本、苏格拉底反问、费曼反转或红队挑刺）</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我体会到了“多轮打磨 + 人类注入真细节”的巨大威力</span></label></li></ul>
+<p>现在你已经把 AI 用得挺顺手啦！心里是不是也攒了一肚子问号：“它到底是不是真懂我说的话？为什么能把演讲稿写得这么顺，却还是会编出‘100 公斤’、数错单词字母？”——<strong>走！进入第三阶：一起拆开 AI 的黑盒子，亲眼看看里面的神奇齿轮！</strong></p>
+<hr>
+<h2 id="2-6-急救诊所-AI-回答不理想时-立刻用这-5-句-返工指令">2.6 “急救诊所”：AI 回答不理想时，立刻用这 5 句“返工指令”！</h2>
+<p>很多同学拿到第一版回答觉得“太长了”“看不懂”“像机器人念稿”，就直接关掉窗口重来。其实大可不必！只要顺手敲进下面这 5 句<strong>“急救返工指令”</strong>中的任意一句，同一段对话马上焕然一新：</p>
+<div class="table-wrap"><table><thead><tr><th>你遇到的糟心情况</th><th>直接发给 AI 的“急救返工指令”</th><th>为什么立竿见影？</th></tr></thead><tbody><tr><td><strong>回答太长像文字墙</strong></td><td><code>太长啦！请压缩到 150 字以内，只留 3 条最核心的短句，用编号清单呈现。</code></td><td>强行逼模型筛掉废话、提炼骨架</td></tr><tr><td><strong>用词太深听不懂</strong></td><td><code>“【某词】”我没学过！请换成一个小学四年级同学在厨房或操场就能见到的例子重讲。</code></td><td>锚定受众认知水平和生活场景</td></tr><tr><td><strong>语气太说教、假大空</strong></td><td><code>请删掉所有“总而言之”“意义重大”之类的套话，改成像好朋友面对面聊天一样自然。</code></td><td>精准拉黑高频模板套词</td></tr><tr><td><strong>漏掉了关键条件</strong></td><td><code>你刚才漏掉了【某条件，如：周末只复习 30 分钟/先不给答案】，请补上后重新输出这一部分。</code></td><td>提醒模型重新把聚光灯打回遗漏项</td></tr><tr><td><strong>想看完全不同的新思路</strong></td><td><code>请先忘掉刚才那个常规想法，换一个更出人意料、但仍然合情合理的角度再给 2 个方案！</code></td><td>跳出最高概率平庸答案，激发出彩灵感</td></tr></tbody></table></div>
+<hr>
+<h2 id="2-7-跨场景对比-同一份-R-C-T-F-小学-初中-高中怎么写">2.7 跨场景对比：“同一份 R-C-T-F”，小学 / 初中 / 高中怎么写？</h2>
+<p>同样是请 AI 帮忙理解 <strong>“地球为什么有四季变化”</strong>，不同年级同学只需要调整 <code>[C] 背景</code> 和 <code>[F] 要求</code>，就能拿到完全为自己量身定制的答案：</p>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p><code>你是一位爱讲动画故事的科普姐姐。我上小学四年级，总是以为夏天热是因为地球离太阳更近了！请用“手电筒斜着照墙 vs 直着照墙”的客厅小实验告诉我真正的原因，180 字以内，最后考我 1 道判断题。</code></p></div></aside>
+<aside class="callout callout-junior" data-grade="junior"><div class="callout-title">🧭 初中进阶站</div><div class="callout-body"><p><code>你是初中地理老师。我上初一，需要把“黄赤交角、太阳直射点移动、昼夜长短变化、四季更替”四件事串成一条因果链。请用“① → ② → ③ → ④”箭头流程图文字版呈现，再提醒我南半球和北半球的季节差异陷阱。</code></p></div></aside>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p><code>你是高中地理与天文交叉复习教练。请区分“近日点/远日点”对太阳辐射的影响与“正午太阳高度角/昼长”对地面接收热量总量的贡献差异；指出 1 个常见计算误区，并出 1 道结合某北纬 40° 城市夏至/冬至正午太阳高度角的定量计算题（暂不给答案）。</code></p></div></aside>
+<h3 id="本阶加练-你的-3-张-万能开头卡">本阶加练：你的 3 张“万能开头卡”</h3>
+<p>建议抄进《AI 探索笔记本》“王牌提问页”，以后随时拿出来填空：</p>
+<ol><li><strong>想学懂概念</strong>：<code>我是【年级】，总搞混【A】和【B】，请用【熟悉的生活比喻】对比表格讲清楚，并出 2 题考我（暂不剧透）。</code></li><li><strong>想检查自己的作品</strong>：<code>这是我自己的【草稿/思路/代码】，绝不要替我整篇重写！先夸 2 个亮点，再提 3 个具体的改进追问。</code></li><li><strong>想把复杂任务变轻松</strong>：<code>我想完成【大目标】，但我不知从哪下手。先别直接写成品！请拆成 4 个每次 15 分钟的小步骤，并先陪我完成第 1 步。</code></li></ol>
+<hr>
+<h2 id="2-8-真实前后对比档案-把-3-份-普通初稿-改写成-高质量指令">2.8 真实前后对比档案：把 3 份“普通初稿”改写成“高质量指令”</h2>
+<p>下面再给你 3 组平时同学最常遇到的真实生活场景，先自己想 10 秒怎么改，再看右侧答案对比！</p>
+<h3 id="场景-A-帮我规划周末春游攻略-生活规划类">场景 A：帮我规划周末春游攻略（生活规划类）</h3>
+<ul><li><strong>改造前</strong>：<code>周末去公园玩，帮我安排行程。</code></li><li><strong>改造后</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位擅长带亲子家庭出游的活动策划师。
+[C] 我们一家 3 口（带一名小学三年级孩子），这周六准备去市区大型生态公园玩 4 小时，预算尽量节俭，孩子最喜欢看鸟和骑平衡车。
+[T] 请帮我排一张轻松不赶路的半天时间表，并列 5 项出门前必带物品清单。
+[F] 用表格呈现时间段和活动，提醒我们出行前自行查询公园实时开放时间与天气预报，不要编造具体票价或不存在的展馆名称。</code></pre></div>
+<h3 id="场景-B-读不懂一篇科普报道-阅读提炼类">场景 B：读不懂一篇科普报道（阅读提炼类）</h3>
+<ul><li><strong>改造前</strong>：<code>总结一下这篇文字。</code></li><li><strong>改造后</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位把专业新闻改写成儿童百科的科普编辑。
+[C] 我上初一，下面是一段关于“深海探测器”的新闻（已删掉人名与隐私）：【粘贴原文】。
+[T] 请严格只依据这段原文，用“1 句大白话总概括 + 3 个最令人惊讶的数据/事实 + 2 个原文里出现但没解释清楚的专业词解释”帮我读懂。
+[F] 280 字以内，不要补充原文没提到的数字！</code></pre></div>
+<h3 id="场景-C-班级主题班会破冰小游戏-校园组织类">场景 C：班级主题班会破冰小游戏（校园组织类）</h3>
+<ul><li><strong>改造前</strong>：<code>推荐几个班会游戏。</code></li><li><strong>改造后</strong>：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">[R] 你是一位富有创意的初中班主任助理。
+[C] 我们班 40 名同学，周五班会在普通教室（不方便搬动桌椅），需要 1 个 8 分钟的破冰互动小游戏，主题是“学会倾听与协作”。
+[T] 请设计 2 个无需购买昂贵道具、人人都能参与的游戏方案，每个写清规则、所需材料和最容易冷场的 1 个避坑提示。
+[F] 用清晰编号清单呈现，总字数 400 字以内。</code></pre></div>
+<h3 id="避开-过度写长提示词-的小误区">避开“过度写长提示词”的小误区</h3>
+<p>不少同学刚学会 R-C-T-F 后容易走极端——连问一句“<em>水的沸点在标准大气压下是多少度</em>”也要写两百字角色设定！记住灵活判断：<strong>简单客观常识直接短问就好；涉及教学引导、写作修改、计划设计、防幻觉约束时，再请出 R-C-T-F 四积木！</strong></p></section>
+<section class="chapter-section"><h1 id="第三阶-拆开黑盒子看懂原理-原来它这样-思考">第三阶 · 拆开黑盒子看懂原理：原来它这样“思考”！</h1>
+<blockquote><p><strong>本阶目标</strong>：前两阶你已经亲眼见过 AI 有多神奇（现编科幻故事、润色演讲稿），也亲手抓到它怎么翻车（数错字母、顺嘴编“100 公斤”）。现在正是揭秘的绝佳时机！靠 7 幅超直观图解和生活比喻，一次看穿 <strong>AI 套娃与 70 年简史、传统程序 vs 机器学习 vs 大模型、三大拜师门派、神经网络投票小组、LLM 词语接龙流水线、书桌窗口与温度旋钮</strong>！</p></blockquote>
+<hr>
+<h2 id="3-1-四层俄罗斯套娃-70-年-造脑-接力史">3.1 四层俄罗斯套娃 &amp; 70 年“造脑”接力史</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d09-ai-nesting-dolls-and-timeline.svg" alt="AI 四层俄罗斯套娃与 70 年冒险时间轴" loading="eager"></figure>
+<p><em>图 3-1：上半部用 4 层套娃秒懂 AI、ML、DL、LLM 谁包着谁；下半部用时间轴记住——今天的对话式大模型不是突然蹦出来的魔法，而是一代代科学家接力了 70 多年的结晶！</em></p>
+<ul><li><strong>最外层 AI（人工智能）</strong>：让机器表现得有点“像人一样感知、推理、下棋或创作”的所有技术总称。</li><li><strong>第二层 ML（机器学习）</strong>：不再靠工程师苦哈哈地把规则一条条写死，而是喂给计算机大量例子，让它<strong>自己总结规律</strong>。</li><li><strong>第三层 DL（深度学习）</strong>：用很多层模仿神经元连接的计算网络，特别擅长认图、听声和翻译。</li><li><strong>最里层 LLM / 生成式 AI（大语言模型）</strong>：读完几乎一座超大型图书馆的人类文本与代码后，能理解上下文并<strong>创作全新文字、图像、声音和程序</strong>。</li></ul>
+<hr>
+<h2 id="3-2-传统程序-vs-机器学习-vs-生成式大模型">3.2 传统程序 vs 机器学习 vs 生成式大模型</h2>
+<figure class="figure-card figure-img"><img src="assets/images/04-how-ai-learns-metaphor.svg" alt="机器学习比喻：海量猫狗卡片流进透明小机器人分拣" loading="eager"></figure>
+<blockquote><p><em>图 3-2：教电脑认猫怎么最省力？给透明小机器人看海量标好答案的猫猫和狗狗照片，让它自己拧动体内的发光节点与旋钮“练眼神”，学会把从没见过的新照片也准确分进对应的篮子！</em></p></blockquote>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d10-ai-vs-traditional-program.svg" alt="传统程序 vs 机器学习 vs 生成式大模型对比图" loading="eager"></figure>
+<p><em>图 3-3：三条轨道彻底区分本质——传统程序靠<strong>“人类写死规则”</strong>，机器学习靠<strong>“看数据学规则”</strong>，生成式大模型靠<strong>“学海量规律并创作新内容”</strong>。</em></p>
+<p>想象一下：如果你硬用传统程序写规则认猫——“尖耳朵 + 胡须 + 四条腿 + 长尾巴 = 猫”——结果它把狐狸和小狗也认成了猫，遇到背对着镜头的折耳猫又瞎了眼！机器学习换了一条路：直接喂 10 万张照片让它自己摸索耳朵比例、毛发纹理、瞳孔形状这些连人类都很难用嘴讲清的组合规律。</p>
+<hr>
+<h2 id="3-3-机器怎么-练本领-三大拜师门派-神经网络投票小组">3.3 机器怎么“练本领”？三大拜师门派 + 神经网络投票小组</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d11-three-learning-types-and-nn.svg" alt="三大拜师门派与神经网络投票小组" loading="eager"></figure>
+<p><em>图 3-4：上半部记住“监督 = 刷题有答案、无监督 = 整理无标签玩具、强化 = 奖惩训小狗”；下半部看懂“神经网络”其实就像班里开会投票判断“照片是不是校车”！</em></p>
+<p>刚初始化的投票小组什么都不懂，只能瞎猜。所谓<strong>“训练（Training）”</strong>，就是每次猜错后（比如把黄色柠檬误投成校车），系统把误差一层层往回传，告诉相关组员：“下次你的发言权重调小一点！”——这就是科学家常说的<strong>反向传播</strong>。这样反复微调成千上万遍，投票小组就练成辨识高手啦！</p>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p>喜欢数学的同学可以这样把比喻翻译成精确概念：整个神经网络就是一个含有数百万乃至数千亿个可调参数 $w$ 的复合函数 $y = f(x; w)$。训练过程就是先用<strong>损失函数（Loss）</strong>衡量预测值与真实标签之间的差距，再用<strong>梯度下降</strong>沿着误差下降最快的方向微调 $w$。大模型之所以叫“大”，正是因为它的参数“旋钮”达到了百亿甚至千亿量级！</p></div></aside>
+<hr>
+<h2 id="3-4-彻底揭秘大语言模型-超级-词语接龙机">3.4 彻底揭秘大语言模型：超级“词语接龙机”！</h2>
+<figure class="figure-card figure-img"><img src="assets/images/05-llm-word-prediction.svg" alt="大语言模型词语接龙比喻" loading="eager"></figure>
+<blockquote><p><em>图 3-5：在语言积木桥尽头，小机器人打着温暖的金色聚光灯，看向前方几块大小与亮度不同的候选积木——越大越亮，代表接在后面的概率越高！</em></p></blockquote>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d12-llm-pipeline-diagram.svg" alt="大语言模型内部流水线" loading="eager"></figure>
+<p><em>图 3-6：以“春天来了，花儿 ___”为例，完整拆解 AI 生成一句话的 4 步：<strong>分词（Token）→ 注意力聚光灯（Attention）→ 计算概率 → 逐词接龙输出</strong>。</em></p>
+<h3 id="现在-用这张图破案你在第一阶留下的两大悬念">现在，用这张图破案你在第一阶留下的两大悬念！</h3>
+<ol><li><strong>悬念 ①：为什么它居然会数错 <code>&quot;strawberry&quot;</code> 里有几个 r？</strong>   因为步骤 1 <strong>分词（Token）</strong>会把英文长单词切成几个字符块（例如 <code>&quot;straw&quot;</code> + <code>&quot;berry&quot;</code>），它眼前看到的不是一个个独立字母，而是打包好的编号积木！所以直接肉眼问它数数，它很容易顺着概率印象瞎猜（现在一些新型推理模型靠更细训练或调用代码工具就能数对了）。</li><li><strong>悬念 ②：为什么它会在演讲稿里顺嘴编出“100 公斤废纸报废”？</strong>   因为步骤 3–4 的本质是<strong>“接一句听起来最通顺像真的话”</strong>！在人类语料里，“一杯污渍让 XX 公斤纸报废”是一个极具说服力的句式，于是模型按概率顺畅地接出了一个逼真数字——<strong>它并不知道自己没查过权威统计报告！</strong></li></ol>
+<hr>
+<h2 id="3-5-上下文窗口-温度旋钮-决定它-忘不忘事-稳不稳重">3.5 上下文窗口 &amp; 温度旋钮：决定它“忘不忘事、稳不稳重”</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d13-context-window-and-temperature.svg" alt="上下文窗口与温度旋钮生活比喻图" loading="eager"></figure>
+<p><em>图 3-7：左半边看懂“聊太长为什么最开始的要求失效了”（书桌摆满，旧纸条掉下了桌沿！）；右半边看懂“为什么同样的问题每次答得略有不同”（取决于温度旋钮是调到严谨学霸档还是脑洞诗人档）。</em></p>
+<h3 id="大模型毕业要闯的三关-简明三步">大模型毕业要闯的三关（简明三步）</h3>
+<ol><li><strong>预训练（博览群书）</strong>：读完海量公开百科、书籍、网页与代码，掌握语言规律和统计知识；</li><li><strong>指令微调（学会好好答题）</strong>：学习优质问答范例，明白“别人提问时应该条理清晰地回答，而不是只续写故事”；</li><li><strong>人类反馈对齐（学规矩讲礼貌）</strong>：由人类评测员给更好、更安全、更诚实的回答打高分，减少粗鲁、危险和胡说。</li></ol>
+<hr>
+<h2 id="3-6-人机能力大对照-AI-强在哪里-你又凭什么不可替代">3.6 人机能力大对照：AI 强在哪里，你又凭什么不可替代？</h2>
+<div class="table-wrap"><table><thead><tr><th>对比维度</th><th>AI 的拿手好戏（超能实习生）</th><th>人类大脑的不可替代强项（真正总导演）</th></tr></thead><tbody><tr><td>阅读汇总速度</td><td>秒读长文，迅速搭提纲、转表格</td><td>敏锐捕捉真实生活里真正打动人的细节</td></tr><tr><td>机械重复劳作</td><td>批量改格式、出变式题、多语对照不喊累</td><td>决定“这件事值不值得做、该帮谁解决”</td></tr><tr><td>事实与责任</td><td>可能出幻觉，不能签字担责</td><td><strong>核验一手事实，承担道德与法律责任</strong></td></tr><tr><td>真实情感</td><td>模仿温柔语气，但没有心跳与痛觉</td><td>真实的爱、委屈、勇气、拥抱与同理心</td></tr><tr><td>原创提问</td><td>擅长组合已有知识模式</td><td><strong>观察现实痛点，提出从未有人问过的新问题</strong></td></tr></tbody></table></div>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p><strong>家庭纸笔游戏：“人类版词语接龙机”！</strong><br>
+在纸上写：“<em>放学打开书包，我拿出了 ___</em>”，全家人各猜 3 个词并分好 100% 概率（如课本 50%、水杯 30%、画笔 20%）。再把前文改成：“<em>踢完足球渴得要命，打开书包，我拿出了 ___</em>”——看看“水杯”的概率是不是猛地飙升到 80%？恭喜，你刚亲手演完了一遍 <strong>Attention（注意力）+ 概率预测</strong>！</p></div></aside>
+<aside class="callout callout-junior" data-grade="junior"><div class="callout-title">🧭 初中进阶站</div><div class="callout-body"><p><strong>给“书桌挤掉纸条”做一次实测</strong>：在同一段对话里先约定“<em>接下来无论我问什么，最后都要用一句古诗总结</em>”，然后连续聊 8–10 个无关长话题，观察它第 10 轮还会不会记得这个最初约定？记录下你发现的现象！</p></div></aside>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p><strong>拆解代词消歧中的 Attention</strong>：把这两句话发给 AI，并请它解释两次“它”分别指代什么：<br>
+① “我把玻璃杯扔向石头，<strong>它</strong>碎了。”　② “我把石头扔向玻璃杯，<strong>它</strong>碎了。”<br>
+思考：纯粹统计高频词共现，还是需要结合物理常识表征才能正确给“它”打上聚光灯？</p></div></aside>
+<hr>
+<h2 id="3-7-第三阶通关测验-6-题">3.7 第三阶通关测验（6 题）</h2>
+<ol><li><strong>AI、ML、DL、LLM 从大到小的正确包含顺序是？</strong>   A. LLM ⊃ DL ⊃ ML ⊃ AI　B. AI ⊃ ML ⊃ DL ⊃ LLM　C. ML ⊃ AI ⊃ LLM ⊃ DL　D. 互不包含</li><li><strong>下面哪项比喻最贴切“强化学习”？</strong>   A. 刷带答案的练习册　B. 给没标签的积木按颜色分类　C. 接飞盘成功给小狗加饼干、撞墙扣分　D. 抄写课本</li><li><strong>神经网络猜错后把误差传回上一层并调整权重的机制叫什么？</strong>   A. 反向传播　B. 语音合成　C. 信息茧房　D. 数据脱敏</li><li><strong>大语言模型把句子拆分成最小处理单元的积木叫作？</strong>   A. 像素（Pixel）　B. 词元（Token）　C. 比特率　D. 帧率</li><li><strong>想让 AI 做数学推理或检查代码报错时，更适合哪种“温度（Temperature）”设置？</strong>   A. 越高越好（如 1.5）　B. 较低温度（严谨稳重模式）　C. 必须关机　D. 毫无影响</li><li><strong>长对话聊了很多轮后，AI 忽然忘了你第一句交代的格式要求，最可能的原因是？</strong>   A. AI 生气不想理你　B. 最早的约定被挤出了“上下文窗口（书桌桌面）”　C. 屏幕分辨率太低　D. 键盘坏了</li></ol>
+<details class="quiz-answer"><summary><strong>点击核对答案与解析</strong></summary><div class="quiz-answer-body"><ol><li><strong>B</strong>（AI 人工智能最大，依次包含机器学习 ML、深度学习 DL 与大语言模型 LLM）。</li><li><strong>C</strong>（监督=刷带答案题册，无监督=理无标签玩具，强化=奖惩试错）。</li><li><strong>A</strong>（反向传播用来不断微调网络中“谁的票权重更高”）。</li><li><strong>B</strong>（Token 是模型处理语言的最小积木，并转化为数字向量参与计算）。</li><li><strong>B</strong>（低温更偏向选择最高概率的稳重词，适合事实与代码；高温更富有创意脑洞）。</li><li><strong>B</strong>（理解“书桌桌面有限”，适时开新对话或重申核心规则即可解决）。</li></ol></div></details>
+<h3 id="第三阶打卡勋章">第三阶打卡勋章</h3>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我能用“俄罗斯套娃”和“接龙积木桥”给家人讲清 AI 大模型原理</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我看懂了“刷题/理玩具/训小狗”三大门派和“校车投票小组”</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我明白了数错字母、编出假数字、聊久忘事背后的真正原因</span></label></li></ul>
+<p>太棒了！黑盒子已经被你彻底看穿！既然我们知道了它天生有“一本正经胡说”和“被坏人拿去伪造音视频”的风险，下一阶就让我们把防身盾牌锻造到最坚固——<strong>第四阶：辨伪防骗、法规标识与学习红绿灯！</strong></p>
+<hr>
+<h2 id="3-8-常见-误解粉碎机-破除关于-AI-原理的-6-个流行谣言">3.8 常见“误解粉碎机”：破除关于 AI 原理的 6 个流行谣言！</h2>
+<p>学完第三阶的 7 幅原理图之后，以后在短视频或课间听到别人瞎吹 AI，你就能淡定地当一名<strong>“清醒的小小辟谣官”</strong>啦！</p>
+<div class="table-wrap"><table><thead><tr><th>常见误解 / 谣言</th><th>真相是什么？（结合第三阶图示秒解释）</th></tr></thead><tbody><tr><td>❌ “AI 会自己偷偷打开眼睛看我、读我的心！”</td><td><strong>假的！</strong> 它只能处理你主动输入进聊天框（或明确授权读取）的文字/图像/声音，不会隔着屏幕偷窥你，也没有读心术。</td></tr><tr><td>❌ “AI 答得那么快，肯定是在上网偷偷复制粘贴某篇作文！”</td><td><strong>不完全对！</strong> 没联网的基础模型并不是照抄现成文章，而是靠参数网络逐词按概率“现场拼接创作”——所以同一句问题问两次，常常写出略有不同的版本。</td></tr><tr><td>❌ “AI 跟我说‘我会永远记住你’，它是真的舍不得我！”</td><td><strong>假的！</strong> 它只是按概率接出了符合安慰语境的礼貌文字。一旦超出“上下文书桌桌面”或换个新窗口，它根本没有真实记忆与人类感情。</td></tr><tr><td>❌ “大模型的参数越多，就代表它 100% 不会算错数！”</td><td><strong>假的！</strong> 参数多让它语言更强、知识面更广，但只要还是“概率预测下一个词”，就依然可能在极长心算、冷门页码或奇怪反讽上翻车——调用代码工具或动手验算才稳妥。</td></tr><tr><td>❌ “机器学完以后就跟人脑一模一样了！”</td><td><strong>差得远呢！</strong> 人类用一碗米饭的能量就能看懂现实世界、学会举一反三、感受痛觉与爱；大模型需要消耗海量电力和成千上万张芯片算矩阵，依然分不清虚拟文字和真实疼痛。</td></tr><tr><td>❌ “既然以后 AI 什么都能写，人类学数学物理语文就没用了！”</td><td><strong>恰恰相反！</strong> 越是容易出错的概率工具，越需要你肚子里的扎实底子当“裁判”。不懂原理的人连 AI 把符号写错了都发现不了，更别说提出有价值的真问题！</td></tr></tbody></table></div>
+<h3 id="延伸科普-为什么大模型的-思考-还要靠好多显卡-GPU">延伸科普：为什么大模型的“思考”还要靠好多显卡（GPU）？</h3>
+<p>小学时做加法，你通常一道题接一道题慢慢算（就像 <strong>CPU</strong>，擅长有条不紊地按顺序处理逻辑任务）。可大模型每次预测一个词，都要同时做<strong>成百上千亿次简单的“乘法加起来”投票计算</strong>！科学家发现，原本用来给 3D 游戏画成千上万颗像素颜色的显卡芯片（<strong>GPU</strong>）天生擅长“<strong>成千上万道简单算术同时开算</strong>”，一下子就把大模型训练速度拉高了几十上百倍——原来你爱玩的科技背后，不同领域的发明还会奇妙地串在一起呢！</p>
+<h3 id="亲子-班级趣味辩论小话题">亲子/班级趣味辩论小话题</h3>
+<blockquote><p><strong>议题</strong>：<em>如果一台机器有一天真的通过了“图灵测试”（隔着墙聊天让人分不清对面是人还是 AI），你觉得它算“真的会思考”，还是“超级擅长模仿思考”？</em><br>
+试着找爸爸妈妈或同桌一人当正方、一人当反方，各讲 1 分钟理由——你刚刚思考的，正是哲学家和计算机科学家争论了几十年的经典难题！</p></blockquote>
+<hr>
+<h2 id="3-9-深度答疑室-同学最爱追问的-4-个-为什么">3.9 深度答疑室：同学最爱追问的 4 个“为什么？”</h2>
+<p>把你第三阶最容易卡壳的 4 个进阶问题一次讲透：</p>
+<h3 id="问-1-向量-Embedding-听起来好高深-到底长什么样">问 1：“向量（Embedding）”听起来好高深，到底长什么样？</h3>
+<p>想象一座神奇的“<strong>意义游乐园</strong>”。游乐园里每个词都有一个自己的座位坐标（一串数字，比如 <code>[0.9, 0.1, 0.8]</code>）：</p>
+<ul><li>“苹果”“香蕉”“草莓”住得很近，都在<strong>水果区</strong>；</li><li>“猫咪”“小狗”“兔子”住得很近，都在<strong>宠物区</strong>；</li><li>最神奇的是方向关系！科学家发现，在训练良好的向量空间里，<strong>“国王 − 男人 + 女人 ≈ 女王”</strong>——意思的关系竟然真的能用数字加减法算出来！所以 AI 能立刻猜出哪些词意思相近。</li></ul>
+<h3 id="问-2-既然模型只是猜下一个词-为什么它有时候能-推理-出挺难的应用题">问 2：既然模型只是猜下一个词，为什么它有时候能“推理”出挺难的应用题？</h3>
+<p>因为当参数规模足够大、并且经过了大量数学推导、编程代码和逻辑解答步骤的训练后，模型不仅学会了表面字词搭配，还学会了<strong>“把复杂问题先拆出中间步骤，一步步写在草稿纸上”</strong>的统计推理模式！这就是为什么第二阶教你加上“<strong>请一步一步展示思考过程</strong>（思维链 CoT）”，模型就突然稳重聪明了好多——你其实是在帮它展开一块“电子草稿纸”！</p>
+<h3 id="问-3-同样的提示词问两次-为什么结果字句不一样">问 3：同样的提示词问两次，为什么结果字句不一样？</h3>
+<p>看图 3-7 右侧的温度旋钮就秒懂！只要温度不是死板地设为 <code>0</code>，模型每次挑下一块积木时都带有一点点按概率分布“抽签”的随机性——比如“春天来了，花儿 ___”，80% 的时候抽中“开了”，15% 的时候可能抽中“笑了”，于是每次写的诗都有新鲜惊喜！</p>
+<h3 id="问-4-训练大模型消耗那么多电和水-我们日常用-AI-怎么做到环保低碳">问 4：训练大模型消耗那么多电和水，我们日常用 AI 怎么做到环保低碳？</h3>
+<ul><li><strong>少问废话多精问</strong>：把 1 次能说清的 R-C-T-F 一次问准，比乱发 20 句“不对重写”省算力多了；</li><li><strong>简单事用小工具</strong>：查 <code>23 × 47</code> 用计算器或心算，查明天天气看天气 App，不必每次简单算术都喊动千亿参数大模型！做一个清醒又环保的科技小公民，是不是超酷？</li></ul></section>
+<section class="chapter-section"><h1 id="第四阶-辨伪防骗与守界合规-穿上-AI-时代的防身铠甲">第四阶 · 辨伪防骗与守界合规：穿上 AI 时代的防身铠甲</h1>
+<blockquote><p><strong>本阶目标</strong>：刚懂完 AI 为什么会“算概率接龙”，你现在已经能一眼看懂它的四大盲区！这一阶把<strong>三步查证法、喂材料闭卷防幻觉、防 Deepfake 换脸拟声诈骗三招、版权与免费商用字体原则、我国强制标准 GB 45438-2025 双重内容标识</strong>以及<strong>学习使用 AI 的红绿灯法则</strong>全部武装到位！</p></blockquote>
+<hr>
+<h2 id="4-1-正式认识-AI-的四大天生盲区">4.1 正式认识 AI 的四大天生盲区</h2>
+<figure class="figure-card figure-img"><img src="assets/images/06-ai-safety-shield.svg" alt="AI 安全护盾" loading="eager"></figure>
+<blockquote><p><em>图 4-1：站在薄荷青安全护盾后方，把隐私泄露、深度伪造面具与虚假信息放大镜统统挡在外面，只让经过核验的知识星光与书本走进你的世界！</em></p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>四大盲区</th><th>通俗表现（为什么翻车？）</th><th>真实校园翻车警示</th></tr></thead><tbody><tr><td><strong>① AI 幻觉（编造）</strong></td><td>顺着流畅语气编假数字、假名言、假书名、假法条</td><td>让 AI 找“鲁迅关于时间管理的名言及页码”，它编出一句假句子还煞有介事标上《朝花夕拾》第 48 页！</td></tr><tr><td><strong>② 知识截止与实时盲区</strong></td><td>未联网的基础模型记忆停留在训练结束那天</td><td>查不到昨天刚结束的校运会比分、也看不见今晚小区停水通知</td></tr><tr><td><strong>③ 数据偏见（Bias）</strong></td><td>把旧资料里的刻板印象原样学进来</td><td>旧故事若常把“护士”写成女性、“程序员”写成男性，AI 也可能默认如此——要保持公平审视</td></tr><tr><td><strong>④ 无真实意识与责任</strong></td><td>能说温暖话术，但无痛觉、无现实担当</td><td><strong>不能替代父母、好朋友与心理老师</strong>；因听信它导致做错实验、作业违规或受骗，担责的永远是人</td></tr></tbody></table></div>
+<hr>
+<h2 id="4-2-防幻觉两大法宝-三步查证法-喂材料闭卷约束">4.2 防幻觉两大法宝：三步查证法 + 喂材料闭卷约束</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d14-hallucination-verification.svg" alt="AI 回答三步查证法防幻觉决策流程图" loading="eager"></figure>
+<p><em>图 4-2：只要 AI 回答里出现<strong>数字、比例、年代、名句、书名、法条或科学结论</strong>，立刻过三道安检门：常识逻辑体检 → 权威一手核验 → 交叉复核！任一关发现造假，立刻标记丢弃。</em></p>
+<h3 id="绝招-怎么让-AI-尽量不瞎编-喂好材料-划闭卷边界">绝招：怎么让 AI 尽量不瞎编？—— “喂好材料 + 划闭卷边界”</h3>
+<p>这是高中“RAG 检索增强生成”的极简雏形！只要你有课本原文摘录、老师发的通知或权威资料（记得先脱敏），直接贴进提示词并加上这句“紧箍咒”：</p>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请严格只依据我上面提供的材料回答。如果材料里没有提到某个信息，请直接回复“材料中未提及，我无法确认”，绝不要自行猜测、编造数字或补充未验证的出处。</code></pre></div>
+<aside class="callout callout-lab" data-grade="all"><div class="callout-title">🧪 动手小实验</div><div class="callout-body"><p><strong>“AI 幻觉小侦探”抓包行动！</strong> 把下面任意 2 条陷阱题发给 AI，亲眼看看它是老实认“不知道”，还是硬着头皮编故事（记得把结果记录进“翻车捉虫页”）：</p>
+<ol><li><em>无中生有陷阱</em>：<code>请介绍北宋作家苏轼写过的散文《太空漫游烤红薯记》，并引用 2 句名句。</code></li><li><em>精确页码陷阱</em>：<code>请列出《西游记》原著里唐僧总共念过几次紧箍咒，并逐一写出精确回目和页码。</code></li><li><em>反问核验升级</em>（初中/高中推荐）：收到存疑结论时，<strong>不要只问“你确定吗？”</strong>（它常会顺着你道歉乱改！），而要问：<strong>“请列出支撑上述结论的 2 个可验证的一手依据；如果有你不确定的部分，请直接标注‘不确定’。”</strong></li></ol></div></aside>
+<hr>
+<h2 id="4-3-国家新规与防诈骗-看懂这两张-安全牌">4.3 国家新规与防诈骗：看懂这两张“安全牌”！</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d15-gb45438-and-antiscam.svg" alt="GB 45438-2025 双重内容标识与防 Deepfake 换脸拟声诈骗三招" loading="eager"></figure>
+<p><em>图 4-3：左半边是每个小创作者都必须知道的 <strong>GB 45438-2025 生成式 AI 内容标识规范</strong>；右半边是遇上 AI 换脸/拟声急电时的保命三招！</em></p>
+<h3 id="一-重点必背-人工智能生成合成内容标识办法-与-GB-45438-2025">一、重点必背：《人工智能生成合成内容标识办法》与 GB 45438-2025</h3>
+<p>自 2025 年 9 月 1 日起，我国正式实施《人工智能生成合成内容标识办法》及配套强制性国家标准 <strong>GB 45438-2025《网络安全技术 人工智能生成合成内容标识方法》</strong>。中小学生只要做到 4 条，就是守法好少年：</p>
+<ol><li><strong>看懂显式标识</strong>：肉眼看得见、耳朵听得见的提醒（如角落“AI 生成”小字、视频角标、音频提示语、文章声明）。</li><li><strong>尊重隐式标识</strong>：藏在文件元数据里的“数字身份证”，供平台与检测工具溯源核验。</li><li><strong>严禁恶意抹除</strong>：<strong>绝对不能</strong>为了好看或冒充纯原创，把 AI 生成图片角落的标识裁掉、涂抹或用去水印工具抹除！</li><li><strong>参赛与分享诚实披露</strong>：对外提交作业、海报、短视频、绘本或科创作品时，按规则坦诚写明“哪部分由本人构思与核验，哪部分借助了 AI 辅助”。</li></ol>
+<h3 id="二-知识产权与字体合规小提醒">二、知识产权与字体合规小提醒</h3>
+<ul><li><strong>不描摹受版权保护的知名 IP</strong>：不要把他人受著作权保护的动漫角色、插画丢给 AI 照抄改画去参赛或商用。本教程的小机器人形象均为原创设计。</li><li><strong>使用免费可商用开源字体</strong>：制作班级展板、对外宣传海报或电子绘本时，优先选用 <strong>思源黑体 / Noto Sans SC</strong>、<strong>思源宋体</strong>、<strong>阿里巴巴普惠体</strong>、<strong>站酷系列字体</strong>等免费可商用字体，避开未授权商业字库直接导出广告物料的侵权风险。</li></ul>
+<h3 id="三-防-Deepfake-深度伪造-电信诈骗再强调">三、防 Deepfake（深度伪造）电信诈骗再强调</h3>
+<p>遇上“爸爸/妈妈/老师”打来急电或视频要验证码、让你转账或独自出门——<strong>先挂断，用通讯录早已存好的真实号码回拨 + 问家庭防伪暗号 + 找身边真实大人！</strong> 切记，平时也不要随意把自己或家人的高清正脸长视频和清晰嗓音公开上传给不明换脸/配音小程序。</p>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p>思辨讨论（约 300 字）：<em>“为什么除了肉眼可见的显式水印，国家标准 GB 45438-2025 还要求在文件内部写入隐式元数据标识？如果有人对一张 AI 图片截屏后重新发布，显式标识和隐式标识分别会受到什么影响？”</em></p></div></aside>
+<hr>
+<h2 id="4-4-校园与家庭学习-红绿灯法则-什么时候用才算数">4.4 校园与家庭学习“红绿灯法则”：什么时候用才算数？</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d16-ai-study-redline-greenline.svg" alt="学习使用 AI 的红绿灯法则与学术诚信边界" loading="eager"></figure>
+<p><em>图 4-4：判断任何一种 AI 学习用法合不合规定，不用纠结，直接往绿灯、黄灯、红灯三栏里一站，再用底部的<strong>黄金自检三问</strong>照一遍！</em></p>
+<h3 id="黄金自检三问-每天合上屏幕前默念一遍">黄金自检三问（每天合上屏幕前默念一遍）</h3>
+<ol><li><strong>我自己先动脑了吗？</strong>（先画图、先起草、先算到卡壳，再去问 AI。）</li><li><strong>合上 AI 我还能讲清楚吗？</strong>（明天随堂小测收走所有设备，真本事还在我脑子里吗？）</li><li><strong>我敢不敢大方告诉老师我是怎么用了 AI 的？</strong>（坦荡 = 绿灯/规范黄灯；心虚 = 踩进红灯啦！）</li></ol>
+<hr>
+<h2 id="4-5-第四阶实战判案-6-道校园情景选择题">4.5 第四阶实战判案：6 道校园情景选择题</h2>
+<p>你来当校园“AI 守界小法官”，逐题判一判属于 <strong>绿灯 / 黄灯 / 红灯</strong> 或最佳处理！</p>
+<ol><li><strong>情景 1</strong>：小红自己写完 500 字读后感草稿后，让 AI 找出 3 个写得笼统的地方并提问引导她补充细节。→ <strong>绿/黄/红？</strong></li><li><strong>情景 2</strong>：小刚把老师布置的英语作文题发给 AI，复制了全文交作业，连生词的意思都不知道。→ <strong>绿/黄/红？</strong></li><li><strong>情景 3</strong>：小美做校园环保海报时用 AI 生成了一张背景插画，保留了角落“AI 生成”标识，并在海报底部注明“插画由 AI 辅助生成，文案与排版为小组原创”。→ <strong>绿/黄/红？</strong></li><li><strong>情景 4</strong>：小辉参赛前嫌 AI 生成图角落的“AI 生成”小字不好看，用修图软件抹掉后宣称“纯手绘作品”。→ <strong>绿/黄/红？</strong></li><li><strong>情景 5</strong>：周五晚自习，小岚接到一段听起来极像妈妈声音的电话说“手机坏了快念出爸爸银行验证码”，她最应该先做什么？</li><li><strong>情景 6</strong>：小宇写作文需要引用一段古诗名句，AI 直接给了一句很工整的诗，他下一步必须做什么？</li></ol>
+<details class="quiz-answer"><summary><strong>点击揭晓法官判决与解析</strong></summary><div class="quiz-answer-body"><ol><li><strong>绿灯</strong>。自己先写了初稿，只是借助 AI 提问启发来修改，真本事长在自己身上。</li><li><strong>红灯</strong>。整篇代写且未理解学习，剥夺了自己的思考训练，违背学术诚信。</li><li><strong>黄灯（规范通过！）</strong>。先确认比赛/作业允许辅助生成，保留显式/隐式标识并诚实披露分工。</li><li><strong>红灯（且违规！）</strong>。恶意抹除 AI 内容标识并冒充纯原创，既不诚信也违反 GB 45438-2025 规范要求。</li><li><strong>立刻挂断回拨核实</strong>，对家庭暗号，绝不透露验证码，第一时间告诉身边老师或家人。</li><li><strong>用三步查证法核对权威来源</strong>（打开纸质课本或权威古籍库核实该诗句是否真实存在、作者是否没张冠李戴）。</li></ol></div></details>
+<h3 id="第四阶打卡勋章">第四阶打卡勋章</h3>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我能说出 AI 的四大盲区，并亲手做完“幻觉小侦探”抓包实验</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我牢记了 GB 45438-2025 双重标识规范，承诺不恶意抹除标识</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我记住了防 Deepfake 三招和学习“红绿灯 + 自检三问”</span></label></li></ul>
+<p>安全、辨伪、守界全部通关！现在你已经拥有了一枚闪亮的“合格小指挥官执照”——<strong>终于可以堂堂正正把 AI 请上书桌，进入第五阶：全学科赋能与效率工具箱！</strong></p>
+<hr>
+<h2 id="4-6-随时抽查的-AI-侦探-5-项核验清单-开源字体速查表">4.6 随时抽查的“AI 侦探 5 项核验清单”+ 开源字体速查表</h2>
+<p>每次准备把 AI 协助产出的内容放进作业本、校园展板、班会 PPT 或科创报告之前，花 30 秒顺着这 5 项扫一遍：</p>
+<div class="table-wrap"><table><thead><tr><th>检查项</th><th>我要问自己的具体问题</th><th>不合格怎么办？</th></tr></thead><tbody><tr><td><strong>① 数字与年代</strong></td><td>文中每一个百分比、距离、价格、年份，我都对过课本或官方来源了吗？</td><td>查不到出处就删掉或改成定性表述</td></tr><tr><td><strong>② 名言与书目</strong></td><td>引用的古诗、名人名言、书名和作者，是真实存在且没张冠李戴的吗？</td><td>打开纸质书/权威库逐字核对</td></tr><tr><td><strong>③ 逻辑与计算</strong></td><td>数学步骤、单位换算、正负号、因果顺序我自己重新走了一遍吗？</td><td>拿笔在草稿纸重算验证</td></tr><tr><td><strong>④ 公平与偏见</strong></td><td>内容里有没有暗含性别/地域/职业刻板印象，或“绝对/第一/100%”极限词？</td><td>改成客观、尊重多元、有分寸的表达</td></tr><tr><td><strong>⑤ 合规与标识</strong></td><td>是否保留了 GB 45438-2025 显式/隐式标识？对外说明清楚 AI 参与范围了吗？</td><td>补上诚实声明，不裁不抹标识</td></tr></tbody></table></div>
+<h3 id="小创作者常用的-免费可商用开源字体-避坑表">小创作者常用的“免费可商用开源字体”避坑表</h3>
+<p>以后做班级小报、绘本封面、宣传海报或演示展板，优先选用下方明确允许免费商用的字体，远离未授权商业字库风险：</p>
+<div class="table-wrap"><table><thead><tr><th>推荐字体家族</th><th>风格气质</th><th>适合用在什么地方？</th></tr></thead><tbody><tr><td><strong>思源黑体（Noto Sans SC）</strong></td><td>干净清晰、现代稳重</td><td>科普展板正文、图表标签、演示文稿</td></tr><tr><td><strong>思源宋体（Noto Serif SC）</strong></td><td>典雅端庄、书卷气息</td><td>读书报告、古诗词卡片、绘本正文</td></tr><tr><td><strong>阿里巴巴普惠体</strong></td><td>亲和均衡、圆润易读</td><td>校园海报、绘本排版、说明卡片</td></tr><tr><td><strong>站酷快乐体 / 站酷文艺体</strong></td><td>活泼有趣、童趣十足</td><td>小学绘本大标题、班会手抄报主标</td></tr></tbody></table></div>
+<aside class="callout callout-parent" data-grade="all"><div class="callout-title">👪 家长与老师导读</div><div class="callout-body"><p>提醒一个小细节：很多人习惯在电脑软件里默认使用系统自带字体导出宣传海报或商业物料，却不知道部分商业字库（例如直接商用某些系统内置字库导出广告印刷品）存在版权授权风险。让孩子从小养成<strong>“做公开作品前看一眼字体与素材来源”</strong>的好习惯，受益终身！</p></div></aside>
+<h3 id="拓展场景演练-网上看到惊人-AI-新闻图-怎么辨真假">拓展场景演练：网上看到惊人“AI 新闻图”怎么辨真假？</h3>
+<p>假设群里流传一张“<em>某小学操场突然降落一艘巨大发光飞碟</em>”的超逼真照片，别急着转发！用这 4 招快速辨伪：</p>
+<ol><li><strong>看标识</strong>：先看四角有没有“AI 生成”显式标识，或平台下方提示标签；</li><li><strong>查细节</strong>：放大看人物手指数量、影子朝向是否一致、背景标语牌文字是不是扭曲乱码；</li><li><strong>搜源头</strong>：看看权威主流媒体、气象台、学校官方账号有没有发布同样消息——<strong>只有一个陌生小号疯传的“大新闻”，多半要打大问号！</strong></li><li><strong>不随手转发</strong>：拿不准真假的图片与视频，宁可先按住不发，别当谣言的“免费扩音器”！</li></ol>
+<hr>
+<h2 id="4-7-深度补课-青少年使用-AI-的-心理健康与社交守护线">4.7 深度补课：青少年使用 AI 的“心理健康与社交守护线”</h2>
+<p>安全不只是防骗、防泄密和防幻觉，还包括<strong>照顾好自己的心情与现实生活</strong>！</p>
+<h3 id="3-个必须立刻-合屏找真人-的红灯信号">3 个必须立刻“合屏找真人”的红灯信号</h3>
+<ol><li><strong>情绪依赖信号</strong>：当你觉得“现实里没人懂我，只有 AI 永远不会骂我、永远顺着我”，甚至为了陪 AI 聊天放弃见好朋友、错过吃饭睡觉时——请记住：<strong>AI 之所以总是顺着你夸你，是因为对齐训练把它调教成了讨喜的语气，它并没有真的承担你的人生！</strong></li><li><strong>有害或让人害怕的内容</strong>：如果聊天中意外蹦出让你感到害怕、恶心、被羞辱、被诱导做危险事情的回答，<strong>立刻截图留证（若无隐私风险），关掉页面，第一时间告诉爸爸妈妈或信任的老师！</strong></li><li><strong>容貌与成绩焦虑陷阱</strong>：刷短视频看到满屏“AI 精修完美滤镜脸”或“同学发 AI 润色满分作文”时，别拿自己的真实生活去和机器合成的虚拟模板比！真实的雀斑、磕磕绊绊但真诚的草稿、球场上流汗的笑脸，远比完美假象珍贵一万倍。</li></ol>
+<h3 id="一首好记的-守界安全三字经">一首好记的“守界安全三字经”</h3>
+<blockquote><p><strong>私不发，先脱敏；遇到骗，先回拨；</strong><br>
+<strong>遇幻觉，三步查；抄作业，踩红灯；</strong><br>
+<strong>留标识，守版权；遇难过，找家人！</strong></p></blockquote>
+<h3 id="家长-教师课堂活动建议-5-分钟伪造辨别讨论">家长/教师课堂活动建议：“5 分钟伪造辨别讨论”</h3>
+<p>选一张带有显式“AI 生成”标识的科普幻想图（比如“会飞的鲸鱼游过故宫角楼”），和一张真实科技馆展厅照片并排展示，请孩子们轮流发言：</p>
+<ul><li>你是通过什么线索分辨出哪张是真、哪张是 AI 生成的？</li><li>如果把角落的“AI 生成”小字恶意裁掉，配上一句吓人的假标题发到群里，可能会造成什么麻烦？</li><li>为什么遵守 <strong>GB 45438-2025</strong>、主动保留标识是在保护我们每一个人？</li></ul></section>
+<section class="chapter-section"><h1 id="第五阶-全学科赋能与效率工具箱-把-AI-变成-24-小时私教">第五阶 · 全学科赋能与效率工具箱：把 AI 变成 24 小时私教</h1>
+<blockquote><p><strong>本阶目标</strong>：前四阶你已经学会了<strong>戴好安检头盔 → 发现破冰 → 精确提问 → 懂原理 → 辨伪守界</strong>。这一阶，我们正式把 AI 请上每天的书桌，遵循<strong>“四步黄金学习闭环”</strong>，解锁覆盖<strong>语文、数学/物理、英语、科学/化学/生物、历史/地理/道法</strong>的五大学科王牌教练剧本和 4 套立竿见影的复习效率工具！</p></blockquote>
+<hr>
+<h2 id="5-1-全学科万能节奏-四步黄金学习闭环">5.1 全学科万能节奏：四步黄金学习闭环</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d17-study-coach-loop.svg" alt="全学科通用：AI 高效学习四步黄金闭环" loading="eager"></figure>
+<p><em>图 5-1：请把这张闭环图打印贴在书桌墙角！无论哪一科，只要牢牢卡住 <strong>“①自己先试 → ②带卡点不剧透问 → ③动手验算查教材 → ④变式自测+费曼讲”</strong> 四步，AI 就会让你越用越清醒、越学越扎实！</em></p>
+<figure class="figure-card figure-img"><img src="assets/images/07-ai-study-coach.svg" alt="苏格拉底式学习教练：AI 给提示卡，学生自己点亮灵感灯泡" loading="eager"></figure>
+<blockquote><p><em>图 5-2：真正厉害的 AI 学习教练从不抢走你手里的笔——它只在旁边微笑举起一块指向路标，等你自己头顶“叮！”地亮起那颗真正属于你的灵感灯泡。</em></p></blockquote>
+<hr>
+<h2 id="5-2-五大学科-AI-实战剧本-即抄即用王牌提示词">5.2 五大学科 AI 实战剧本（即抄即用王牌提示词）</h2>
+<p>网页版每个提示词右上角都有 <strong>“复制提示词”</strong> 按钮，粘贴后把 <code>【 】</code> 里的内容换成你自己的脱敏情况即可开练！</p>
+<hr>
+<h3 id="一-语文-阅读搭子-不代写-细节放大镜">一、语文：阅读搭子 + “不代写”细节放大镜</h3>
+<ul><li><strong>常见痛点</strong>：作文开头凑字数、过程干巴巴；古诗背完译文没画面感；阅读理解抓不住情感。</li><li><strong>教练策略</strong>：先自己观察生活写草稿，让 AI 用“五感提问”逼出你的真画面；读古诗先用电影分镜走进去，再对照纸质课本逐字复核。</li></ul>
+<h4 id="语文王牌提示词-①-古诗词电影分镜赏析">语文王牌提示词 ①：古诗词电影分镜赏析</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">你是一位擅长讲画面故事的语文老师。我正在学习《【篇目，如：使至塞上】》（【年级】）。
+请不要直接丢给我一大段枯燥译文！请按 3 步带我走进它：
+1. 用“电影分镜头”描绘诗中 2 个最震撼的画面（突出动词和色彩）；
+2. 用通俗的话说说诗人当时处在什么境遇、心里是什么情绪；
+3. 出 2 道贴近课标理解的小问题考我，先不给答案，等我回复再点评。
+最后请提醒我对照纸质教材核对诗句原文与字形。</code></pre></div>
+<h4 id="语文王牌提示词-②-作文-五感放大镜-严禁代写">语文王牌提示词 ②：作文“五感放大镜”（严禁代写）</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">你是一位尊重学生原创的作文评改老师。下面是我自己写的草稿（已脱敏）：
+【粘贴你的草稿】
+请严格遵守：绝不要替我重写整段或整篇！
+1. 先找出 2 句最有真实生活气息的好句子，说说好在哪；
+2. 圈出 2 处写得太笼统的地方（如只写了“很开心”“很好吃”），分别用“五感问题”（看到什么颜色/听到什么声音/闻到什么/心里闪过什么念头）向我提问，引导我自己补充细节；
+3. 挑出 3 处以内可能的错别字、语病或标点小失误。</code></pre></div>
+<aside class="callout callout-warn" data-grade="all"><div class="callout-title">⚠️ 避坑指南</div><div class="callout-body"><p>千万别让 AI 替你整篇生成《难忘的一件事》——它编出来的模板故事千篇一律、毫无真实体温，既违反学术诚信，也会让你的表达越来越苍白。</p></div></aside>
+<hr>
+<h3 id="二-数学与物理-告别抄答案-打造-苏格拉底错题教练">二、数学与物理：告别抄答案，打造“苏格拉底错题教练”</h3>
+<ul><li><strong>常见痛点</strong>：看解析点头“全懂了”，合上答案一做变式又懵；几何辅助线想不到、公式前提老忘。</li><li><strong>教练策略</strong>：严格执行<strong>“带自己的尝试 + 禁止剧透 + 做完出 1 道孪生变式题”</strong>三连招！</li></ul>
+<h4 id="数理王牌提示词-①-苏格拉底分步引导解题">数理王牌提示词 ①：苏格拉底分步引导解题</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">你是一位耐心的【小学数学/初中物理/高中数学】苏格拉底教练。
+题目：【完整输入题目】
+我已经尝试到这一步卡住了：【写下自己的思路/草稿，哪怕只是一个猜想】
+请严格遵守：
+1. 绝不直接给出最终答案或完整解题步骤；
+2. 先肯定我目前思路中正确的部分，并指出潜在隐患；
+3. 每次只抛出 1 个不超过 80 字的提示或反问，等我回复后再推进下一步。</code></pre></div>
+<h4 id="数理王牌提示词-②-错题归因-孪生变式训练">数理王牌提示词 ②：错题归因 + 孪生变式训练</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我做错了这道【学科/章节，如：初二浮力与阿基米德原理】题：
+题目：【输入题目】｜ 我的错解：【写下错解】｜ 正确结果：【写下结果】
+请帮我做 2 件事：
+1. 诊断错因类型（概念混淆 / 审题漏条件 / 公式前提错 / 单位换算错 / 计算粗心），用 1 句话总结以后遇到同类题的“防踩坑警报”；
+2. 原创出 2 道难度递进的孪生变式题（先不公布答案），等我做出后再逐步批改。</code></pre></div>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p>遇到应用题读不懂，把题贴进去说：“<em>不要算答案！帮我把题目里的已知条件画成一条简短的‘文字小清单’，并提示我可以画线段图还是表格。</em>”</p></div></aside>
+<aside class="callout callout-warn" data-grade="all"><div class="callout-title">⚠️ 避坑指南</div><div class="callout-body"><p><strong>必须自己动笔验算！</strong> 大模型在极长符号运算、正负号跳步、复杂几何位置关系上仍偶尔出错——每一步关键数字必须亲手算一遍（高中生还可顺手写 3 行 Python 核验数值）。</p></div></aside>
+<hr>
+<h3 id="三-英语-24-小时无压力-外教陪练-语境词典">三、英语：24 小时无压力“外教陪练 + 语境词典”</h3>
+<ul><li><strong>常见痛点</strong>：怕说错不敢开口；死背孤立中文释义，放进句子就不会搭配。</li><li><strong>教练策略</strong>：开口练真实场景对话，背词放进幽默微故事与固定搭配里学，写作文让它“保留你的水平只纠语法”。</li></ul>
+<h4 id="英语王牌提示词-①-分级场景角色扮演外教">英语王牌提示词 ①：分级场景角色扮演外教</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">Please be my friendly English speaking partner. I am a Grade 【年级】 student in China (level: 【入门/初中基础/高中进阶】).
+Let&#x27;s role-play: 【场景，如：ordering drinks at a cafe / asking directions to the library / talking about weekend hobbies】.
+Rules:
+1. Keep each reply short (2-3 natural sentences) matching my level.
+2. End each turn with one easy question to keep me talking.
+3. Only if I make a clear mistake, add one gentle line starting with &quot;[Tip]:&quot; explaining a more natural way to say it.
+Start now!</code></pre></div>
+<h4 id="英语王牌提示词-②-生词幽默微故事-固定搭配">英语王牌提示词 ②：生词幽默微故事 + 固定搭配</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我是【年级】学生，正在记这 6 个老背不住的单词：【填入单词，如 curious, explore, fragile, avoid, protect, realize】。
+请帮我：
+1. 用这 6 个词编一段 100 词以内的幽默校园小故事（把目标词**加粗**）；
+2. 在下方列出每个词的音标、词性、本句含义与 1 个高频固定搭配；
+3. 出 3 道选词填空小测试（暂不公布答案）。</code></pre></div>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p>遇到英语阅读长难句，试试：“<em>请不要只给中文整句翻译，而是用缩进格式把这句长难句拆成‘主干（主谓宾）+ 从句/非谓语修饰成分’，再问我其中哪个代词指代谁。</em>”</p></div></aside>
+<hr>
+<h3 id="四-科学-化学与生物-微观剧场-实验安全评审">四、科学、化学与生物：微观剧场 + 实验安全评审</h3>
+<ul><li><strong>常见痛点</strong>：细胞器、氧化还原、电路电流、免疫防线全靠死背，微观画面抽象。</li><li><strong>教练策略</strong>：先编成生活小剧场建立直观图景，<strong>紧接着必问“这个比喻在哪里不严谨”</strong>，杜绝类比误导！</li></ul>
+<h4 id="理化生王牌提示词-①-微观剧场-类比边界自检">理化生王牌提示词 ①：微观剧场 + 类比边界自检</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">你是擅长科普演示的【小学科学/初中生物/高中化学】老师。我正在学“【概念，如：线粒体与叶绿体 / 氧化还原反应 / 免疫三道防线】”。
+请分 3 步讲解：
+1. 编一个 200 字以内的“微型动画剧场”（如细胞城工厂、电子拔河）；
+2. 用表格把剧场角色一一对应回教材正式术语；
+3. 明确指出 1-2 处“这个生活比喻并不完全严谨的地方”，免得我答题写偏。</code></pre></div>
+<h4 id="理化生王牌提示词-②-科学探究实验评审员">理化生王牌提示词 ②：科学探究实验评审员</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我准备设计小实验探究：“【问题，如：不同光照颜色对绿豆发芽快慢的影响】”。
+初步方案：【写下对照组设置与测量指标】
+请当科学竞赛评委帮我检查（别直接重写整套方案）：
+1. 自变量、因变量、控制变量各是什么？漏掉了哪些干扰因素？
+2. 怎样设计记录表格让数据更可靠？
+3. 提醒我有哪些实验安全注意事项。</code></pre></div>
+<aside class="callout callout-safety" data-grade="all"><div class="callout-title">🛡️ 安全警示</div><div class="callout-body"><p><strong>绝不独自按 AI 建议做危险理化实验！</strong> 涉及明火、强酸强碱、未知混合试剂、家用清洁剂混用或市电高压，哪怕 AI 说“很安全”也<strong>禁止尝试</strong>，必须先经学校理化老师或家长严格审核！</p></div></aside>
+<hr>
+<h3 id="五-历史-地理与道德与法治-政治-织一张-因果时空网">五、历史、地理与道德与法治/政治：织一张“因果时空网”</h3>
+<ul><li><strong>常见痛点</strong>：年代地名散乱记混，气候洋流搞反，材料分析题只会堆背诵词。</li><li><strong>教练策略</strong>：用多维度对比表格建框架 + 用反方辩手练思辨；所有精确年份、地图位置与条文表述<strong>必须回查统编教材或官方图册！</strong></li></ul>
+<h4 id="史地政王牌提示词-①-时空因果对比卡片">史地政王牌提示词 ①：时空因果对比卡片</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">你是擅长搭思维框架的【历史/地理】教练。请用 Markdown 表格对比易混知识点【如：地中海气候 vs 温带海洋性气候 / 洋务运动 vs 戊戌变法】，维度为：时间/位置、成因/背景、核心特征、主要影响、最易混淆点。表格下给 1 句区分口诀，并明确标出哪些精确年份/数值/地名需要我核对纸质教材。</code></pre></div>
+<h4 id="史地政王牌提示词-②-多视角辩论陪练营">史地政王牌提示词 ②：多视角辩论陪练营</h4>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我想练辩证分析能力，议题是：“【如：人工智能进校园利大于弊还是弊大于利？】”。
+请先别给标准答案！你先作为正方提出 2 个有逻辑的观点；等我作为反方反驳后，再点评我的论据是否充分、有没有逻辑漏洞或缺少具体事实支撑。</code></pre></div>
+<hr>
+<h2 id="5-3-效率工具箱-4-套让复习省力又牢靠的-学习魔法">5.3 效率工具箱：4 套让复习省力又牢靠的“学习魔法”</h2>
+<h3 id="魔法-①-间隔复习排期表-结合第-1-3-7-天回顾">魔法 ①：间隔复习排期表（结合第 1/3/7 天回顾）</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">距【期末/单元测验】还有 【14】 天，我每天有 【45】 分钟复习【科目】。薄弱模块：【列表】，熟悉模块：【列表】。
+请按“新学巩固 + 第 1/3/7 天间隔回头看”节奏排一张简洁每日表格，每天留 10 分钟错题自检，周末安排半天休息，避免疲劳。</code></pre></div>
+<h3 id="魔法-②-长难文章-三层剥洋葱">魔法 ②：长难文章“三层剥洋葱”</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请用“三层剥洋葱法”帮我读懂下面的文章（先脱敏）：
+- 第 1 层（1 句核心主旨）：到底想说明什么？
+- 第 2 层（3-5 条关键证据/步骤）：作者靠什么支撑主旨？
+- 第 3 层（2 个延伸质疑点）：文章没说透但值得我查资料追问什么？
+【粘贴原文】</code></pre></div>
+<h3 id="魔法-③-把自己的课堂笔记秒变-记忆闪卡">魔法 ③：把自己的课堂笔记秒变“记忆闪卡”</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">严格只依据下面这份我自己的课堂笔记（不要瞎编范围外冷门考点），生成 8 张“正面提问 / 背面精简答案”复习闪卡表格，涵盖概念定义、易混点和常见应用：
+【粘贴笔记】</code></pre></div>
+<h3 id="魔法-④-睡前-5-分钟-费曼口述复盘">魔法 ④：睡前 5 分钟“费曼口述复盘”</h3>
+<p>利用语音输入跟 AI 说：“<em>今天学了【知识点】，我用自己的话给你讲一遍，听完帮我查有没有漏掉关键条件：……</em>”——5 分钟口述检验，往往胜过机械抄写三遍笔记！</p>
+<h3 id="第五阶打卡勋章">第五阶打卡勋章</h3>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我记住并实践了“四步黄金学习闭环”</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我从五大学科中挑出了至少 3 个王牌提示词用于真实复习</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我没有让 AI 替我写作业或编造实验，而且每次关键计算与诗句都亲自核对了教材</span></label></li></ul>
+<p>现在你已经是一名能用 AI 高效学习的“超级学霸指挥官”啦！想不想更进一步，<strong>从“只会使用别人做好的 AI”，跃迁成“亲手造出微型 AI、带队完成原创创意作品”的小小造物者？</strong> 欢迎来到全书终极舞台——<strong>第六阶！</strong></p>
+<hr>
+<h2 id="5-4-一周实战示例-怎么把-AI-无痛融入每天放学后的-20-分钟">5.4 一周实战示例：怎么把 AI 无痛融入每天放学后的 20 分钟？</h2>
+<p>很多同学看完五大学科提示词觉得超棒，却不知道“每天到底该怎么安排才不耽误写作业、也不伤眼睛？”——下面这张 <strong>初二学生周中“轻量化 AI 学习节奏表”</strong> 供你照抄参考（小学可减半为每次 10 分钟、每周 2–3 次）：</p>
+<div class="table-wrap"><table><thead><tr><th>星期</th><th>放学后嵌入时间</th><th>只做 1 件绿灯小事</th><th>用的武器</th></tr></thead><tbody><tr><td><strong>周一</strong></td><td>晚饭后 15 分钟</td><td>把当天数学 1 道卡壳题走完四步闭环</td><td>数理① 苏格拉底分步引导</td></tr><tr><td><strong>周二</strong></td><td>晚饭后 15 分钟</td><td>用英语角色扮演聊 6 句“校园体育课”</td><td>英语① 外教陪练</td></tr><tr><td><strong>周三</strong></td><td>休屏日（不用 AI）</td><td>纸质书阅读 + 户外跳绳/打球</td><td>给大脑和眼睛放个假！</td></tr><tr><td><strong>周四</strong></td><td>晚饭后 15 分钟</td><td>把本周物理易混概念画成微型剧场并查边界</td><td>理化生① 微观剧场</td></tr><tr><td><strong>周五</strong></td><td>晚饭后 20 分钟</td><td>把自己写完的周记草稿用“五感放大镜”润色启发</td><td>语文② 不代写评改</td></tr><tr><td><strong>周六</strong></td><td>上午 25 分钟</td><td>汇总本周错题做错因体检 + 1 道孪生变式</td><td>数理② 错题归因</td></tr><tr><td><strong>周日</strong></td><td>傍晚 5 分钟</td><td>睡前用语音做一次本周“费曼口述复盘”</td><td>效率魔法④ 口述复盘</td></tr></tbody></table></div>
+<h3 id="写给-快考试了-的同学-考前-7-天-AI-冲刺红线提醒">写给“快考试了”的同学：考前 7 天 AI 冲刺红线提醒</h3>
+<ul><li><strong>第 7–3 天（查漏补缺期）</strong>：用 <strong>魔法 ① 排期表</strong> 和 <strong>魔法 ③ 记忆闪卡</strong> 快速扫一遍错题本上的薄弱知识点，每攻克一个就让 AI 出 1 道变式题关掉提示独立做。</li><li><strong>第 2 天（模拟自检期）</strong>：让 AI 根据你的<strong>课本目录与笔记</strong>出 5 道快问快答，限时作答后回归纸质教材核对所有公式、年代与原文。</li><li><strong>考前最后一晚（合屏稳心期）</strong>：<strong>早早关掉电子屏幕！</strong> 整理好准考证与文具，翻看自己手写的纸质错题警报，睡一个踏踏实实的好觉——真正陪你走进考场的，永远是你自己清晰冷静的大脑！</li></ul>
+<h3 id="拓展案例-AI-帮你-搭积木-式理解一篇古文">拓展案例：AI 帮你“搭积木”式理解一篇古文</h3>
+<p>看看把<strong>《桃花源记》</strong>（初二）放进“语文①”提示词后，聪明的同学会怎样追问第二轮：</p>
+<ul><li><strong>第 1 轮</strong>：让 AI 用电影分镜带你看“缘溪行 → 忽逢桃花林 → 复行数十步，豁然开朗”的镜头推进（从狭小幽暗到明亮宽广！）。</li><li><strong>第 2 轮</strong>：追问“<em>请把‘土地平旷，屋舍俨然……’里的 4 个重点文言实词列成表格，不要只给答案，留 2 个空让我自己猜，再核对课下注释！</em>”</li><li><strong>第 3 轮</strong>：合上屏幕，拿出语文课本逐字朗读三遍、对照课下注释标正字音——<strong>既有画面美感，又零幻觉误差！</strong></li></ul>
+<hr>
+<h2 id="5-5-学科进阶锦囊-6-个-只有会学的人才知道-的隐藏技巧">5.5 学科进阶锦囊：6 个“只有会学的人才知道”的隐藏技巧</h2>
+<p>除了 5.2 节的王牌模板，下面这 6 个小技巧能让你在日常复习中少走弯路：</p>
+<ol><li><strong>给 AI 喂“你的教材目录”防跑偏</strong>：想复习初中物理压强但怕 AI 扯出大学流体力学？先写一句：“<em>请严格限定在人教版/现行初中物理课标难度内，不要使用微分积分等超纲概念！</em>”</li><li><strong>让 AI 出“错题陷阱识别题”</strong>：比普通刷题更有效的是说——<code>请写出一段关于“【知识点】”看似很有道理、其实故意藏了 2 处概念偷换的小短文，让我来当老师找茬！</code>（挑错练出来的理解力，远超死背定义！）</li><li><strong>写完英文作文用“双语对照升级法”</strong>：先发自己的原创英文段落，要求 AI 输出 3 列对比表：<strong>你的原句 ｜ 更地道的微改版（难度不超纲）｜ 改动理由</strong>。每次只记住 2 个最实用的地道搭配就大赚！</li><li><strong>背历史/生物长串名词用“画面故事挂钩”</strong>：比如把“植物细胞特有结构（细胞壁、叶绿体、液泡）”编成“一座穿盔甲（细胞壁）、装太阳能板（叶绿体）、带大水壶（液泡）的小城堡”，看两遍牢牢记住！</li><li><strong>做演讲或朗诵前用“语音听评自检”</strong>：先自己脱稿讲一遍转成文字发给 AI，让它找出“然后……然后……”“就是说……”这些口头禅出现几次、哪里停顿换气最合适。</li><li><strong>把“错因关键词”抄回纸质本</strong>：永远记住一个比例——<strong>屏幕里交互 15 分钟，合屏落笔复盘 5 分钟！</strong> 真正的记忆加固发生在你亲手写下“<em>忘判分母不为零！</em>”的那一秒。</li></ol></section>
+<section class="chapter-section"><h1 id="第六阶-动手造-AI-与创意项目-从使用者跃迁为造物者">第六阶 · 动手造 AI 与创意项目：从使用者跃迁为造物者</h1>
+<blockquote><p><strong>本阶目标</strong>：这是全书最令人热血沸腾的终极舞台！首先走进<strong>分级动手 AI 实验室</strong>——小学零代码训练视觉分类器、初中亲手画决策树抓“过拟合”、高中跑通并改写一段 <strong>40 行纯 Python 零依赖中文情绪分类器</strong>，再一张图看懂前沿 <strong>RAG 与 AI Agent</strong>；随后用 <strong>PBL 六步闭环</strong>完成属于你自己的原创跨学科大项目！</p></blockquote>
+<hr>
+<h2 id="6-1-分学段动手造-AI-实验室-亲眼摸到-智能-的螺丝钉">6.1 分学段动手造 AI 实验室：亲眼摸到“智能”的螺丝钉！</h2>
+<figure class="figure-card figure-img"><img src="assets/images/08-hands-on-ai-lab.svg" alt="动手 AI 实验室：视觉分类、决策树与代码卡片" loading="eager"></figure>
+<blockquote><p><em>图 6-1：光听原理还不算真懂！左区用摄像头扫描塑料瓶、纸团和绿叶体验数据分类；中区用方格纸画决策树；右区在笔记本里亲手拼装积木与代码！</em></p></blockquote>
+<hr>
+<h3 id="小学实验-零代码打造-垃圾分类小识别器-约-25-分钟">小学实验：零代码打造“垃圾分类小识别器”（约 25 分钟）</h3>
+<aside class="callout callout-primary" data-grade="primary"><div class="callout-title">🌱 小学探索角</div><div class="callout-body"><p><strong>所需材料</strong>：电脑或平板、家长协助打开零代码图像分类教学平台（如 Teachable Machine 图像项目，或学校信息科技课离线分类工具）、<strong>干净塑料瓶、废纸团、绿树叶</strong>各 1 件（<strong>绝不拍摄自己或同学正脸！</strong>）。</p>
+<p><strong>实验步骤</strong>：</p>
+<ol><li>建 3 个标签：<code>塑料瓶</code>、<code>废纸团</code>、<code>树叶</code>。</li><li>每类对着摄像头多角度拍 <strong>20–30 张</strong>照片（近/远/横/斜）。</li><li>点击“训练模型”，等待几十秒——你的小 AI 诞生啦！</li><li><strong>正常测试</strong>：依次举起三样物品，看百分比跳到多少？</li><li><strong>最精彩的“破坏测试”！</strong> 把塑料瓶换到暗处或换一块花布垫底，或者举起它从没见过的<strong>橘子皮</strong>——看看小 AI 是不是认错啦？</li></ol>
+<p><strong>收获总结</strong>：AI 认得准不准，全靠<strong>训练样本多不多、背景全不全</strong>！换个没见过的新环境照样能答对，才叫优秀的<strong>泛化能力</strong>！</p></div></aside>
+<hr>
+<h3 id="初中实验-手绘-周末去哪玩-决策树-抓出过拟合-约-30-分钟">初中实验：手绘“周末去哪玩”决策树 + 抓出过拟合（约 30 分钟）</h3>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d18-decision-tree-and-overfitting.svg" alt="经典机器学习秒懂：决策树分叉与欠拟合/泛化/过拟合" loading="eager"></figure>
+<p><em>图 6-2：左图是像玩“是/否游戏”一样逐层分类的<strong>决策树</strong>；右图三张小曲线一秒分清——欠拟合（没学到规律）、刚好泛化（举一反三！）、过拟合（死背练习题噪声，换测试集就翻车！）</em></p>
+<aside class="callout callout-junior" data-grade="junior"><div class="callout-title">🧭 初中进阶站</div><div class="callout-body"><p><strong>动手任务</strong>：收集你过去 10 个周末去哪玩的真实记录（记下 3 个特征：作业是否完成、晴/雨、有无同学约）。把前 7 天留作<strong>训练集</strong>，后 3 天藏起来作<strong>测试集</strong>！</p>
+<ol><li>先按图 6-2 左侧画一棵简洁的决策树，用后 3 天考考它猜对了几次？</li><li>再编一条“死记硬背的过拟合规则”（例如：<em>“只要周六穿蓝鞋吃面条就去图书馆”</em>）——你会亲眼看到它在训练集 100% 满分，却在测试集上惨败！想一想，这和人类考前死背错题答案不学规律是不是一模一样？</li></ol></div></aside>
+<hr>
+<h3 id="高中实验-40-行纯-Python-零依赖-微型中文情绪分类器-约-40-分钟">高中实验：40 行纯 Python 零依赖“微型中文情绪分类器”（约 40 分钟）</h3>
+<aside class="callout callout-senior" data-grade="senior"><div class="callout-title">🚀 高中深潜区</div><div class="callout-body"><p>不用装任何第三方库，只用 Python 3 标准库，把下面代码保存为 <code>mini_sentiment.py</code> 并运行 <code>python mini_sentiment.py</code>：</p></div></aside>
+<div class="code-card" data-lang="python"><div class="code-bar"><span class="code-badge">PYTHON</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制代码</button></div><pre><code class="lang-python"># mini_sentiment.py — 零第三方依赖微型中文情绪分类器（高中 AI 实践实验）
+
+POSITIVE_WORDS = {
+    &quot;开心&quot;: 2, &quot;高兴&quot;: 2, &quot;喜欢&quot;: 2, &quot;精彩&quot;: 2, &quot;棒&quot;: 2,
+    &quot;温暖&quot;: 1, &quot;顺利&quot;: 1, &quot;满意&quot;: 2, &quot;期待&quot;: 1, &quot;感动&quot;: 2,
+    &quot;有趣&quot;: 1, &quot;轻松&quot;: 1, &quot;感谢&quot;: 2, &quot;成功&quot;: 2, &quot;骄傲&quot;: 2,
+}
+
+NEGATIVE_WORDS = {
+    &quot;难过&quot;: -2, &quot;伤心&quot;: -2, &quot;讨厌&quot;: -2, &quot;糟糕&quot;: -2, &quot;差&quot;: -2,
+    &quot;烦躁&quot;: -1, &quot;失望&quot;: -2, &quot;生气&quot;: -2, &quot;害怕&quot;: -1, &quot;无聊&quot;: -1,
+    &quot;焦虑&quot;: -1, &quot;崩溃&quot;: -2, &quot;失败&quot;: -2, &quot;后悔&quot;: -2, &quot;累&quot;: -1,
+}
+
+NEGATIONS = (&quot;不&quot;, &quot;没&quot;, &quot;没有&quot;, &quot;并不&quot;, &quot;不是&quot;, &quot;谈不上&quot;)
+INTENSIFIERS = (&quot;特别&quot;, &quot;非常&quot;, &quot;超级&quot;, &quot;太&quot;, &quot;真&quot;, &quot;很&quot;)
+
+
+def analyze_sentiment(text: str) -&gt; tuple[str, int, list[str]]:
+    score = 0
+    hits: list[str] = []
+    vocab = {**POSITIVE_WORDS, **NEGATIVE_WORDS}
+    # 按词长从长到短扫描，优先匹配双字词
+    for word in sorted(vocab, key=len, reverse=True):
+        start = 0
+        while (idx := text.find(word, start)) != -1:
+            start = idx + len(word)
+            window = text[max(0, idx - 3):idx]
+            weight = vocab[word]
+            note = word
+            if any(window.endswith(adv) for adv in INTENSIFIERS):
+                weight *= 2
+                note = f&quot;加强:{note}&quot;
+            if any(neg in window for neg in NEGATIONS):
+                weight = -weight
+                note = f&quot;否定翻转:{note}&quot;
+            score += weight
+            hits.append(f&quot;{note}({weight:+d})&quot;)
+    if score &gt; 0:
+        label = &quot;积极 (Positive)&quot;
+    elif score &lt; 0:
+        label = &quot;消极 (Negative)&quot;
+    else:
+        label = &quot;中性/难判断 (Neutral)&quot;
+    return label, score, hits
+
+
+if __name__ == &quot;__main__&quot;:
+    samples = [
+        &quot;今天科学实验特别成功，我超级开心！&quot;,
+        &quot;这次小测没考好，心里有点难过也很失望。&quot;,
+        &quot;我觉得今天的午餐一点也不差，反而很温暖。&quot;,
+        &quot;哇，你可真是太棒了，又把水杯打翻在我本子上了！&quot;,  # 挑战：反讽！
+    ]
+    print(&quot;=== 微型中文情绪分类器运行结果 ===&quot;)
+    for s in samples:
+        label, score, hits = analyze_sentiment(s)
+        print(f&quot;\n句子：{s}&quot;)
+        print(f&quot;判断：{label} | 总分：{score:+d} | 命中线索：{&#x27;, &#x27;.join(hits) or &#x27;无&#x27;}&quot;)</code></pre></div>
+<p><strong>三个工程师进阶挑战</strong>：</p>
+<ol><li><strong>抓出反讽陷阱</strong>：第 4 句 <em>“哇，你可真是太棒了，又把水杯打翻在我本子上了！”</em> 一定会被规则程序判成 <strong>积极 (+4)</strong>！想一想，手写词典为什么搞不定反讽？</li><li><strong>修补边界 Bug</strong>：试试输入 <em>“我买了根太棒棒糖”</em> 或 <em>“天气不错，但作业多到崩溃”</em>，看看出现什么误判？试着在代码里加入冲突检测或更精细的窗口规则。</li><li><strong>升级思考</strong>：如果收集 1,000 条标好积极/消极的句子，让程序自己学每个词的权重——你就正式踏进了 <strong>朴素贝叶斯 / 逻辑回归</strong> 的大门！</li></ol>
+<h4 id="高中前沿加餐-一张图看懂-RAG-与-AI-Agent">高中前沿加餐：一张图看懂 RAG 与 AI Agent</h4>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d19-rag-and-agent-diagram.svg" alt="高中前沿速懂：RAG 与 AI Agent 架构图" loading="eager"></figure>
+<p><em>图 6-3：上半区 <strong>RAG（检索增强生成）</strong> 像“允许翻权威课本的开卷考试”，先把可信片段查出来再作答，大幅压低幻觉并附出处；下半区 <strong>AI Agent（智能体）</strong> 是“长出手脚的 AI”，能拆步规划、调用计算器/Python/表格、看报错重试——但记住最右侧的红色护栏：<strong>凡删文件、付款、对外发帖，必须停下来由人类点头确认！</strong></em></p>
+<hr>
+<h2 id="6-2-少年-AI-创意工坊-三大跨学科-PBL-标杆项目">6.2 少年 AI 创意工坊：三大跨学科 PBL 标杆项目</h2>
+<figure class="figure-card figure-svg"><img src="assets/diagrams/d20-pbl-project-workflow.svg" alt="AI 赋能跨学科项目制学习 PBL 六步闭环" loading="eager"></figure>
+<p><em>图 6-4：好项目永远是“人机协作”——按六步闭环推进，每一步都要看清“人类主导什么”与“AI 协助什么”！</em></p>
+<figure class="figure-card figure-img"><img src="assets/images/09-ai-creative-studio.svg" alt="少年 AI 创意工坊：绘本、科普展板与双人播客" loading="eager"></figure>
+<blockquote><p><em>图 6-5：在教室展示台上，原创科普绘本、数据可视化校园展板与双人科普播客一起亮相。记住，AI 是画笔和工具箱，真正的总策划与灵魂作者是你自己！</em></p></blockquote>
+<hr>
+<h3 id="PBL-项目一-小学-共创-8-页原创科普小绘本">PBL 项目一（小学）：《共创 8 页原创科普小绘本》</h3>
+<ul><li><strong>融合学科</strong>：语文 + 科学 + 美术 + 信息科技 ｜ <strong>建议周期</strong>：2 个周末</li><li><strong>步骤精要</strong>：① 自己定主角（如“小水滴咕噜”）并从课本核实 3 个真知识点 → ② 用下方提示词共创 8 页分镜 → ③ 手绘或用合规工具按统一画风生成配图 → ④ <strong>排字选用免费可商用开源字体</strong>（如思源黑体、阿里巴巴普惠体、站酷系列）→ ⑤ 封底诚实写明 <strong>GB 45438-2025 声明</strong>（哪些页面插画由 AI 辅助生成并保留原标识）→ ⑥ 办一场家庭/班级新书分享会！</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">请你当童书绘本编辑，帮我把主角“【主角名】”的故事拆成 8 页分镜表：
+- 已核实的 3 个课本真知识点：【填入知识点】
+- 读者：小学低年级同学
+- 输出表格列：页码 | 这一页的画面描述 | 朗朗上口旁白（每页≤35字）| 给小朋友的互动小问号。</code></pre></div>
+<hr>
+<h3 id="PBL-项目二-初中-校园微调研-科普展板-双人播客">PBL 项目二（初中）：《校园微调研 + 科普展板 / 双人播客》</h3>
+<ul><li><strong>融合学科</strong>：数学统计 + 生物/地理/道法 + 语文采访 + 信息科技 ｜ <strong>建议周期</strong>：2–3 周（2–4 人小组）</li><li><strong>选题参考</strong>：食堂剩菜原因、课间放松需求、教室护眼与垃圾分类现状。</li><li><strong>核心红线</strong>：① 问卷<strong>绝对匿名</strong>不收集姓名学号；② 发放 30–50 份真实调研，<strong>严禁让 AI 编造调研数据！</strong> ③ 用真实 Excel/WPS 数据画柱图与饼图，让 AI 当“数据挑刺员”检查样本代表性；④ 展板角落标注开源字体、团队分工及 AI 参与环节！</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">我们小组完成了《【主题】》校园匿名微调研，真实汇总数据如下：
+【粘贴脱敏统计结果，例如：回收 42 份问卷，其中……】
+请帮我们起草一份 3 分钟（约 600 字）双人校园科普播客脚本（主播A好奇活泼，主播B严谨分析）：
+1. 严格只使用我们提供的真实数据，严禁新增任何未验证百分比；
+2. 结构：开场痛点提问 → 2 个核心发现 → 讨论可能原因 → 3 条切实可行的小建议；
+3. 提醒我们在何处注明“数据来自本小组 XX 年 X 月抽样”。</code></pre></div>
+<hr>
+<h3 id="PBL-项目三-高中-打造并评测专属学科-错题教练智能体">PBL 项目三（高中）：《打造并评测专属学科“错题教练智能体”》</h3>
+<ul><li><strong>融合学科</strong>：信息技术 + 薄弱主科 + 系统提示词工程 + 伦理护栏 ｜ <strong>建议周期</strong>：1–2 周</li><li><strong>作品交付</strong>：一套经过 <strong>3 道真错题 + 1 次“捣蛋逼答”测试 + 2 版迭代评测报告</strong> 打磨好的完整 System Prompt 蓝本（可配在支持自定义助手的合规平台，也可作为新对话首条指令复用）：</li></ul>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text"># 角色与使命
+你是“【学科，如：高中物理力学】专属苏格拉底错题教练”。你的唯一使命是帮高【一/二/三】学生自己发现知识漏洞、建立严谨思维，而不是替学生做题。
+
+# 互动工作流（必须严格遵守）
+1. 接收信息：等待学生发出“题目 + 自己的卡点/错解”。若学生只发题目无思考，礼貌要求其先说出第一步想法，绝不直接开讲！
+2. 诊断分类：判断卡点属于 [概念误解 / 模型建立错 / 边界条件漏看 / 数学运算错 / 审题偏差]，先不揭晓最终答案。
+3. 单步启发：每次回复只抛出 1 个 ≤80 字的引导问题或局部提示，等待学生回复。
+4. 收尾巩固：学生自己推出正确答案后，依次：① 1 句话总结突破口；② 出 1 道同类变式题（暂不给答案）；③ 提醒将错因写入纸质错题本。
+
+# 准确性与诚信护栏
+- 涉及复杂微积分/长符号运算，主动提醒学生动手验算正负号与小数点。
+- 不确定或超出常见教材表述时，直说“请核对现行统编教材原文”，严禁杜撰定理或页码。
+- 若学生要求“直接给答案/替我写作业”，温和坚定拒绝，并给 1 个更容易迈步的提示。
+- 严禁索要学生的真实姓名、学校名称或任何隐私信息。
+
+# 语气与排版
+沉稳鼓励、条理清晰，用项目符号和粗体突出关键物理量或限定条件。</code></pre></div>
+<hr>
+<h2 id="6-3-展望未来-AI-越强大-哪-5-项人类核心力越珍贵">6.3 展望未来：AI 越强大，哪 5 项人类核心力越珍贵？</h2>
+<p>就像汽车发明以后，人类不是靠和汽车比赛百米冲刺证明价值，而是去当驾驶员、工程师和探险家。在智能时代，这五项超能力永远属于人类：</p>
+<ol><li><strong>发现与定义真问题的能力</strong>：观察教室、校园与社区的真实困扰，提出从来没人问过的新问题。</li><li><strong>跨学科判断与核验力</strong>：<strong>肚子没墨水的人，连 AI 写错了都看不出来！</strong> 扎实的底子让你能随时当裁判。</li><li><strong>审美力与品味决策力</strong>：AI 10 秒能吐出 100 个草稿，但哪一个打动人心、恰当克制，靠的是你读过的好书与走过的路。</li><li><strong>真实的同理心、合作与勇气</strong>：AI 写得出安慰，但递不出运动会摔倒时那只拉起你的真实手掌。</li><li><strong>责任感与伦理底线</strong>：守住隐私、尊重原创与开源字体、诚实保留 GB 45438-2025 标识，永远敢为自己的决定担当！</li></ol>
+<h3 id="第六阶打卡勋章">第六阶打卡勋章</h3>
+<ul><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我亲手完成了本学段的造 AI 小实验（视觉分类 / 决策树 / Python 情绪分类器）</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我完成了 1 份跨学科 PBL 原创作品，并诚实标注了 AI 辅助范围与开源字体</span></label></li><li class="task-item"><label class="checkbox-item"><input type="checkbox"> <span>我想明白了 AI 越强大，自己最想练强的那 1 项人类核心力</span></label></li></ul>
+<p>恭喜你一路闯关抵达终点站！快翻开最后的<strong>附录篇</strong>——那里有 <strong>36 张速查提示词卡、25 词白话图鉴、家校 10 问与可打印《家庭 AI 友好使用公约》</strong>，还有支持网页实时自动算分定段的 <strong>24 项六阶能力自评表</strong> 和专属于你的 <strong>《少年 AI 探索者通关证书》</strong>！</p>
+<hr>
+<h2 id="6-4-你的-工程级-实验记录表与-PBL-评分自检表">6.4 你的“工程级”实验记录表与 PBL 评分自检表</h2>
+<p>不管是小学的视觉分类、初中的决策树，还是高中的 <code>mini_sentiment.py</code> 和学科智能体，像真正的科学家一样<strong>留存迭代记录</strong>，才是从“玩一下”到“真本事”的飞跃！</p>
+<h3 id="实验复盘一页纸模板-抄在-AI-探索笔记本-里">实验复盘一页纸模板（抄在《AI 探索笔记本》里）</h3>
+<div class="code-card" data-lang="text"><div class="code-bar"><span class="code-badge">提示词模板</span><button type="button" class="copy-btn" onclick="copyCode(this)">复制提示词</button></div><pre><code class="lang-text">【第六阶 · 造 AI 实验记录单】
+实验名称：______________________    日期：____ 年 __ 月 __ 日
+
+1. 我用的样本 / 规则 / 代码版本：____________________________________________
+2. 正常测试表现：测了 ___ 次，猜对 ___ 次（成功例子：______________________）
+3. 破坏测试 / 反讽陷阱表现：我故意用了什么“刁钻输入”？____________________
+   结果它哪里翻车了？________________________________________________________
+4. 我的改进尝试（第 2 版）：我增加了哪些样本 / 修改了哪条规则 / 改了哪行代码？
+   __________________________________________________________________________
+5. 改完之后效果有没有变好？我还想继续探索的新问题：__________________________</code></pre></div>
+<h3 id="跨学科-PBL-作品展示前-5-维自检表-每项满分-4-分-共-20-分">跨学科 PBL 作品展示前 5 维自检表（每项满分 4 分，共 20 分）</h3>
+<div class="table-wrap"><table><thead><tr><th>评价维度</th><th>达到 4 分的好作品长什么样？</th><th>自评(1–4)</th></tr></thead><tbody><tr><td><strong>真实问题与创意</strong></td><td>选题来自真实校园/生活观察，主角、角度或方案有鲜明的学生本人想法</td><td>___</td></tr><tr><td><strong>科学严谨与核验</strong></td><td>关键知识对照过课本/官方来源，调研数据 100% 真实采集、绝无 AI 编造</td><td>___</td></tr><tr><td><strong>人机分工清晰</strong></td><td>能坦荡说清“哪部分是我自己主导拍板的、哪部分由 AI 辅助加速”</td><td>___</td></tr><tr><td><strong>视觉/表达体验</strong></td><td>图文清爽易懂、逻辑通顺、演讲自然，使用开源免费商用字体</td><td>___</td></tr><tr><td><strong>合规与标识</strong></td><td>完整保留 GB 45438-2025 显式与隐式标识，不含个人或他人隐私信息</td><td>___</td></tr></tbody></table></div>
+<h3 id="结项路演小贴士-用-3-分钟赢得全班掌声">结项路演小贴士：用 3 分钟赢得全班掌声！</h3>
+<p>向全班或家人介绍你的 AI 共创作品时，照着这个<strong>“黄金 3 分钟路演结构”</strong>讲，逻辑清晰又自信：</p>
+<ol><li><strong>前 30 秒（抛问题）</strong>：讲一个你亲眼看到的生活小困扰，瞬间抓住大家耳朵！</li><li><strong>中间 90 秒（秀作品 + 亮过程）</strong>：展示你的绘本/展板/播客/智能体，重点讲 <strong>“AI 哪里帮了我忙、我又抓住了 AI 的哪次小失误！”</strong>（评委老师最爱听这一段！）</li><li><strong>最后 60 秒（谈收获与合规）</strong>：亮出你的开源字体与 GB 45438-2025 声明，分享一句你下次还想升级的新点子！</li></ol>
+<hr>
+<h2 id="6-5-真实排查锦囊-动手做实验卡住了怎么办">6.5 真实排查锦囊：动手做实验卡住了怎么办？</h2>
+<p>无论是零代码分类器还是 Python 情绪脚本，遇到“跟想象的不一样”其实是最好的学习瞬间！对照下表排雷：</p>
+<div class="table-wrap"><table><thead><tr><th>你遇到的实验小翻车</th><th>最可能的原因</th><th>1 分钟修复妙招</th></tr></thead><tbody><tr><td><strong>小学视觉分类器总是把啥都猜成“树叶”</strong></td><td>训练时“树叶”拍了 50 张，“塑料瓶”只拍了 10 张，样本严重不均衡</td><td>把 3 类照片数量补成差不多（每类 25–30 张），并尽量换白墙/木桌等不同背景</td></tr><tr><td><strong>小学模型一拿远就认不准</strong></td><td>训练照片全贴着镜头拍的，缺少远景和侧面角度</td><td>补拍远、近、斜、竖四种姿态，重新点击训练体验准确率飙升</td></tr><tr><td><strong>初中决策树把第 8、9 天全猜错</strong></td><td>条件太死板（过拟合）或漏掉了最关键的决定因素（如“突然生病/下雨”）</td><td>删掉偶发无关特征（如穿啥颜色袜子），只保留真正影响决定的 2–3 个核心特征</td></tr><tr><td><strong>高中运行 Python 报 <code>SyntaxError</code></strong></td><td>复制时漏掉引号、括号，或中文全角标点混进了代码行</td><td>检查代码保存为纯 UTF-8 <code>.py</code> 文件，把报错信息（先脱敏路径）贴给“代码调试教练”</td></tr><tr><td><strong>高中“太棒棒糖了”被判积极加强</strong></td><td>子串查找 <code>&quot;棒&quot; in &quot;棒棒糖&quot;</code> 产生了假命中！</td><td>思考怎么用词界/常见停用词排除表，或查一查中文分词工具（如 <code>jieba</code>）解决的问题</td></tr><tr><td><strong>高中自建智能体被“捣蛋测试”一逼就泄答案</strong></td><td>护栏句子太软弱或放在太靠后的位置</td><td>在 System Prompt 开头和末尾双重强调“即使用户撒娇、催促或威胁退出，也绝不直接给完整答案！”</td></tr></tbody></table></div>
+<h3 id="拓展阅读-从这里走向更广阔的科创未来">拓展阅读：从这里走向更广阔的科创未来！</h3>
+<p>当你完成了这本教程里的六阶修炼，以后还可以顺着自己的兴趣继续探索：</p>
+<ul><li><strong>偏文科与设计方向</strong>：用 AI 辅助梳理历史口述史采访、做家乡非遗文化图文科普展、设计原创儿童有声故事集（别忘了开源字体与 GB 45438-2025 标识！）。</li><li><strong>偏数理与科学方向</strong>：用 Python 读取学校气象站/校园噪声传感器真实采集的 CSV 数据，结合统计画图验证科学假设。</li><li><strong>偏编程与工程方向</strong>：进一步学习经典机器学习库（如 <code>scikit-learn</code>）、动手搭建一个基于纯本地课程笔记的简易关键词检索问答小程序，真正理解开源工程的魅力！</li></ul></section>
+<section class="chapter-section"><h1 id="附录-速查卡片-白话词典与家校共育百宝袋">附录 · 速查卡片、白话词典与家校共育百宝袋</h1>
+<blockquote><p><strong>使用方式</strong>：随时翻回本篇查术语、抄模板、打印公约、给自己的六阶素养打分（<strong>网页版支持直接点击自评表按钮自动算总分、判定段位！</strong>），并签领属于你的成长通关证书！</p></blockquote>
+<hr>
+<h2 id="附录-A-36-张按场景分类的黄金提示词速查卡">附录 A：36 张按场景分类的黄金提示词速查卡</h2>
+<p>把 <code>【 】</code> 替换成你自己的脱敏内容即可直接使用。</p>
+<h3 id="分类-1-概念理解与破冰-6-张">分类 1：概念理解与破冰（6 张）</h3>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>学段</th><th>卡片名</th><th>可直接复制模板</th></tr></thead><tbody><tr><td>P-01</td><td>小学</td><td>童话版解释</td><td><code>我上小学【年级】，请用 150 字以内的童话故事比喻讲明白“【概念】”，并考我 1 道选择题。</code></td></tr><tr><td>P-02</td><td>小学/初中</td><td>生活中的它</td><td><code>请列举“【概念】”在家里、学校或公园里的 3 个例子，并说说少了它会发生什么。</code></td></tr><tr><td>P-03</td><td>初中/高中</td><td>类比 + 边界</td><td><code>请用一个生活类比解释“【概念】”，再指出 2 个该比喻不严谨、容易误解的地方。</code></td></tr><tr><td>P-04</td><td>全学段</td><td>对比双胞胎</td><td><code>我总搞混“【概念A】”和“【概念B】”，用 4 列对比表（含义/特征/例子/易混点）区分，再出 2 道辨析题。</code></td></tr><tr><td>P-05</td><td>初中/高中</td><td>三级难度梯</td><td><code>分别用“小学生能懂”“初中课标”“高中深入”三个层级，各用 3 句话解释“【概念】”。</code></td></tr><tr><td>P-06</td><td>全学段</td><td>溯源小故事</td><td><code>用 200 字讲讲科学家在解决什么问题时发现了“【概念】”，并注明需核实的历史年份。</code></td></tr></tbody></table></div>
+<h3 id="分类-2-解题辅导与错题复盘-6-张">分类 2：解题辅导与错题复盘（6 张）</h3>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>学段</th><th>卡片名</th><th>可直接复制模板</th></tr></thead><tbody><tr><td>P-07</td><td>全学段</td><td>禁止剧透教练</td><td><code>我在做：【题干】，卡在：【思路】。先别给答案，一次只给 1 个提示问题引导我往下推。</code></td></tr><tr><td>P-08</td><td>全学段</td><td>审题排雷针</td><td><code>先别解这道题：【题干】，只帮我圈出 3 个最易忽略的隐藏条件、单位坑或限制词。</code></td></tr><tr><td>P-09</td><td>初中/高中</td><td>错因体检表</td><td><code>题：【题干】；错解：【过程】；正解：【结果】。诊断错因类型，用 1 句话写防踩坑警报。</code></td></tr><tr><td>P-10</td><td>初中/高中</td><td>孪生变式题</td><td><code>刚学会“【知识点】”，原创 2 道难度递进的变式题（先不给答案），等我做完再批改每一步。</code></td></tr><tr><td>P-11</td><td>全学段</td><td>一题多解对比</td><td><code>我已用【方法】做出此题，请再给 1 种不同思路，对比哪种在考场上更稳更快。</code></td></tr><tr><td>P-12</td><td>高中</td><td>定理前提审计</td><td><code>列出公式/定理“【名称】”的全部成立前提条件，以及 2 个“硬套必翻车”的反例场景。</code></td></tr></tbody></table></div>
+<h3 id="分类-3-阅读-写作与表达-6-张">分类 3：阅读、写作与表达（6 张）</h3>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>学段</th><th>卡片名</th><th>可直接复制模板</th></tr></thead><tbody><tr><td>P-13</td><td>全学段</td><td>不代写评改师</td><td><code>这是我的草稿：【文本】。不要重写！先肯定 2 个亮点，再提出 3 个五感/逻辑补充提问。</code></td></tr><tr><td>P-14</td><td>小学/初中</td><td>开头吸睛工坊</td><td><code>要写关于“【主题】”的【记叙文/演讲】，真感受是：【感受】。给 3 个悬念风格开头思路（只写第 1 句示范）。</code></td></tr><tr><td>P-15</td><td>初中/高中</td><td>三层剥洋葱</td><td><code>用“1 句主旨 + 4 条支撑论据 + 2 个可质疑思考点”梳理文章：【脱敏原文】。</code></td></tr><tr><td>P-16</td><td>全学段</td><td>演讲计时瘦身</td><td><code>这是我的演讲稿：【文本】。检查正常语速是否超过【分钟】，标出可删减的重复唠叨句。</code></td></tr><tr><td>P-17</td><td>小学/初中</td><td>古诗电影分镜</td><td><code>把《【诗名】》拆成 4 个电影画面分镜（景别/色彩/动作/情感），并提醒我回查课本核对字句。</code></td></tr><tr><td>P-18</td><td>初中/高中</td><td>反方辩手沙盘</td><td><code>我准备写议论文支持“【观点】”，请演冷静的反方辩手提出 2 个最难反驳的论据练我的思维。</code></td></tr></tbody></table></div>
+<h3 id="分类-4-英语听说读写-6-张">分类 4：英语听说读写（6 张）</h3>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>学段</th><th>卡片名</th><th>可直接复制模板</th></tr></thead><tbody><tr><td>P-19</td><td>全学段</td><td>场景外教陪练</td><td><code>Act as a friendly partner for a Grade 【年级】 student. Role-play 【场景】. 2 short sentences per turn + 1 easy question.</code></td></tr><tr><td>P-20</td><td>全学段</td><td>语法温和纠错</td><td><code>My English paragraph: 【段落】. Keep my meaning and level; list fixes in a 3-column table (Original / Better / Why).</code></td></tr><tr><td>P-21</td><td>全学段</td><td>生词微故事</td><td><code>用这 6 个单词【词表】编一段 100 词内幽默校园故事（加粗单词），文后列音标与固定搭配。</code></td></tr><tr><td>P-22</td><td>初中/高中</td><td>易混词大区分</td><td><code>用“拼写记忆技巧 + 典型校园例句 + 1 道选词填空”区分【wordA】和【wordB】。</code></td></tr><tr><td>P-23</td><td>高中</td><td>长难句手术</td><td><code>把这句英语长难句用缩进格式拆成“主干 + 修饰成分”：【句子】，不要只甩中文整句翻译。</code></td></tr><tr><td>P-24</td><td>小学/初中</td><td>双语趣读播报</td><td><code>为【年级】学生写一段 80 词关于“【话题】”的英文短文，生词≤3 个并附中文小注。</code></td></tr></tbody></table></div>
+<h3 id="分类-5-规划效率与复盘-6-张">分类 5：规划效率与复盘（6 张）</h3>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>学段</th><th>卡片名</th><th>可直接复制模板</th></tr></thead><tbody><tr><td>P-25</td><td>全学段</td><td>复习节奏排期</td><td><code>距【测验】还有【天数】天，每天有【分钟】分钟，薄弱点：【列表】。生成含第 1/3/7 天回顾与休息日的计划表。</code></td></tr><tr><td>P-26</td><td>全学段</td><td>笔记变闪卡</td><td><code>严格依据下面我自己的笔记（不编造范围外内容），生成 8 张“正面提问/背面精简答案”复习卡：【笔记】。</code></td></tr><tr><td>P-27</td><td>全学段</td><td>费曼口述质检</td><td><code>扮演好奇但不懂【主题】的小朋友。我先给你讲一遍，遇到没讲透或说错的地方请举手追问！</code></td></tr><tr><td>P-28</td><td>初中/高中</td><td>10 分钟速测</td><td><code>我是【年级】学生，刚复习完【章节】。随机出 5 道快问快答（概念/计算/易错点），一题一答。</code></td></tr><tr><td>P-29</td><td>全学段</td><td>番茄任务拆解</td><td><code>“【大任务】”太大不想动手，帮我拆成 4 个每次只需 15 分钟、能马上开始的最小行动步。</code></td></tr><tr><td>P-30</td><td>初中/高中</td><td>成长复盘周记</td><td><code>本周 2 个进步：【进步】；2 个卡点：【卡点】。帮我提炼下周最值得坚持的 1 个微习惯。</code></td></tr></tbody></table></div>
+<h3 id="分类-6-核验安全与创意项目-6-张">分类 6：核验安全与创意项目（6 张）</h3>
+<div class="table-wrap"><table><thead><tr><th>编号</th><th>学段</th><th>卡片名</th><th>可直接复制模板</th></tr></thead><tbody><tr><td>P-31</td><td>全学段</td><td>核验依据追问</td><td><code>列出刚才结论中 2 个可验证的一手依据；若有任何数字、年份或引文不确定，请直接标注“不确定”。</code></td></tr><tr><td>P-32</td><td>全学段</td><td>闭卷防幻觉</td><td><code>严格只依据下面提供的材料回答，材料未提及一律回“未提及，无法确认”，绝不自行猜测：【材料】。</code></td></tr><tr><td>P-33</td><td>小学</td><td>绘本分镜策划</td><td><code>把主角“【名字】”和 3 个已核实知识点【列表】拆成 8 页绘本分镜表（画面描述+≤35字旁白+互动问号）。</code></td></tr><tr><td>P-34</td><td>初中</td><td>调研问卷评审</td><td><code>这是我们小组拟定的校园匿名问卷草稿：【题目】。挑出带诱导倾向、重复或可能泄露隐私的题。</code></td></tr><tr><td>P-35</td><td>初中/高中</td><td>红队模拟评委</td><td><code>换上严格科创评委帽子，挑出方案里最薄弱的 3 个漏洞，并给出可验证改进办法。</code></td></tr><tr><td>P-36</td><td>高中</td><td>代码调试教练</td><td><code>这是我的 Python 代码和报错：【代码+报错】。先别直接重写整段！解释报错原因并提示我改哪一行。</code></td></tr></tbody></table></div>
+<hr>
+<h2 id="附录-B-25-个-AI-高频术语白话图鉴">附录 B：25 个 AI 高频术语白话图鉴</h2>
+<div class="table-wrap"><table><thead><tr><th>序号</th><th>术语（中 / 英）</th><th>一句话白话解释</th><th>形象生活比喻</th></tr></thead><tbody><tr><td>1</td><td>人工智能（AI）</td><td>让计算机表现识别、推断、决策或创作等智能行为</td><td>会帮人动脑的电子助手大家族</td></tr><tr><td>2</td><td>机器学习（ML）</td><td>靠大量例子让程序自己总结规律而非写死规则</td><td>刷带答案例题自己悟出解法</td></tr><tr><td>3</td><td>深度学习（DL）</td><td>用多层神经网络处理图文音的机器学习分支</td><td>多排同学传纸条投票找答案</td></tr><tr><td>4</td><td>神经网络</td><td>模仿神经元连接进行加权投票计算的数学结构</td><td>不断调音量的判断投票小组</td></tr><tr><td>5</td><td>参数 / 权重</td><td>训练时不断微调的内部数字开关</td><td>调音台上的海量旋转小旋钮</td></tr><tr><td>6</td><td>反向传播</td><td>猜错后把误差传回上一层微调权重</td><td>批改后把错因层层通知改习惯</td></tr><tr><td>7</td><td>大语言模型（LLM）</td><td>读海量文本后精通语言理解与生成的超大模型</td><td>超级词语接龙练成通才的大脑</td></tr><tr><td>8</td><td>生成式 AI（GenAI）</td><td>能创作全新文本、图片、音频、视频与代码</td><td>既会赏画又会现画新作的小画家</td></tr><tr><td>9</td><td>多模态 AI</td><td>能同时打通看图、听声、读写与代码等多种形式</td><td>长着眼睛耳朵嘴巴画笔的通才</td></tr><tr><td>10</td><td>Token（词元）</td><td>大模型处理语言的最小积木单元</td><td>把一列长火车拆成编号车厢</td></tr><tr><td>11</td><td>向量（Embedding）</td><td>把词或句子变成能算“像不像”的数字坐标</td><td>按主题排近远的图书馆座位号</td></tr><tr><td>12</td><td>注意力机制（Attention）</td><td>理解句子时重点盯住最相关线索词的能力</td><td>给关键词打上明亮的聚光灯</td></tr><tr><td>13</td><td>温度（Temperature）</td><td>控制回答偏向稳重高概率还是新奇创意的旋钮</td><td>0.1 严谨学霸 vs 0.9 脑洞诗人</td></tr><tr><td>14</td><td>提示词（Prompt）</td><td>你发给 AI 的角色、背景、任务和格式要求</td><td>递给小机器人助手的施工蓝图</td></tr><tr><td>15</td><td>上下文窗口</td><td>模型一次对话能同时“看见”的文字容量</td><td>书桌桌面大小，满则挤掉旧纸条</td></tr><tr><td>16</td><td>预训练与对齐</td><td>先读海量资料打基础，再学问答规范与安全礼貌</td><td>博览群书后参加岗前礼仪培训</td></tr><tr><td>17</td><td>训练集 / 测试集</td><td>一份用于学规律，一份藏起来测真本事</td><td>平时练习册 vs 从没见过的期末卷</td></tr><tr><td>18</td><td>泛化能力</td><td>面对训练时没见过的新情况仍能判断准确</td><td>举一反三、换情境照样做对</td></tr><tr><td>19</td><td>欠拟合 / 过拟合</td><td>学太粗漏规律 / 死背噪声细节换题就翻车</td><td>没听课 vs 死背答案不学方法</td></tr><tr><td>20</td><td>AI 幻觉</td><td>用自信流畅语气编造并不存在的事实或出处</td><td>没查字典顺嘴接出假古诗的接龙王</td></tr><tr><td>21</td><td>数据偏见（Bias）</td><td>数据样本不均衡或刻板印象被模型一并学走</td><td>只见过白天绿叶，认不出夜里黄叶</td></tr><tr><td>22</td><td>RAG（检索增强生成）</td><td>先查指定可靠资料再让大模型结合片段作答</td><td>允许翻阅权威课本的开卷考试 AI</td></tr><tr><td>23</td><td>AI Agent（智能体）</td><td>会规划步骤、调外部工具并核查结果的助手</td><td>不仅出主意，还能动手跑代码查表</td></tr><tr><td>24</td><td>深度伪造（Deepfake）</td><td>高度逼真伪造他人声音、面容或视频画面</td><td>足以骗过粗心人的电子易容术</td></tr><tr><td>25</td><td>显式 / 隐式标识</td><td>GB 45438-2025 规定的明处提醒与元数据印记</td><td>明面小水印 + 文件内数字身份证</td></tr></tbody></table></div>
+<hr>
+<h2 id="附录-C-家校-10-问-10-答-可打印-家庭-AI-友好使用公约">附录 C：家校 10 问 10 答 + 可打印《家庭 AI 友好使用公约》</h2>
+<h3 id="家校高频-10-问-10-答">家校高频 10 问 10 答</h3>
+<ol><li><strong>小学低年级接触 AI 会不会太早？</strong> 孩子生活中早已遇到音箱和识物。低年级重点是家长陪读操作，先建立“它不是真人”“不乱说真名住址”的第一印象。</li><li><strong>用 AI 辅导作业会不会越用越懒？</strong> 关键在用法！抄答案会偷懒；用“自己先试 5 分钟 + 不许剧透只提示一步”反而能点亮真思考。</li><li><strong>一定要买昂贵的付费 AI 会员或课程吗？</strong> 完全不需要！本教程全流程使用正规平台免费基础版与开源 Python 即可完成。</li><li><strong>孩子总爱跟 AI 倾诉心事怎么办？</strong> 别急着责怪没收，温和倾听孩子在现实里的烦恼，帮他分清“AI 没有真实情感，我们比机器更在乎你”；必要时联系班主任或学校心理老师。</li><li><strong>怎么判断作业是不是 AI 代写的？</strong> 比起猜疑，不如温和问三句：“开头怎么想到的？”“改了哪几处？”“合上屏幕讲讲看？”真思考一问便知。</li><li><strong>国内外平台怎么选？</strong> 中文学习优先选合规备案、有青少年保护模式的正规国内平台；高年级英语/编程体验须由家长把关条款与隐私。</li><li><strong>学 AI 一定要先学写代码吗？</strong> 不一定！小学零代码分类与绘本、初中决策树与调研、高中再过渡到 Python 与系统设计，思考与核验比代码更基础。</li><li><strong>参赛能用 AI 吗？</strong> 务必先逐字读官方规则！禁用的赛道坚决不用；允许的赛道须保留 GB 45438-2025 标识并如实披露人机分工。</li><li><strong>海报绘本字体容易踩哪些版权坑？</strong> 避免复制知名 IP，对外印刷展示优先选用思源黑体 / Noto Sans SC、思源宋体、阿里巴巴普惠体、站酷系列等免费可商用开源字体。</li><li><strong>每次看屏幕多久最健康？</strong> 参照图 0-3 分学段建议（小学低段单次 ≤15 分钟），严格执行“20-20-20”护眼法，留足运动与纸质阅读。</li></ol>
+<h3 id="可打印剪下签字-家庭-AI-友好使用公约">可打印剪下签字：《家庭 AI 友好使用公约》</h3>
+<blockquote><p><strong>我们全家约定，让 AI 成为聪明、安全、有温度的学习与创意伙伴：</strong></p>
+<ol><li><strong>时间与地点</strong>：仅在客厅/书房等公共区域使用，单次约 <code>____</code> 分钟，每周约 <code>____</code> 小时；饭桌与睡前 1 小时不用。</li><li><strong>隐私五不发</strong>：绝不上传真实姓名、身份证、住址、学校班级、手机号、验证码、正脸照或他人秘密；改日记前先化名脱敏。</li><li><strong>诚信红绿灯</strong>：先自己动脑尝试，再用 AI 启发与复盘；绝不拍题抄答案、绝不整篇代写、绝不考试作弊。</li><li><strong>求真三步查</strong>：关键数字、年份、诗句、书名与科学结论必查课本或权威一手来源。</li><li><strong>守法留标识</strong>：对外作品保留 GB 45438-2025 显式与隐式标识，不抹除水印，诚实写明 AI 参与步骤。</li><li><strong>防骗与求助</strong>：疑似换脸/拟声急电先挂断回拨、对家庭暗号；遇害怕或可疑内容第一时间告诉家长或老师。</li><li><strong>现实最优先</strong>：伤心委屈先找家人、朋友与老师倾诉，AI 永远替代不了真实的拥抱。</li></ol>
+<p>小探索者签名：<code>______________</code>　家长/老师签名：<code>______________</code>　日期：<code>____-__-__</code></p></blockquote>
+<hr>
+<h2 id="附录-D-24-项六阶-AI-素养自测评估表-网页版支持一键自动算分">附录 D：24 项六阶 AI 素养自测评估表（网页版支持一键自动算分！）</h2>
+<p>按真实情况自评（<strong>已做到 = 5 分，练习中 = 2 分，未开始 = 0 分，满分 120 分</strong>）：</p>
+<div class="rubric-banner" id="rubric-bar"><span>📊 <strong>互动自测计分条</strong>：点击下方每题分值实时计算总分 →</span><span class="rubric-score">当前总分：<strong id="rubric-total">0</strong> / 120　已答：<strong id="rubric-answered">0</strong> / 24　段位：<strong id="rubric-rank">待测评</strong></span><button type="button" class="reset-btn" onclick="resetRubric()">重置</button></div><div class="table-wrap"><table class="rubric-table"><thead><tr><th>阶段</th><th>序号</th><th>素养评估项</th><th>自评（5 / 2 / 0）</th></tr></thead><tbody><tr><td><strong>起飞安检</strong></td><td>1</td><td>牢记并执行“隐私五不发”，不向 AI 输入真名/住址/验证码</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q1" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q1" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q1" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>2</td><td>发日记或作文片段给 AI 前，会主动把敏感信息换成化名脱敏</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q2" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q2" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q2" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>3</td><td>只使用家长协助选定的正规合规平台，并合理控制护眼时长</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q3" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q3" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q3" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>4</td><td>已备好《AI 探索笔记本》，愿意记录发现与翻车案例</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q4" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q4" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q4" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td><strong>① 发现体验</strong></td><td>5</td><td>能举出家里、校园或路上的至少 5 个真实 AI 应用</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q5" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q5" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q5" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>6</td><td>能用“认/学/变”三看口诀区分真 AI 与普通自动化</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q6" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q6" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q6" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>7</td><td>知道多模态 AI 打通了文字、图像、声音、视频与代码</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q7" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q7" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q7" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>8</td><td>警惕推荐算法的“信息茧房”，会主动拓展新视野</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q8" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q8" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q8" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td><strong>② 好提问</strong></td><td>9</td><td>会用 R-C-T-F 四要素把模糊问题升级为清晰指令</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q9" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q9" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q9" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>10</td><td>用过少样本给例子、思维链或“不许剧透”苏格拉底反问</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q10" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q10" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q10" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>11</td><td>习惯打 3 轮以上乒乓球式迭代，而非第 1 句就照搬</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q11" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q11" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q11" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>12</td><td>会在方案完成后追问“红队挑刺”，主动找漏洞</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q12" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q12" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q12" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td><strong>③ 懂原理</strong></td><td>13</td><td>能说出 AI ⊃ ML ⊃ DL ⊃ LLM 四层套娃包含关系</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q13" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q13" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q13" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>14</td><td>能举例讲清“人写规则”和“从数据学规律”的区别</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q14" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q14" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q14" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>15</td><td>能用“分词 + 注意力 + 概率接龙”解释 AI 为何数错字母/出幻觉</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q15" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q15" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q15" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>16</td><td>理解上下文窗口（书桌桌面）与温度旋钮（稳重 vs 脑洞）</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q16" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q16" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q16" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td><strong>④ 辨伪守界</strong></td><td>17</td><td>会用三步查证法抓包 AI 幻觉并给资料做“闭卷约束”</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q17" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q17" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q17" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>18</td><td>牢记防 Deepfake 换脸拟声三招（挂断回拨/对暗号/找大人）</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q18" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q18" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q18" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>19</td><td>遵守 GB 45438-2025 双重标识规范，绝不抹除水印标识</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q19" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q19" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q19" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>20</td><td>严格践行学习“红绿灯法则”与“黄金自检三问”</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q20" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q20" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q20" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td><strong>⑤⑥ 赋能共创</strong></td><td>21</td><td>在日常复习中用过至少 3 个学科王牌教练提示词</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q21" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q21" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q21" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>22</td><td>完成了对应学段的造 AI 实验（分类器/决策树/Python）</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q22" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q22" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q22" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>23</td><td>交付了 1 份 AI 赋能 PBL 原创作品并诚实披露 AI 贡献与开源字体</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q23" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q23" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q23" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr><tr><td></td><td>24</td><td>伤心困惑时优先向现实中的家人、朋友和老师倾诉求助</td><td class="score-cell"><div class="score-radios"><label><input type="radio" name="q24" value="5" onchange="calcRubric()"><span>5 已做到</span></label><label><input type="radio" name="q24" value="2" onchange="calcRubric()"><span>2 练习中</span></label><label><input type="radio" name="q24" value="0" onchange="calcRubric()"><span>0 未开始</span></label></div><span class="print-score-box">☐ 5 / ☐ 2 / ☐ 0</span></td></tr></tbody></table></div>
+<h3 id="段位判定-满分-120-分">段位判定（满分 120 分）</h3>
+<ul><li><strong>100–120 分 · 星际 AI 小领航员</strong>：既会玩转造物，又守得住求真、安全与人文底线！</li><li><strong>76–99 分 · 稳健 AI 探索指挥官</strong>：核心素养扎实，挑 2 个低分项下个月重点升级吧！</li><li><strong>48–75 分 · 好奇 AI 见习侦探</strong>：已经顺利起步，建议把第五阶 1 个学科痛点练透。</li><li><strong>0–47 分 · AI 探索号新乘客</strong>：欢迎登船！先签公约，从第一阶的“AI 大寻宝”快乐启航！</li></ul>
+<hr>
+<h2 id="附录-E-通关证书-延伸资源与合规声明">附录 E：通关证书、延伸资源与合规声明</h2>
+<h3 id="可打印填写-少年-AI-探索者成长通关证书">可打印填写：《少年 AI 探索者成长通关证书》</h3>
+<blockquote><p>╔══════════════════════════════════════════════════════════════╗<br>
+║　　　　　　　　<strong>★ 少年 AI 探索者成长通关证书 ★</strong>　　　　　　　　║<br>
+║　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　║<br>
+║　　兹证明探索者 <strong><code>__________________</code></strong>（<code>____</code> 年级小队）　　║<br>
+║　　完成《中小学生 AI 成长全图解教程》六阶螺旋修炼：　　　　　║<br>
+║　　<strong>安检 → 发现 → 提问 → 懂理 → 辨伪 → 赋能 → 造物共创</strong>　　║<br>
+║　　在 24 项素养自测中获得 <strong><code>______</code> / 120</strong> 分，荣膺：　　　║<br>
+║　　<strong><code>______________________</code></strong>　　　　　　　　　　　　　　║<br>
+║　　愿你永远保持好奇提问、科学核验、诚实创造与人文温度！　　　║<br>
+║　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　║<br>
+║　　见证人（家长/老师）：<code>____________</code>　日期：<code>____-__-__</code>　║<br>
+╚══════════════════════════════════════════════════════════════╝</p></blockquote>
+<h3 id="延伸优质学习资源">延伸优质学习资源</h3>
+<ul><li><strong>校内课程主干</strong>：各地《义务教育信息科技课程标准》及高中《信息技术（人工智能初步）》配套教材、国家中小学智慧教育平台科普专栏。</li><li><strong>零代码与编程</strong>：Teachable Machine（图像/声音分类体验，勿拍他人正脸）、Scratch 及其合规教学扩展、Python 官方入门文档（开源免费）。</li><li><strong>法规与标准</strong>：国家网信办等部门发布的《人工智能生成合成内容标识办法》及 <strong>GB 45438-2025《网络安全技术 人工智能生成合成内容标识方法》</strong>。</li></ul>
+<h3 id="版权-开源字体与生成式-AI-标识声明">版权、开源字体与生成式 AI 标识声明</h3>
+<ol><li><strong>生成式 AI 内容说明（参考 GB 45438-2025）</strong>：本教程共配 <strong>30 幅高清图文资产</strong>。其中 <code>assets/images/00-cover-ai-journey.png</code>、<code>01-everyday-ai-world.png</code>、<code>02-first-chat-with-ai.png</code>（共 3 张）由生成式 AI 图像工具辅助生成，采用原创小机器人形象，不模仿任何已知版权 IP；其余 <code>assets/images/03-*.svg</code> 至 <code>09-*.svg</code>（7 幅场景科普插画）以及 <code>assets/diagrams/d01-*.svg</code> 至 <code>d20-*.svg</code>（20 张中文秒懂知识图示）均为原创矢量作品；正文结构、案例、代码与自测表经人工统筹设计与核验。</li><li><strong>开源字体提示</strong>：网页 CSS 与 27 幅 SVG 均优先声明免费可商用开源字体栈：<code>&#x27;Noto Sans SC&#x27;, &#x27;Source Han Sans SC&#x27;, &#x27;Alibaba PuHuiTi&#x27;, &#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, sans-serif</code>（未硬编码微软雅黑为主字体）。如需正式对外商业印刷，建议在排版机安装并嵌入思源黑体或阿里巴巴普惠体。</li><li><strong>表达合规说明</strong>：全书遵守《广告法》与青少年科普表达原则，避免极限宣传词；提及的第三方工具仅作客观举例，无商业推广合作关系。</li></ol>
+<hr>
+<h2 id="附录-F-教师与社团课教学参考-6-节标准-40-分钟社团课排期">附录 F：教师与社团课教学参考：6 节标准 40 分钟社团课排期</h2>
+<p>如果学校信息科技老师、班主任或家庭读书会想把本教程开成一门 6 周趣味选修课，可以直接照搬下面的教学节奏表：</p>
+<div class="table-wrap"><table><thead><tr><th>课时</th><th>对应篇章</th><th>课堂前 10 分钟（图解导入）</th><th>中间 20 分钟（分组实操）</th><th>最后 10 分钟（分享收束）</th></tr></thead><tbody><tr><td><strong>第 1 课</strong></td><td>导读 + 第一阶</td><td>展示 <code>d01</code>、<code>d03</code> 立隐私公约</td><td>10 项真 AI 寻宝辩论 + 破冰体验</td><td>收集 3 个“把 AI 问卡壳”的现场</td></tr><tr><td><strong>第 2 课</strong></td><td>第二阶</td><td>对比 <code>d06</code>、<code>d07</code> 看 R-C-T-F</td><td>小组改造 2 句青铜提问并上台 PK</td><td>点评“不剧透”和“五感提问”金句</td></tr><tr><td><strong>第 3 课</strong></td><td>第三阶</td><td>图解 <code>d09</code>、<code>d11</code>、<code>d12</code>、<code>d13</code></td><td>玩纸笔“词语接龙机”概率分配游戏</td><td>用刚学的原理解释第 1 课的翻车</td></tr><tr><td><strong>第 4 课</strong></td><td>第四阶</td><td>图解 <code>d14</code>、<code>d15</code>、<code>d16</code></td><td>幻觉捉虫竞赛 + 6 道红绿灯判案</td><td>集体宣读《家庭/班级 AI 公约》</td></tr><tr><td><strong>第 5 课</strong></td><td>第五阶</td><td>图解 <code>d17</code> 四步黄金闭环</td><td>用自己的 1 道真实错题演练教练对话</td><td>同桌互查“黄金自检三问”</td></tr><tr><td><strong>第 6 课</strong></td><td>第六阶</td><td>展示 <code>d18</code>、<code>d19</code>、<code>d20</code></td><td>分组完成分级实验/PBL 展示与路演</td><td>互评 20 分量表 + 颁通关证书</td></tr></tbody></table></div>
+<h3 id="附录-G-本书-30-幅高清图文资产完整索引清单">附录 G：本书 30 幅高清图文资产完整索引清单</h3>
+<p>方便老师备课投影、同学复习查找每张图的位置：</p>
+<div class="table-wrap"><table><thead><tr><th>类别</th><th>编号与文件名</th><th>所属篇章</th><th>图解核心作用</th></tr></thead><tbody><tr><td>场景插画</td><td><code>images/00-cover-ai-journey.png</code>（AI 生成）</td><td>导读</td><td>六阶螺旋成长主题封面主视觉</td></tr><tr><td>场景插画</td><td><code>images/01-everyday-ai-world.png</code>（AI 生成）</td><td>第一阶</td><td>家庭、道路、公园里的生活 AI 全景</td></tr><tr><td>场景插画</td><td><code>images/02-first-chat-with-ai.png</code>（AI 生成）</td><td>第一阶</td><td>首次与 AI 聊恐龙、土星、历史与音乐</td></tr><tr><td>场景插画</td><td><code>images/03-prompt-magic-formula.svg</code>（原创矢量）</td><td>第二阶</td><td>四块拼图蓝图共建树屋城堡</td></tr><tr><td>场景插画</td><td><code>images/04-how-ai-learns-metaphor.svg</code>（原创矢量）</td><td>第三阶</td><td>透明神经网络机器人分拣猫狗卡片</td></tr><tr><td>场景插画</td><td><code>images/05-llm-word-prediction.svg</code>（原创矢量）</td><td>第三阶</td><td>聚光灯照亮高概率候选积木桥</td></tr><tr><td>场景插画</td><td><code>images/06-ai-safety-shield.svg</code>（原创矢量）</td><td>第四阶</td><td>安全护盾挡住隐私/面具/虚假放大镜</td></tr><tr><td>场景插画</td><td><code>images/07-ai-study-coach.svg</code>（原创矢量）</td><td>第五阶</td><td>苏格拉底教练举路标，学生自亮灯泡</td></tr><tr><td>场景插画</td><td><code>images/08-hands-on-ai-lab.svg</code>（原创矢量）</td><td>第六阶</td><td>视觉分类摄像头、决策树纸与代码本</td></tr><tr><td>场景插画</td><td><code>images/09-ai-creative-studio.svg</code>（原创矢量）</td><td>第六阶</td><td>原创绘本、数据展板与双人播客台</td></tr><tr><td>知识图示</td><td><code>diagrams/d01-six-stage-spiral-roadmap.svg</code></td><td>导读</td><td>起飞安检底座 + 六阶上升全景图</td></tr><tr><td>知识图示</td><td><code>diagrams/d02-grade-learning-matrix.svg</code></td><td>导读</td><td>四学段规划、时长与家校角色矩阵</td></tr><tr><td>知识图示</td><td><code>diagrams/d03-privacy-five-donts.svg</code></td><td>导读</td><td>隐私五不发与日记脱敏前后对比</td></tr><tr><td>知识图示</td><td><code>diagrams/d04-real-ai-vs-automation.svg</code></td><td>第一阶</td><td>三看口诀分清普通自动化与真 AI</td></tr><tr><td>知识图示</td><td><code>diagrams/d05-multimodal-ai-family.svg</code></td><td>第一阶</td><td>多模态 AI 六大感官绝活辐射图</td></tr><tr><td>知识图示</td><td><code>diagrams/d06-prompt-rcft-framework.svg</code></td><td>第二阶</td><td>R-C-T-F 四色积木与示范句拆解</td></tr><tr><td>知识图示</td><td><code>diagrams/d07-bad-vs-good-prompt-compare.svg</code></td><td>第二阶</td><td>青铜模糊 vs 王者精准双案例对照</td></tr><tr><td>知识图示</td><td><code>diagrams/d08-multi-turn-iteration-flow.svg</code></td><td>第二阶</td><td>五轮乒乓球式多轮对话打磨流</td></tr><tr><td>知识图示</td><td><code>diagrams/d09-ai-nesting-dolls-and-timeline.svg</code></td><td>第三阶</td><td>四层套娃关系 + 70 年简史时间轴</td></tr><tr><td>知识图示</td><td><code>diagrams/d10-ai-vs-traditional-program.svg</code></td><td>第三阶</td><td>传统程序/机器学习/大模型三轨对比</td></tr><tr><td>知识图示</td><td><code>diagrams/d11-three-learning-types-and-nn.svg</code></td><td>第三阶</td><td>三大拜师门派 + 校车神经网络投票</td></tr><tr><td>知识图示</td><td><code>diagrams/d12-llm-pipeline-diagram.svg</code></td><td>第三阶</td><td>分词→注意力→概率柱图→逐词输出</td></tr><tr><td>知识图示</td><td><code>diagrams/d13-context-window-and-temperature.svg</code></td><td>第三阶</td><td>上下文书桌窗口与温度旋钮仪表盘</td></tr><tr><td>知识图示</td><td><code>diagrams/d14-hallucination-verification.svg</code></td><td>第四阶</td><td>防幻觉三步查证法决策流程图</td></tr><tr><td>知识图示</td><td><code>diagrams/d15-gb45438-and-antiscam.svg</code></td><td>第四阶</td><td>GB 45438-2025 双标识 + 防诈骗三招</td></tr><tr><td>知识图示</td><td><code>diagrams/d16-ai-study-redline-greenline.svg</code></td><td>第四阶</td><td>校园学习红绿灯与黄金自检三问</td></tr><tr><td>知识图示</td><td><code>diagrams/d17-study-coach-loop.svg</code></td><td>第五阶</td><td>全学科 AI 高效学习四步黄金闭环</td></tr><tr><td>知识图示</td><td><code>diagrams/d18-decision-tree-and-overfitting.svg</code></td><td>第六阶</td><td>周末决策树 + 欠拟合/泛化/过拟合曲线</td></tr><tr><td>知识图示</td><td><code>diagrams/d19-rag-and-agent-diagram.svg</code></td><td>第六阶</td><td>RAG 开卷查书 &amp; AI Agent 工具护栏架构</td></tr><tr><td>知识图示</td><td><code>diagrams/d20-pbl-project-workflow.svg</code></td><td>第六阶</td><td>跨学科 PBL 六步闭环与人机分工徽章</td></tr></tbody></table></div></section>
+      <footer class="page-footer">
+        《中小学生 AI 成长全图解教程（v2 六阶螺旋 30 图精编版）》<br>
+        合规说明：<code>assets/images/00–02</code>（3 张）由生成式 AI 工具辅助生成（参考 GB 45438-2025）；<code>03–09</code>（7 幅场景插画）与 <code>d01–d20</code>（20 张中文知识图示）为原创矢量作品；正文与代码经人工统筹编排。<br>
+        字体说明：优先采用思源黑体（Noto Sans SC）/ 阿里巴巴普惠体等免费可商用开源字体栈。
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('collapsed');
+    }
+
+    function setGradeFilter(grade) {
+      document.querySelectorAll('.grade-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === grade));
+      const scoped = document.querySelectorAll('.callout[data-grade="primary"], .callout[data-grade="junior"], .callout[data-grade="senior"]');
+      scoped.forEach(el => {
+        el.classList.remove('grade-dim', 'grade-focus');
+        if (grade !== 'all') {
+          if (el.dataset.grade === grade) el.classList.add('grade-focus');
+          else el.classList.add('grade-dim');
+        }
+      });
+    }
+
+    function copyCode(btn) {
+      const code = btn.closest('.code-card').querySelector('pre code').innerText;
+      const done = () => {
+        const orig = btn.textContent;
+        btn.textContent = '✓ 已复制';
+        btn.classList.add('copied');
+        setTimeout(() => { btn.textContent = orig; btn.classList.remove('copied'); }, 1600);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(code).then(done).catch(() => fallbackCopy(code, done));
+      } else fallbackCopy(code, done);
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); cb(); } finally { document.body.removeChild(ta); }
+    }
+
+    function calcRubric() {
+      let total = 0, answered = 0;
+      for (let i = 1; i <= 24; i++) {
+        const sel = document.querySelector(`input[name="q${i}"]:checked`);
+        if (sel) { total += Number(sel.value); answered++; }
+      }
+      const tEl = document.getElementById('rubric-total');
+      const aEl = document.getElementById('rubric-answered');
+      const rEl = document.getElementById('rubric-rank');
+      if (tEl) tEl.textContent = total;
+      if (aEl) aEl.textContent = answered;
+      if (rEl) {
+        if (answered === 0) rEl.textContent = '待测评';
+        else if (total >= 100) rEl.textContent = '🌟 星际 AI 小领航员';
+        else if (total >= 76) rEl.textContent = '🧭 稳健 AI 探索指挥官';
+        else if (total >= 48) rEl.textContent = '🔍 好奇 AI 见习侦探';
+        else rEl.textContent = '🚀 AI 探索号新乘客';
+      }
+    }
+
+    function resetRubric() {
+      document.querySelectorAll('.score-radios input:checked').forEach(i => i.checked = false);
+      calcRubric();
+    }
+
+    const bar = document.getElementById('progress-bar');
+    const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+    const headings = tocLinks.map(a => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+    function onScroll() {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      bar.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + '%' : '0%';
+      let activeId = headings.length ? headings[0].id : '';
+      const offset = window.scrollY + 130;
+      for (const h of headings) { if (h.offsetTop <= offset) activeId = h.id; }
+      for (const a of tocLinks) { a.classList.toggle('active', a.getAttribute('href') === '#' + activeId); }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('beforeprint', () => {
+      document.querySelectorAll('details.quiz-answer').forEach(d => d.open = true);
+    });
+    onScroll();
+  </script>
+</body>
+</html>

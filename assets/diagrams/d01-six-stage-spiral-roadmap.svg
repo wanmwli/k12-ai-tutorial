@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <linearGradient id="baseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="50%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <filter id="ds1" x="-5%" y="-5%" width="110%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arUp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="430" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">六阶螺旋真实学习路径全景地图</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">按中小学生真实认知节奏编排：先戴安全头盔 → 再体验提问 → 带体感懂原理 → 辨伪赋能 → 动手造物</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#ds1)">
+    <rect x="24" y="226" width="146" height="114" rx="12" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2.2"/>
+    <rect x="24" y="226" width="146" height="32" rx="10" fill="#14B8A6"/>
+    <rect x="24" y="246" width="146" height="12" fill="#14B8A6"/>
+    <text x="97" y="247" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">① 发现与初体验</text>
+    <text x="36" y="276" class="f" font-size="11.2" fill="#1E293B">
+      <tspan x="36" dy="0">追踪身边 AI、分清</tspan>
+      <tspan x="36" dy="17">真假智能，完成首次</tspan>
+      <tspan x="36" dy="17">破冰三连并埋下疑问</tspan>
+    </text>
+    <text x="97" y="328" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#0F766E">点燃好奇</text>
+  </g>
+  <line x1="173" y1="252" x2="181" y2="236" stroke="#475569" stroke-width="2" marker-end="url(#arUp)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#ds1)">
+    <rect x="184" y="196" width="146" height="144" rx="12" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2.2"/>
+    <rect x="184" y="196" width="146" height="32" rx="10" fill="#0EA5E9"/>
+    <rect x="184" y="216" width="146" height="12" fill="#0EA5E9"/>
+    <text x="257" y="217" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">② 好提问速赢</text>
+    <text x="196" y="248" class="f" font-size="11.2" fill="#1E293B">
+      <tspan x="196" dy="0">掌握 R-C-T-F 四积木</tspan>
+      <tspan x="196" dy="18">与六大进阶组合技，</tspan>
+      <tspan x="196" dy="18">学会 5 轮乒乓球式</tspan>
+      <tspan x="196" dy="18">多轮打磨。</tspan>
+    </text>
+    <text x="257" y="328" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#0369A1">收获速赢</text>
+  </g>
+  <line x1="333" y1="224" x2="341" y2="208" stroke="#475569" stroke-width="2" marker-end="url(#arUp)"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#ds1)">
+    <rect x="344" y="166" width="146" height="174" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+    <rect x="344" y="166" width="146" height="32" rx="10" fill="#2563EB"/>
+    <rect x="344" y="186" width="146" height="12" fill="#2563EB"/>
+    <text x="417" y="187" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">③ 拆盒懂原理</text>
+    <text x="356" y="218" class="f" font-size="11.2" fill="#1E293B">
+      <tspan x="356" dy="0">带着踩坑体感看懂：</tspan>
+      <tspan x="356" dy="18">AI 简史、套娃关系、</tspan>
+      <tspan x="356" dy="18">三派学习、投票网络、</tspan>
+      <tspan x="356" dy="18">分词概率接龙与温度</tspan>
+      <tspan x="356" dy="18">书桌窗口。</tspan>
+    </text>
+    <text x="417" y="328" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#1D4ED8">豁然开朗</text>
+  </g>
+  <line x1="493" y1="196" x2="501" y2="180" stroke="#475569" stroke-width="2" marker-end="url(#arUp)"/>
+
+  <!-- Step 4 -->
+  <g filter="url(#ds1)">
+    <rect x="504" y="136" width="146" height="204" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2"/>
+    <rect x="504" y="136" width="146" height="32" rx="10" fill="#7C3AED"/>
+    <rect x="504" y="156" width="146" height="12" fill="#7C3AED"/>
+    <text x="577" y="157" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">④ 辨伪与守界</text>
+    <text x="516" y="188" class="f" font-size="11.2" fill="#1E293B">
+      <tspan x="516" dy="0">看透四大盲区与幻觉</tspan>
+      <tspan x="516" dy="18">抓包；学会三步查证</tspan>
+      <tspan x="516" dy="18">法、防换脸诈骗三招</tspan>
+      <tspan x="516" dy="18">以及 GB 45438-2025</tspan>
+      <tspan x="516" dy="18">标识法规与红绿灯。</tspan>
+    </text>
+    <text x="577" y="328" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#6D28D9">筑牢底线</text>
+  </g>
+  <line x1="653" y1="166" x2="661" y2="150" stroke="#475569" stroke-width="2" marker-end="url(#arUp)"/>
+
+  <!-- Step 5 -->
+  <g filter="url(#ds1)">
+    <rect x="664" y="106" width="146" height="234" rx="12" fill="#FFFFFF" stroke="#F97316" stroke-width="2.2"/>
+    <rect x="664" y="106" width="146" height="32" rx="10" fill="#F97316"/>
+    <rect x="664" y="126" width="146" height="12" fill="#F97316"/>
+    <text x="737" y="127" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">⑤ 全学科赋能</text>
+    <text x="676" y="158" class="f" font-size="11.2" fill="#1E293B">
+      <tspan x="676" dy="0">正式请上日常书桌：</tspan>
+      <tspan x="676" dy="19">四步黄金学习闭环 +</tspan>
+      <tspan x="676" dy="19">语文/数理/英语/理化</tspan>
+      <tspan x="676" dy="19">生/史地政五科教练，</tspan>
+      <tspan x="676" dy="19">搭配四套复盘提效</tspan>
+      <tspan x="676" dy="19">工具箱。</tspan>
+    </text>
+    <text x="737" y="328" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#C2410C">高效内化</text>
+  </g>
+  <line x1="813" y1="136" x2="821" y2="120" stroke="#475569" stroke-width="2" marker-end="url(#arUp)"/>
+
+  <!-- Step 6 -->
+  <g filter="url(#ds1)">
+    <rect x="824" y="78" width="152" height="262" rx="12" fill="#FFFFFF" stroke="#CA8A04" stroke-width="2.4"/>
+    <rect x="824" y="78" width="152" height="32" rx="10" fill="#CA8A04"/>
+    <rect x="824" y="98" width="152" height="12" fill="#CA8A04"/>
+    <text x="900" y="99" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">⑥ 造AI与共创</text>
+    <text x="836" y="130" class="f" font-size="11.2" fill="#1E293B">
+      <tspan x="836" dy="0">升级为小小造物者：</tspan>
+      <tspan x="836" dy="20">• 视觉分类/决策树</tspan>
+      <tspan x="836" dy="20">• 纯 Python 分类器</tspan>
+      <tspan x="836" dy="20">• RAG 与 Agent 架构</tspan>
+      <tspan x="836" dy="20">• 绘本/微调研/智能体</tspan>
+      <tspan x="836" dy="20">  三大 PBL 原创项目</tspan>
+    </text>
+    <text x="900" y="328" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#A16207">创意跃迁</text>
+  </g>
+
+  <!-- Foundation Platform: Safety Pre-check -->
+  <rect x="24" y="356" width="952" height="52" rx="14" fill="url(#baseGrad)"/>
+  <text x="500" y="378" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#FFFFFF">起飞安检底座（开机第一分钟先筑牢）：隐私五不发 · 信息先脱敏 · 家长陪同定时间 · 签《家庭 AI 友好使用公约》</text>
+  <text x="500" y="397" text-anchor="middle" class="f" font-size="11.5" fill="#CCFBF1">每一阶完成后都可以螺旋回头用更高眼光重看上一阶 —— 工具越强，人类大脑越珍贵！</text>
+</svg>

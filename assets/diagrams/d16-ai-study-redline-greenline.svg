@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="430" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="38" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">学习使用 AI 的“红绿灯法则”与学术诚信边界</text>
+  <text x="500" y="61" text-anchor="middle" class="f" font-size="13" fill="#475569">分清“借 AI 练出真本事”与“让 AI 替自己交差”的分水岭</text>
+
+  <!-- Green -->
+  <rect x="28" y="88" width="298" height="274" rx="14" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.2"/>
+  <circle cx="62" cy="120" r="16" fill="#16A34A"/>
+  <text x="62" y="126" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">✓</text>
+  <text x="88" y="120" class="f" font-size="17" font-weight="700" fill="#14532D">绿灯区 · 大胆鼓励</text>
+  <text x="88" y="137" class="f" font-size="11.2" fill="#166534">大脑在思考，本事长在自己身上</text>
+  <line x1="46" y1="150" x2="308" y2="150" stroke="#86EFAC" stroke-width="1.5"/>
+  <text x="48" y="176" class="f" font-size="12.5" fill="#1E293B">
+    <tspan x="48" dy="0">• 用生活比喻把难懂概念讲明白</tspan>
+    <tspan x="48" dy="26">• 让 AI 当苏格拉底教练逐题提示</tspan>
+    <tspan x="48" dy="26">• 做完题目后让 AI 查漏补缺出变式</tspan>
+    <tspan x="48" dy="26">• 头脑风暴写作角度与项目灵感</tspan>
+    <tspan x="48" dy="26">• 把自己的草稿给 AI 找语病与结构问题</tspan>
+    <tspan x="48" dy="26">• 陪练英语口语、梳理知识卡片</tspan>
+    <tspan x="48" dy="26">• 制定复习计划与阶段复盘节奏</tspan>
+  </text>
+
+  <!-- Yellow -->
+  <rect x="351" y="88" width="298" height="274" rx="14" fill="#FEFCE8" stroke="#CA8A04" stroke-width="2.2"/>
+  <circle cx="385" cy="120" r="16" fill="#EAB308"/>
+  <text x="385" y="126" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#1E293B">!</text>
+  <text x="411" y="120" class="f" font-size="17" font-weight="700" fill="#713F12">黄灯区 · 核查并披露</text>
+  <text x="411" y="137" class="f" font-size="11.2" fill="#854D0E">需提前确认老师要求，如实说明用法</text>
+  <line x1="369" y1="150" x2="631" y2="150" stroke="#FDE047" stroke-width="1.5"/>
+  <text x="371" y="176" class="f" font-size="12.5" fill="#1E293B">
+    <tspan x="371" dy="0">• 用 AI 润色语言或改写复杂句式</tspan>
+    <tspan x="371" dy="26">• 汇总整理阅读材料或文献摘要</tspan>
+    <tspan x="371" dy="26">• 用 AI 辅助生成海报/绘本配图</tspan>
+    <tspan x="371" dy="26">• 借助 AI 调试程序代码中的报错</tspan>
+    <tspan x="371" dy="26">• 对外发布作品须保留 GB 45438 标识</tspan>
+    <tspan x="371" dy="26">• 重要事实与数据必须人工查一手资料</tspan>
+    <tspan x="371" dy="26">• 作业末尾写明 AI 参与了哪一步</tspan>
+  </text>
+
+  <!-- Red -->
+  <rect x="674" y="88" width="298" height="274" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.2"/>
+  <circle cx="708" cy="120" r="16" fill="#DC2626"/>
+  <text x="708" y="126" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">✕</text>
+  <text x="734" y="120" class="f" font-size="17" font-weight="700" fill="#7F1D1D">红灯区 · 严格禁止</text>
+  <text x="734" y="137" class="f" font-size="11.2" fill="#991B1B">偷走自己的思考机会，触碰诚信底线</text>
+  <line x1="692" y1="150" x2="954" y2="150" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="694" y="176" class="f" font-size="12.5" fill="#1E293B">
+    <tspan x="694" dy="0">• 拍作业题直接抄答案或照搬步骤</tspan>
+    <tspan x="694" dy="26">• 让 AI 整篇代写作文/读后感/实验报告</tspan>
+    <tspan x="694" dy="26">• 考试、随堂测验期间偷偷使用 AI</tspan>
+    <tspan x="694" dy="26">• 把 AI 生成作品冒充纯原创参加比赛</tspan>
+    <tspan x="694" y="26">• 故意裁掉或抹除 AI 生成内容标识</tspan>
+    <tspan x="694" dy="26">• 用 AI 伪造他人声音或照片开恶作剧</tspan>
+    <tspan x="694" dy="26">• 把隐私信息上传给陌生 AI 工具</tspan>
+  </text>
+
+  <rect x="28" y="378" width="944" height="36" rx="18" fill="#0F172A"/>
+  <text x="500" y="401" text-anchor="middle" class="f" font-size="12.5" font-weight="600" fill="#F8FAFC">黄金自检三问：① 我自己先动脑了吗？  ② 合上 AI 我还能讲清楚吗？  ③ 敢不敢大方告诉老师我怎么用了 AI？</text>
+</svg>

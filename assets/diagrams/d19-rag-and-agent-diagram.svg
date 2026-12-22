@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arRa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arAg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="410" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">高中前沿速懂：RAG（开卷查书）&amp; AI Agent（长出手脚）</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">新闻里最火的两个词，其实用一张架构图就能两分钟看明白</text>
+
+  <!-- Top Band: RAG -->
+  <rect x="28" y="80" width="944" height="140" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="44" y="94" width="248" height="28" rx="14" fill="#2563EB"/>
+  <text x="168" y="113" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#FFFFFF">① RAG 检索增强生成 = “开卷考试”</text>
+  <text x="312" y="113" class="f" font-size="11.8" fill="#1E3A8A">先翻阅可信资料库再作答 → 大幅减少幻觉，还能附出处！</text>
+
+  <rect x="46" y="138" width="144" height="64" rx="10" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="118" y="165" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1E293B">👤 你的问题</text>
+  <text x="118" y="185" text-anchor="middle" class="f" font-size="10.8" fill="#475569">“校刊投稿截稿日?”</text>
+
+  <line x1="194" y1="170" x2="226" y2="170" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arRa)"/>
+
+  <rect x="232" y="138" width="212" height="64" rx="10" fill="#CCFBF1" stroke="#14B8A6" stroke-width="2"/>
+  <text x="338" y="165" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#0F766E">📚 检索可信资料库</text>
+  <text x="338" y="185" text-anchor="middle" class="f" font-size="10.8" fill="#115E59">教材 / 校规 / 官方手册摘录</text>
+
+  <line x1="448" y1="170" x2="480" y2="170" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arRa)"/>
+
+  <rect x="486" y="138" width="216" height="64" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="594" y="165" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1D4ED8">🧠 大模型结合片段作答</text>
+  <text x="594" y="185" text-anchor="middle" class="f" font-size="10.8" fill="#1E40AF">约束：没查到就直说未提及</text>
+
+  <line x1="706" y1="170" x2="738" y2="170" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arRa)"/>
+
+  <rect x="744" y="138" width="210" height="64" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="849" y="165" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#166534">✓ 有依据 + 标来源回答</text>
+  <text x="849" y="185" text-anchor="middle" class="f" font-size="10.8" fill="#14532D">“见《校刊通知》第 3 条”</text>
+
+  <!-- Bottom Band: AI Agent -->
+  <rect x="28" y="236" width="944" height="154" rx="14" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <rect x="44" y="250" width="268" height="28" rx="14" fill="#EA580C"/>
+  <text x="178" y="269" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#FFFFFF">② AI Agent 智能体 = “长出手脚”</text>
+  <text x="330" y="269" class="f" font-size="11.8" fill="#9A3412">不只动嘴说，还能拆步规划 → 调工具执行 → 看报错重试！</text>
+
+  <rect x="46" y="298" width="136" height="72" rx="10" fill="#FFFFFF" stroke="#FB923C" stroke-width="1.8"/>
+  <text x="114" y="328" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1E293B">🎯 目标任务</text>
+  <text x="114" y="348" text-anchor="middle" class="f" font-size="10.6" fill="#475569">“分析问卷并画柱图”</text>
+
+  <line x1="186" y1="334" x2="216" y2="334" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arAg)"/>
+
+  <!-- Planning Brain + Memory -->
+  <rect x="222" y="290" width="212" height="86" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="328" y="314" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#7C2D12">🧠 大脑规划与记忆</text>
+  <text x="328" y="336" text-anchor="middle" class="f" font-size="11" fill="#9A3412">拆解步骤 → 检查结果</text>
+  <text x="328" y="355" text-anchor="middle" class="f" font-size="11" fill="#9A3412">出错就自己调整再试</text>
+
+  <!-- Bidirectional arrows to Tools -->
+  <line x1="438" y1="324" x2="474" y2="324" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arAg)"/>
+  <line x1="474" y1="346" x2="438" y2="346" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arAg)"/>
+
+  <rect x="480" y="290" width="228" height="86" rx="12" fill="#FFFFFF" stroke="#FB923C" stroke-width="2"/>
+  <text x="594" y="313" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#C2410C">🧰 外部工具箱</text>
+  <rect x="494" y="324" width="62" height="24" rx="6" fill="#EFF6FF"/>
+  <text x="525" y="340" text-anchor="middle" class="f" font-size="10.2" fill="#1D4ED8">计算器</text>
+  <rect x="563" y="324" width="62" height="24" rx="6" fill="#F0FDFA"/>
+  <text x="594" y="340" text-anchor="middle" class="f" font-size="10.2" fill="#0F766E">Python</text>
+  <rect x="632" y="324" width="62" height="24" rx="6" fill="#FEFCE8"/>
+  <text x="663" y="340" text-anchor="middle" class="f" font-size="10.2" fill="#A16207">读表格</text>
+  <text x="594" y="366" text-anchor="middle" class="f" font-size="10.4" fill="#64748B">联网检索 · 读写草稿</text>
+
+  <line x1="712" y1="334" x2="740" y2="334" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arAg)"/>
+
+  <!-- Human-in-the-loop Guardrail -->
+  <rect x="746" y="290" width="208" height="86" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.2"/>
+  <text x="850" y="316" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#B91C1C">🛡️ 人类确认护栏</text>
+  <text x="760" y="338" class="f" font-size="10.8" fill="#7F1D1D">
+    <tspan x="760" dy="0">凡删文件 / 付款 / 对外发帖，</tspan>
+    <tspan x="760" dy="18">必须停下来由人类点头确认！</tspan>
+  </text>
+</svg>

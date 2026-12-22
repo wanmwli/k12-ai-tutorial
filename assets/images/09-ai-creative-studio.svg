@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="60%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <linearGradient id="robotBlue9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="sh9" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E3A8A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg9)"/>
+
+  <!-- Cheerful Confetti Streamers & Flags across top -->
+  <path d="M0,74 Q300,126 600,74 Q900,22 1200,74" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+  <polygon points="100,88 134,92 114,126" fill="#F97316"/>
+  <polygon points="220,98 256,100 238,136" fill="#14B8A6"/>
+  <polygon points="340,96 376,94 358,132" fill="#FACC15"/>
+  <polygon points="810,56 846,52 830,90" fill="#2563EB"/>
+  <polygon points="935,52 971,54 952,92" fill="#F97316"/>
+  <polygon points="1060,60 1096,64 1076,100" fill="#14B8A6"/>
+
+  <!-- Confetti dots & ribbons -->
+  <g>
+    <rect x="445" y="135" width="12" height="22" rx="4" transform="rotate(24 445 135)" fill="#F97316"/>
+    <rect x="742" y="128" width="12" height="22" rx="4" transform="rotate(-28 742 128)" fill="#14B8A6"/>
+    <circle cx="480" cy="196" r="7" fill="#FACC15"/>
+    <circle cx="718" cy="186" r="8" fill="#2563EB"/>
+    <path d="M512,96 l5,13 l13,5 l-13,5 l-5,13 l-5,-13 l-13,-5 l13,-5 z" fill="#FACC15"/>
+    <path d="M686,108 l5,12 l12,5 l-12,5 l-5,12 l-5,-12 l-12,-5 l12,-5 z" fill="#F97316"/>
+  </g>
+
+  <!-- Cheering Robot Floating Above the Center Showcase -->
+  <g filter="url(#sh9)" transform="translate(600,170) scale(0.76)">
+    <ellipse cx="0" cy="134" rx="28" ry="10" fill="#F97316" opacity="0.28"/>
+    <path d="M-14,116 Q0,144 14,116 Z" fill="#FACC15"/>
+    <rect x="-50" y="34" width="100" height="86" rx="38" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="4"/>
+    <rect x="-26" y="58" width="52" height="30" rx="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.4"/>
+    <!-- Arms raised holding colorful streamers -->
+    <path d="M-52,58 Q-92,16 -84,-22" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-52,58 Q-92,16 -84,-22" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <path d="M52,58 Q92,16 84,-22" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linecap="round"/>
+    <path d="M52,58 Q92,16 84,-22" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <!-- Party streamer curves -->
+    <path d="M-86,-26 Q-122,-46 -138,-20 Q-154,6 -178,-8" fill="none" stroke="#F97316" stroke-width="7" stroke-linecap="round"/>
+    <path d="M86,-26 Q122,-46 138,-20 Q154,6 178,-8" fill="none" stroke="#14B8A6" stroke-width="7" stroke-linecap="round"/>
+    <!-- Head -->
+    <line x1="-38" y1="-82" x2="-46" y2="-106" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-48" cy="-112" r="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/>
+    <line x1="38" y1="-82" x2="46" y2="-106" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="48" cy="-112" r="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="3"/>
+    <rect x="-86" y="-50" width="22" height="50" rx="11" fill="url(#robotBlue9)" stroke="#1E3A8A" stroke-width="3.2"/>
+    <rect x="64" y="-50" width="22" height="50" rx="11" fill="url(#robotBlue9)" stroke="#1E3A8A" stroke-width="3.2"/>
+    <rect x="-72" y="-88" width="144" height="122" rx="52" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="4"/>
+    <path d="M-56,-56 C-42,-88 42,-88 56,-56 C30,-68 -30,-68 -56,-56 Z" fill="#2563EB"/>
+    <rect x="-54" y="-58" width="108" height="72" rx="28" fill="#0F172A"/>
+    <path d="M-32,-24 Q-20,-39 -8,-24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M8,-24 Q20,-39 32,-24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-12,-6 Q0,6 12,-6" fill="none" stroke="#5EEAD4" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Classroom Showcase Counter Table -->
+  <g filter="url(#sh9)">
+    <rect x="46" y="492" width="1108" height="126" rx="20" fill="#FDE68A" stroke="#92400E" stroke-width="4"/>
+    <rect x="46" y="492" width="1108" height="32" rx="12" fill="#FDBA74" stroke="#92400E" stroke-width="3.4"/>
+  </g>
+
+  <!-- EXHIBIT 1 (Left): Open Illustrated Science Picture Book -->
+  <g filter="url(#sh9)" transform="translate(232,424)">
+    <!-- Stand -->
+    <polygon points="-78,96 78,96 60,72 -60,72" fill="#F97316" stroke="#7C2D12" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Left Page: Blue River & Little Water Drop Hero -->
+    <path d="M-142,-86 Q-72,-96 0,-80 L0,82 Q-72,66 -142,84 Z" fill="#FFFDF7" stroke="#1E3A8A" stroke-width="3.8" stroke-linejoin="round"/>
+    <rect x="-126" y="-66" width="112" height="114" rx="10" fill="#DBEAFE"/>
+    <!-- Sun & Mountains -->
+    <circle cx="-98" cy="-36" r="14" fill="#FACC15"/>
+    <polygon points="-126,48 -88,-6 -52,48" fill="#14B8A6"/>
+    <polygon points="-76,48 -42,8 -14,48" fill="#0D9488"/>
+    <!-- Cute water drop character -->
+    <path d="M-76,-4 C-60,18 -62,38 -76,38 C-90,38 -92,18 -76,-4 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="2.4"/>
+    <circle cx="-80" cy="22" r="2.2" fill="#FFFFFF"/>
+    <circle cx="-72" cy="22" r="2.2" fill="#FFFFFF"/>
+
+    <!-- Right Page: Rain Clouds & Caption Lines -->
+    <path d="M0,-80 Q72,-96 142,-86 L142,84 Q72,66 0,82 Z" fill="#FFFDF7" stroke="#1E3A8A" stroke-width="3.8" stroke-linejoin="round"/>
+    <rect x="14" y="-66" width="112" height="72" rx="10" fill="#FEF3C7"/>
+    <path d="M36,-22 Q36,-44 58,-44 Q72,-56 90,-44 Q112,-44 112,-22 Z" fill="#FFFFFF" stroke="#60A5FA" stroke-width="2.6"/>
+    <circle cx="58" cy="-10" r="4" fill="#2563EB"/>
+    <circle cx="76" cy="-4" r="4" fill="#2563EB"/>
+    <circle cx="94" cy="-12" r="4" fill="#2563EB"/>
+    <rect x="20" y="22" width="98" height="8" rx="4" fill="#CBD5E1"/>
+    <rect x="20" y="38" width="76" height="8" rx="4" fill="#CBD5E1"/>
+    <!-- Spine -->
+    <line x1="0" y1="-80" x2="0" y2="82" stroke="#1E3A8A" stroke-width="4"/>
+  </g>
+
+  <!-- EXHIBIT 2 (Center): Colorful Campus Science Poster Board with Charts -->
+  <g filter="url(#sh9)" transform="translate(600,404)">
+    <!-- Easel legs -->
+    <line x1="-110" y1="90" x2="-128" y2="128" stroke="#92400E" stroke-width="9" stroke-linecap="round"/>
+    <line x1="110" y1="90" x2="128" y2="128" stroke="#92400E" stroke-width="9" stroke-linecap="round"/>
+    <!-- Poster frame -->
+    <rect x="-168" y="-114" width="336" height="214" rx="16" fill="#FFFFFF" stroke="#2563EB" stroke-width="5"/>
+    <!-- Top color banner bar -->
+    <rect x="-168" y="-114" width="336" height="34" rx="12" fill="#2563EB"/>
+    <rect x="-168" y="-92" width="336" height="12" fill="#2563EB"/>
+    <rect x="-78" y="-102" width="156" height="10" rx="5" fill="#93C5FD"/>
+    <!-- Left Chart: Bar Chart -->
+    <rect x="-148" y="-62" width="146" height="138" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="-132" y1="54" x2="-18" y2="54" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="-124" y="18" width="22" height="36" rx="4" fill="#14B8A6"/>
+    <rect x="-92" y="-14" width="22" height="68" rx="4" fill="#2563EB"/>
+    <rect x="-60" y="-38" width="22" height="92" rx="4" fill="#F97316"/>
+    <rect x="-28" y="4" width="22" height="50" rx="4" fill="#FACC15"/>
+    <!-- Right Chart: Pie Chart + Mini Bars -->
+    <rect x="14" y="-62" width="136" height="138" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+    <g transform="translate(82,-4)">
+      <circle r="40" fill="#2563EB"/>
+      <path d="M0,0 L0,-40 A40,40 0 0,1 36,16 Z" fill="#F97316"/>
+      <path d="M0,0 L36,16 A40,40 0 0,1 -26,30 Z" fill="#14B8A6"/>
+      <path d="M0,0 L-26,30 A40,40 0 0,1 -38,-12 Z" fill="#FACC15"/>
+      <circle r="15" fill="#F8FAFC"/>
+    </g>
+    <rect x="34" y="48" width="96" height="7" rx="3.5" fill="#CBD5E1"/>
+    <rect x="46" y="61" width="72" height="7" rx="3.5" fill="#CBD5E1"/>
+  </g>
+
+  <!-- EXHIBIT 3 (Right): Dual-Host Podcast Microphones & Sound Waves -->
+  <g filter="url(#sh9)" transform="translate(972,418)">
+    <!-- Soft acoustic sound waves radiating between mics -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M-24,-12 Q0,-36 24,-12" stroke="#14B8A6" stroke-width="5"/>
+      <path d="M-38,-28 Q0,-64 38,-28" stroke="#2563EB" stroke-width="4.5" opacity="0.72"/>
+      <path d="M-50,-46 Q0,-92 50,-46" stroke="#F97316" stroke-width="4" opacity="0.55"/>
+    </g>
+    <!-- Floating Music / Voice Notes -->
+    <circle cx="-18" cy="-86" r="8" fill="#FACC15"/>
+    <line x1="-10" y1="-86" x2="-10" y2="-114" stroke="#EAB308" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-10,-114 L8,-108" stroke="#EAB308" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Microphone 1 (Left, Teal) -->
+    <g transform="translate(-82,22)">
+      <ellipse cx="0" cy="64" rx="36" ry="12" fill="#334155"/>
+      <rect x="-6" y="28" width="12" height="36" rx="4" fill="#475569"/>
+      <path d="M-32,-20 A32,32 0 0,0 32,-20" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+      <rect x="-24" y="-68" width="48" height="68" rx="24" fill="#14B8A6" stroke="#0F766E" stroke-width="3.6"/>
+      <g stroke="#CCFBF1" stroke-width="3.2" stroke-linecap="round">
+        <line x1="-12" y1="-50" x2="12" y2="-50"/>
+        <line x1="-14" y1="-36" x2="14" y2="-36"/>
+        <line x1="-12" y1="-22" x2="12" y2="-22"/>
+      </g>
+    </g>
+
+    <!-- Microphone 2 (Right, Coral Orange) -->
+    <g transform="translate(82,22)">
+      <ellipse cx="0" cy="64" rx="36" ry="12" fill="#334155"/>
+      <rect x="-6" y="28" width="12" height="36" rx="4" fill="#475569"/>
+      <path d="M-32,-20 A32,32 0 0,0 32,-20" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+      <rect x="-24" y="-68" width="48" height="68" rx="24" fill="#F97316" stroke="#9A3412" stroke-width="3.6"/>
+      <g stroke="#FFEDD5" stroke-width="3.2" stroke-linecap="round">
+        <line x1="-12" y1="-50" x2="12" y2="-50"/>
+        <line x1="-14" y1="-36" x2="14" y2="-36"/>
+        <line x1="-12" y1="-22" x2="12" y2="-22"/>
+      </g>
+    </g>
+    <!-- Cute Headphones resting front -->
+    <path d="M-28,66 Q0,38 28,66" fill="none" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/>
+    <rect x="-38" y="60" width="18" height="28" rx="8" fill="#1E3A8A"/>
+    <rect x="20" y="60" width="18" height="28" rx="8" fill="#1E3A8A"/>
+  </g>
+</svg>

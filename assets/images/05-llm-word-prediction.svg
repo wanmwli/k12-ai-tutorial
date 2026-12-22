@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="55%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#FFFDF7"/>
+    </linearGradient>
+    <linearGradient id="beam4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#FEF08A" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FEF08A" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="robotBlue4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh4" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E3A8A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#sky4)"/>
+
+  <!-- Stars -->
+  <g fill="#FACC15" opacity="0.9">
+    <path d="M160,96 l4,11 l11,4 l-11,4 l-4,11 l-4,-11 l-11,-4 l11,-4 z"/>
+    <path d="M445,76 l3.5,9 l9,3.5 l-9,3.5 l-3.5,9 l-3.5,-9 l-9,-3.5 l9,-3.5 z"/>
+    <path d="M770,92 l5,13 l13,5 l-13,5 l-5,13 l-5,-13 l-13,-5 l13,-5 z"/>
+    <path d="M1040,122 l4,10 l10,4 l-10,4 l-4,10 l-4,-10 l-10,-4 l10,-4 z"/>
+    <circle cx="290" cy="145" r="4"/>
+    <circle cx="635" cy="128" r="5"/>
+    <circle cx="920" cy="82" r="4.5"/>
+    <circle cx="1095" cy="215" r="3.5" fill="#60A5FA"/>
+    <circle cx="95" cy="240" r="4" fill="#14B8A6"/>
+  </g>
+
+  <!-- Soft Cream Clouds -->
+  <g fill="#FFFFFF" opacity="0.82">
+    <path d="M70,565 Q70,520 120,520 Q145,480 205,495 Q255,470 305,512 Q355,512 365,565 Z"/>
+    <path d="M840,585 Q845,540 895,540 Q925,495 995,515 Q1050,490 1105,532 Q1155,532 1165,585 Z"/>
+    <path d="M220,210 Q235,180 272,185 Q296,162 332,185 Q358,185 362,210 Z" opacity="0.72"/>
+    <path d="M890,192 Q905,165 940,170 Q962,148 996,170 Q1022,172 1026,192 Z" opacity="0.72"/>
+  </g>
+
+  <!-- Crescent moon -->
+  <path d="M1080,82 A34,34 0 1,0 1118,128 A28,28 0 1,1 1080,82 Z" fill="#FDE047" stroke="#EAB308" stroke-width="2.2"/>
+
+  <!-- Luminous Building-Block Bridge (left to center) -->
+  <g filter="url(#sh4)">
+    <!-- Arch shadow -->
+    <path d="M-20,565 Q240,420 558,415 L558,468 Q270,480 -20,625 Z" fill="#BFDBFE" opacity="0.55"/>
+    <!-- Individual glowing blocks forming the bridge -->
+    <g stroke="#1E3A8A" stroke-width="3" stroke-linejoin="round">
+      <rect x="24" y="510" width="96" height="58" rx="12" transform="rotate(-14 72 539)" fill="#14B8A6"/>
+      <rect x="122" y="478" width="96" height="58" rx="12" transform="rotate(-10 170 507)" fill="#2563EB"/>
+      <rect x="220" y="452" width="96" height="58" rx="12" transform="rotate(-6 268 481)" fill="#F97316"/>
+      <rect x="318" y="434" width="96" height="58" rx="12" transform="rotate(-3 366 463)" fill="#FACC15"/>
+      <rect x="416" y="424" width="96" height="58" rx="12" fill="#2563EB"/>
+    </g>
+    <!-- Cute top studs on blocks -->
+    <g fill="#FFFFFF" opacity="0.45">
+      <rect x="434" y="434" width="22" height="8" rx="4"/>
+      <rect x="472" y="434" width="22" height="8" rx="4"/>
+      <rect x="336" y="444" width="22" height="8" rx="4" transform="rotate(-3 366 463)"/>
+    </g>
+    <!-- Dashed next-block slot outline -->
+    <rect x="528" y="422" width="98" height="60" rx="12" fill="#FEF9C3" fill-opacity="0.5" stroke="#EAB308" stroke-width="3.5" stroke-dasharray="10 8"/>
+  </g>
+
+  <!-- Right distant bridge continuation -->
+  <g opacity="0.48" stroke="#64748B" stroke-width="2.5" stroke-dasharray="8 8">
+    <rect x="1030" y="432" width="96" height="54" rx="12" fill="#E0F2FE"/>
+    <rect x="1136" y="446" width="90" height="54" rx="12" fill="#CCFBF1"/>
+  </g>
+
+  <!-- Warm Golden Spotlight Cone from Robot Flashlight -->
+  <polygon points="502,324 1030,135 1030,540" fill="url(#beam4)"/>
+
+  <!-- Floating Candidate Blocks (varying size & brightness = probability) -->
+  <!-- Candidate 1: Largest, Brightest Sunny Yellow (highest probability) -->
+  <circle cx="745" cy="340" r="115" fill="url(#glowGold)"/>
+  <g filter="url(#sh4)" transform="translate(745,340) rotate(-6)">
+    <rect x="-74" y="-48" width="148" height="96" rx="18" fill="#FACC15" stroke="#CA8A04" stroke-width="4"/>
+    <rect x="-56" y="-60" width="38" height="14" rx="7" fill="#FDE047" stroke="#CA8A04" stroke-width="3"/>
+    <rect x="18" y="-60" width="38" height="14" rx="7" fill="#FDE047" stroke="#CA8A04" stroke-width="3"/>
+    <rect x="-54" y="-28" width="60" height="10" rx="5" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="0" cy="4" r="18" fill="#FFFDF7" opacity="0.55"/>
+    <path d="M0,-8 l4,9 l9,4 l-9,4 l-4,9 l-4,-9 l-9,-4 l9,-4 z" fill="#EA580C"/>
+  </g>
+  <!-- Motion curve showing robot selecting the biggest block -->
+  <path d="M670,382 Q628,408 606,422" fill="none" stroke="#EA580C" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <polygon points="598,426 616,426 608,410" fill="#EA580C"/>
+
+  <!-- Candidate 2: Medium Warm Coral Orange -->
+  <g filter="url(#sh4)" transform="translate(945,250) rotate(8)" opacity="0.92">
+    <rect x="-52" y="-34" width="104" height="68" rx="14" fill="#FB923C" stroke="#C2410C" stroke-width="3.2"/>
+    <rect x="-36" y="-43" width="26" height="10" rx="5" fill="#FDBA74" stroke="#C2410C" stroke-width="2.4"/>
+    <rect x="10" y="-43" width="26" height="10" rx="5" fill="#FDBA74" stroke="#C2410C" stroke-width="2.4"/>
+    <rect x="-36" y="-18" width="42" height="8" rx="4" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+
+  <!-- Candidate 3: Smaller Soft Mint Teal -->
+  <g transform="translate(960,415) rotate(-9)" opacity="0.76">
+    <rect x="-38" y="-25" width="76" height="50" rx="11" fill="#5EEAD4" stroke="#0D9488" stroke-width="2.8"/>
+    <rect x="-26" y="-32" width="18" height="8" rx="4" fill="#99F6E4" stroke="#0D9488" stroke-width="2"/>
+    <rect x="8" y="-32" width="18" height="8" rx="4" fill="#99F6E4" stroke="#0D9488" stroke-width="2"/>
+  </g>
+
+  <!-- Candidate 4: Smallest Faint Blue -->
+  <g transform="translate(1062,332) rotate(14)" opacity="0.56">
+    <rect x="-26" y="-18" width="52" height="36" rx="9" fill="#93C5FD" stroke="#2563EB" stroke-width="2.4"/>
+    <rect x="-16" y="-24" width="12" height="6" rx="3" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.8"/>
+    <rect x="4" y="-24" width="12" height="6" rx="3" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.8"/>
+  </g>
+
+  <!-- Original Cute Floating Helper Robot holding golden flashlight -->
+  <g filter="url(#sh4)" transform="translate(425,285)">
+    <!-- Hover flame -->
+    <ellipse cx="0" cy="138" rx="30" ry="11" fill="#F97316" opacity="0.32"/>
+    <path d="M-16,120 Q0,148 16,120 Z" fill="#FACC15"/>
+    <!-- Left arm reaching toward bridge / glowing block -->
+    <path d="M56,64 Q94,54 116,44" fill="none" stroke="#1E3A8A" stroke-width="20" stroke-linecap="round"/>
+    <path d="M56,64 Q94,54 116,44" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+    <!-- Flashlight held in front hand -->
+    <g transform="translate(120,42) rotate(-14)">
+      <rect x="-12" y="-10" width="38" height="20" rx="6" fill="#2563EB" stroke="#1E3A8A" stroke-width="2.8"/>
+      <polygon points="24,-14 38,-22 38,22 24,14" fill="#FACC15" stroke="#1E3A8A" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+    <!-- Body -->
+    <rect x="-52" y="34" width="104" height="90" rx="40" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.8"/>
+    <rect x="-28" y="60" width="56" height="32" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.4"/>
+    <circle cx="-10" cy="76" r="5" fill="#14B8A6"/>
+    <circle cx="10" cy="76" r="5" fill="#FACC15"/>
+    <!-- Other reaching arm -->
+    <path d="M-54,60 Q-84,82 -76,104" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-54,60 Q-84,82 -76,104" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <!-- Antennas -->
+    <line x1="-38" y1="-82" x2="-46" y2="-106" stroke="#1E3A8A" stroke-width="3.8" stroke-linecap="round"/>
+    <circle cx="-48" cy="-112" r="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.8"/>
+    <line x1="38" y1="-82" x2="46" y2="-106" stroke="#1E3A8A" stroke-width="3.8" stroke-linecap="round"/>
+    <circle cx="48" cy="-112" r="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.8"/>
+    <!-- Ears -->
+    <rect x="-86" y="-50" width="22" height="50" rx="11" fill="url(#robotBlue4)" stroke="#1E3A8A" stroke-width="3"/>
+    <rect x="64" y="-50" width="22" height="50" rx="11" fill="url(#robotBlue4)" stroke="#1E3A8A" stroke-width="3"/>
+    <!-- Head -->
+    <rect x="-72" y="-88" width="144" height="122" rx="52" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.8"/>
+    <path d="M-56,-56 C-42,-88 42,-88 56,-56 C30,-68 -30,-68 -56,-56 Z" fill="#2563EB"/>
+    <!-- Face screen -->
+    <rect x="-54" y="-58" width="108" height="72" rx="28" fill="#0F172A"/>
+    <path d="M-32,-24 Q-20,-39 -8,-24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M8,-24 Q20,-39 32,-24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-12,-6 Q0,6 12,-6" fill="none" stroke="#5EEAD4" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>

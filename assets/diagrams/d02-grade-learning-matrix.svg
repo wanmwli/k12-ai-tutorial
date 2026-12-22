@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="460" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="38" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">分学段六阶学习规划矩阵（小学低段 · 小学高段 · 初中 · 高中）</text>
+  <text x="500" y="61" text-anchor="middle" class="f" font-size="13" fill="#475569">同一个六阶路线图，不同年龄段按“刚刚好有挑战”的深度选路通关</text>
+
+  <!-- Headers -->
+  <rect x="28" y="82" width="136" height="46" rx="8" fill="#0F172A"/>
+  <text x="96" y="110" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">对比维度</text>
+
+  <rect x="172" y="82" width="193" height="46" rx="8" fill="#14B8A6"/>
+  <text x="268" y="103" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">小学低段（1–3 年级）</text>
+  <text x="268" y="120" text-anchor="middle" class="f" font-size="11" fill="#ECFDF5">趣味感知期</text>
+
+  <rect x="373" y="82" width="193" height="46" rx="8" fill="#2563EB"/>
+  <text x="469" y="103" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">小学高段（4–6 年级）</text>
+  <text x="469" y="120" text-anchor="middle" class="f" font-size="11" fill="#EFF6FF">规则启蒙期</text>
+
+  <rect x="574" y="82" width="193" height="46" rx="8" fill="#F97316"/>
+  <text x="670" y="103" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">初中（7–9 年级）</text>
+  <text x="670" y="120" text-anchor="middle" class="f" font-size="11" fill="#FFF7ED">原理探索期</text>
+
+  <rect x="775" y="82" width="197" height="46" rx="8" fill="#CA8A04"/>
+  <text x="873" y="103" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">高中（10–12 年级）</text>
+  <text x="873" y="120" text-anchor="middle" class="f" font-size="11" fill="#FEFCE8">创造应用期</text>
+
+  <!-- Row 1: Priority Stages -->
+  <rect x="28" y="138" width="136" height="68" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="96" y="177" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1E293B">重点修炼阶段</text>
+
+  <rect x="172" y="138" width="193" height="68" rx="8" fill="#FFFFFF" stroke="#CCFBF1"/>
+  <text x="186" y="162" class="f" font-size="12" fill="#334155">
+    <tspan x="186" dy="0">导读安检 + ①阶发现 +</tspan>
+    <tspan x="186" dy="20">④阶隐私防骗漫画版 +</tspan>
+    <tspan x="186" dy="20">⑥阶亲子共创小绘本</tspan>
+  </text>
+
+  <rect x="373" y="138" width="193" height="68" rx="8" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="387" y="162" class="f" font-size="12" fill="#334155">
+    <tspan x="387" dy="0">导读 + ①②③④全通关 +</tspan>
+    <tspan x="387" dy="20">⑤阶语文/科学教练 +</tspan>
+    <tspan x="387" dy="20">⑥阶零代码识别与绘本</tspan>
+  </text>
+
+  <rect x="574" y="138" width="193" height="68" rx="8" fill="#FFFFFF" stroke="#FFEDD5"/>
+  <text x="588" y="162" class="f" font-size="12" fill="#334155">
+    <tspan x="588" dy="0">完整通读①—⑥阶，重点</tspan>
+    <tspan x="588" dy="20">打磨三步查证、五科错</tspan>
+    <tspan x="588" dy="20">题教练、决策树与播客</tspan>
+  </text>
+
+  <rect x="775" y="138" width="197" height="68" rx="8" fill="#FFFFFF" stroke="#FEF08A"/>
+  <text x="789" y="162" class="f" font-size="12" fill="#334155">
+    <tspan x="789" dy="0">完整通关并挑战全部深潜</tspan>
+    <tspan x="789" dy="20">区：Python 分类器、RAG/</tspan>
+    <tspan x="789" dy="20">Agent 与学科智能体</tspan>
+  </text>
+
+  <!-- Row 2: Signature Practice -->
+  <rect x="28" y="214" width="136" height="72" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="96" y="255" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1E293B">标志性动手成果</text>
+
+  <rect x="172" y="214" width="193" height="72" rx="8" fill="#F8FAFC" stroke="#CCFBF1"/>
+  <text x="186" y="236" class="f" font-size="12" fill="#334155">
+    <tspan x="186" dy="0">家里 5 个 AI 寻宝记录、</tspan>
+    <tspan x="186" dy="18">猜动物“是/否”游戏、</tspan>
+    <tspan x="186" dy="18">睡前故事接龙</tspan>
+  </text>
+
+  <rect x="373" y="214" width="193" height="72" rx="8" fill="#F8FAFC" stroke="#DBEAFE"/>
+  <text x="387" y="236" class="f" font-size="12" fill="#334155">
+    <tspan x="387" dy="0">AI 挑错捉虫笔记、垃圾</tspan>
+    <tspan x="387" dy="18">分类视觉识别器 + 8 页</tspan>
+    <tspan x="387" dy="18">原创科普小绘本</tspan>
+  </text>
+
+  <rect x="574" y="214" width="193" height="72" rx="8" fill="#F8FAFC" stroke="#FFEDD5"/>
+  <text x="588" y="236" class="f" font-size="12" fill="#334155">
+    <tspan x="588" dy="0">5 轮迭代稿、手绘决策树</tspan>
+    <tspan x="588" dy="18">防过拟合、校园微调研</tspan>
+    <tspan x="588" dy="18">展板与双人科普播客</tspan>
+  </text>
+
+  <rect x="775" y="214" width="197" height="72" rx="8" fill="#F8FAFC" stroke="#FEF08A"/>
+  <text x="789" y="236" class="f" font-size="12" fill="#334155">
+    <tspan x="789" dy="0">改写 mini_sentiment.py</tspan>
+    <tspan x="789" dy="18">与错题教练智能体蓝本</tspan>
+    <tspan x="789" dy="18">附 1 页评测报告</tspan>
+  </text>
+
+  <!-- Row 3: Weekly Time -->
+  <rect x="28" y="294" width="136" height="60" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="96" y="329" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1E293B">每周建议时长</text>
+
+  <rect x="172" y="294" width="193" height="60" rx="8" fill="#FFFFFF" stroke="#CCFBF1"/>
+  <text x="268" y="319" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#0F766E">30–45 分钟 / 周</text>
+  <text x="268" y="339" text-anchor="middle" class="f" font-size="11.2" fill="#64748B">单次 ≤ 15 分钟，护眼优先</text>
+
+  <rect x="373" y="294" width="193" height="60" rx="8" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="469" y="319" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#1D4ED8">1–1.5 小时 / 周</text>
+  <text x="469" y="339" text-anchor="middle" class="f" font-size="11.2" fill="#64748B">分 2–3 次完成小任务</text>
+
+  <rect x="574" y="294" width="193" height="60" rx="8" fill="#FFFFFF" stroke="#FFEDD5"/>
+  <text x="670" y="319" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#C2410C">2–3 小时 / 周</text>
+  <text x="670" y="339" text-anchor="middle" class="f" font-size="11.2" fill="#64748B">融入复盘与项目实践课</text>
+
+  <rect x="775" y="294" width="197" height="60" rx="8" fill="#FFFFFF" stroke="#FEF08A"/>
+  <text x="873" y="319" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#A16207">3–5 小时 / 周</text>
+  <text x="873" y="339" text-anchor="middle" class="f" font-size="11.2" fill="#64748B">按项目节奏自主管理</text>
+
+  <!-- Row 4: Adult Role -->
+  <rect x="28" y="362" width="136" height="72" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="96" y="403" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#1E293B">家长/老师角色</text>
+
+  <rect x="172" y="362" width="193" height="72" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="268" y="392" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#0F766E">全程陪读与操作员</text>
+  <text x="268" y="414" text-anchor="middle" class="f" font-size="11.5" fill="#334155">家长登录，孩子口述提问</text>
+
+  <rect x="373" y="362" width="193" height="72" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="469" y="392" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#1D4ED8">引路人与约定伙伴</text>
+  <text x="469" y="414" text-anchor="middle" class="f" font-size="11.5" fill="#334155">同屏共探，签署家庭公约</text>
+
+  <rect x="574" y="362" width="193" height="72" rx="8" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="670" y="392" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#C2410C">教练与核验监督者</text>
+  <text x="670" y="414" text-anchor="middle" class="f" font-size="11.5" fill="#334155">多问过程，抽查查证记录</text>
+
+  <rect x="775" y="362" width="197" height="72" rx="8" fill="#FEFCE8" stroke="#FDE047"/>
+  <text x="873" y="392" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#A16207">导师与伦理评议者</text>
+  <text x="873" y="414" text-anchor="middle" class="f" font-size="11.5" fill="#334155">聚焦原创贡献与规范披露</text>
+</svg>

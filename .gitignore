@@ -1,0 +1,8 @@
+video/build/
+video/fonts/
+video/*.mp4
+release/*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

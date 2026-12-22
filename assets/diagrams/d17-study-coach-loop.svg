@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arLp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arBack" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14B8A6"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="380" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">全学科通用：AI 高效学习“四步黄金闭环”</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">不管学语文、数学还是英语，照着这 4 步循环走，本事才会稳稳长进自己脑子里</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="96" width="212" height="186" rx="14" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2.2"/>
+  <circle cx="136" cy="126" r="20" fill="#14B8A6"/>
+  <text x="136" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="136" y="166" text-anchor="middle" class="f" font-size="15.5" font-weight="700" fill="#0F766E">独立先试 5 分钟</text>
+  <text x="46" y="194" class="f" font-size="12" fill="#334155">
+    <tspan x="46" dy="0">• 合上 AI 自己画图、</tspan>
+    <tspan x="46" dy="20">  写草稿或列已知条件</tspan>
+    <tspan x="46" dy="22">• 圈出具体卡壳的那一</tspan>
+    <tspan x="46" dy="20">  句话或那一步算式</tspan>
+  </text>
+  <rect x="44" y="256" width="184" height="18" rx="9" fill="#CCFBF1"/>
+  <text x="136" y="269" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#0F766E">👤 关键：保留大脑热身</text>
+
+  <line x1="246" y1="189" x2="268" y2="189" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arLp)"/>
+
+  <!-- Step 2 -->
+  <rect x="274" y="96" width="212" height="186" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="380" cy="126" r="20" fill="#2563EB"/>
+  <text x="380" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="380" y="166" text-anchor="middle" class="f" font-size="15.5" font-weight="700" fill="#1D4ED8">带卡点不剧透提问</text>
+  <text x="290" y="194" class="f" font-size="12" fill="#334155">
+    <tspan x="290" dy="0">• 把脱敏后的题目与</tspan>
+    <tspan x="290" dy="20">  自己思路一起发给 AI</tspan>
+    <tspan x="290" dy="22">• 加上“先别给答案，</tspan>
+    <tspan x="290" dy="20">  一次只提示一个小步”</tspan>
+  </text>
+  <rect x="288" y="256" width="184" height="18" rx="9" fill="#DBEAFE"/>
+  <text x="380" y="269" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#1D4ED8">🤖 关键：苏格拉底引导</text>
+
+  <line x1="490" y1="189" x2="512" y2="189" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arLp)"/>
+
+  <!-- Step 3 -->
+  <rect x="518" y="96" width="212" height="186" rx="14" fill="#FFFFFF" stroke="#F97316" stroke-width="2.2"/>
+  <circle cx="624" cy="126" r="20" fill="#F97316"/>
+  <text x="624" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="624" y="166" text-anchor="middle" class="f" font-size="15.5" font-weight="700" fill="#C2410C">动手验算与查教材</text>
+  <text x="534" y="194" class="f" font-size="12" fill="#334155">
+    <tspan x="534" dy="0">• 拿笔在草稿纸重算</tspan>
+    <tspan x="534" dy="20">  正负号、单位与步骤</tspan>
+    <tspan x="534" dy="22">• 诗句/年代/定义回查</tspan>
+    <tspan x="534" dy="20">  纸质课本防 AI 幻觉</tspan>
+  </text>
+  <rect x="532" y="256" width="184" height="18" rx="9" fill="#FFEDD5"/>
+  <text x="624" y="269" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#C2410C">🔍 关键：一手事实拍板</text>
+
+  <line x1="734" y1="189" x2="756" y2="189" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arLp)"/>
+
+  <!-- Step 4 -->
+  <rect x="762" y="96" width="208" height="186" rx="14" fill="#FFFFFF" stroke="#CA8A04" stroke-width="2.2"/>
+  <circle cx="866" cy="126" r="20" fill="#CA8A04"/>
+  <text x="866" y="132" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="866" y="166" text-anchor="middle" class="f" font-size="15.5" font-weight="700" fill="#A16207">变式自测 + 费曼讲</text>
+  <text x="778" y="194" class="f" font-size="12" fill="#334155">
+    <tspan x="778" dy="0">• 让 AI 出 1 道孪生</tspan>
+    <tspan x="778" dy="20">  变式题，关掉提示做</tspan>
+    <tspan x="778" dy="22">• 用自己话讲一遍，</tspan>
+    <tspan x="778" dy="20">  错因记入纸质错题本</tspan>
+  </text>
+  <rect x="776" y="256" width="180" height="18" rx="9" fill="#FEF9C3"/>
+  <text x="866" y="269" text-anchor="middle" class="f" font-size="10.5" font-weight="700" fill="#A16207">🏆 关键：迁移举一反三</text>
+
+  <!-- Loopback Arrow -->
+  <path d="M866,286 L866,318 L136,318 L136,288" fill="none" stroke="#14B8A6" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#arBack)"/>
+  <rect x="330" y="304" width="340" height="28" rx="14" fill="#0F172A"/>
+  <text x="500" y="323" text-anchor="middle" class="f" font-size="12" font-weight="600" fill="#5EEAD4">按第 1 / 3 / 7 天间隔重测错题，进入下一轮螺旋升级！</text>
+
+  <text x="500" y="359" text-anchor="middle" class="f" font-size="12" fill="#475569">口诀：先试后问不剧透，动手验算再讲透 —— 这才是“借 AI 变聪明”的秘诀！</text>
+</svg>

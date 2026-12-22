@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arPbl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="390" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">AI 赋能跨学科项目制学习（PBL）六步闭环</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="12.8" fill="#475569">好项目永远是“人机协作”：人类把握方向、温度与判断，AI 加速调研、草拟与迭代</text>
+
+  <!-- Step 1 -->
+  <rect x="34" y="84" width="286" height="114" rx="14" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2"/>
+  <rect x="48" y="96" width="32" height="32" rx="16" fill="#14B8A6"/>
+  <text x="64" y="117" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="90" y="117" class="f" font-size="15" font-weight="700" fill="#0F172A">发现真问题 · 确定主题</text>
+  <rect x="48" y="138" width="124" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="110" y="153" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#1D4ED8">👤 人类主导：选痛点定目标</text>
+  <rect x="178" y="138" width="130" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="243" y="153" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#C2410C">🤖 AI 协助：拓宽灵感角度</text>
+  <text x="48" y="182" class="f" font-size="11.5" fill="#475569">观察校园/生活困扰，写出想解决的具体问题</text>
+
+  <line x1="324" y1="141" x2="352" y2="141" stroke="#475569" stroke-width="2.4" marker-end="url(#arPbl)"/>
+
+  <!-- Step 2 -->
+  <rect x="357" y="84" width="286" height="114" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="371" y="96" width="32" height="32" rx="16" fill="#2563EB"/>
+  <text x="387" y="117" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="413" y="117" class="f" font-size="15" font-weight="700" fill="#0F172A">调研搜集 · 核验资料</text>
+  <rect x="371" y="138" width="124" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="433" y="153" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#1D4ED8">👤 人类主导：采访与查一手</text>
+  <rect x="501" y="138" width="130" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="566" y="153" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#C2410C">🤖 AI 协助：列提纲理笔记</text>
+  <text x="371" y="182" class="f" font-size="11.5" fill="#475569">设计问卷、实地记录，三步查证法过滤幻觉</text>
+
+  <line x1="647" y1="141" x2="675" y2="141" stroke="#475569" stroke-width="2.4" marker-end="url(#arPbl)"/>
+
+  <!-- Step 3 -->
+  <rect x="680" y="84" width="286" height="114" rx="14" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+  <rect x="694" y="96" width="32" height="32" rx="16" fill="#F97316"/>
+  <text x="710" y="117" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="736" y="117" class="f" font-size="15" font-weight="700" fill="#0F172A">架构规划 · 蓝图分工</text>
+  <rect x="694" y="138" width="124" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="756" y="153" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#1D4ED8">👤 人类主导：拍板结构创意</text>
+  <rect x="824" y="138" width="130" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="889" y="153" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#C2410C">🤖 AI 协助：生成计划表</text>
+  <text x="694" y="182" class="f" font-size="11.5" fill="#475569">定出脚本分镜、时间表和小组角色分工</text>
+
+  <line x1="823" y1="202" x2="823" y2="226" stroke="#475569" stroke-width="2.4" marker-end="url(#arPbl)"/>
+
+  <!-- Step 4 -->
+  <rect x="680" y="232" width="286" height="114" rx="14" fill="#FFFFFF" stroke="#CA8A04" stroke-width="2"/>
+  <rect x="694" y="244" width="32" height="32" rx="16" fill="#CA8A04"/>
+  <text x="710" y="265" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="736" y="265" class="f" font-size="15" font-weight="700" fill="#0F172A">制作原型 · 人机共创</text>
+  <rect x="694" y="286" width="124" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="756" y="301" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#1D4ED8">👤 人类主导：核心创作审美</text>
+  <rect x="824" y="286" width="130" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="889" y="301" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#C2410C">🤖 AI 协助：配图/代码/草稿</text>
+  <text x="694" y="330" class="f" font-size="11.5" fill="#475569">做出初版绘本、科普展板、播客或智能体</text>
+
+  <line x1="675" y1="289" x2="647" y2="289" stroke="#475569" stroke-width="2.4" marker-end="url(#arPbl)"/>
+
+  <!-- Step 5 -->
+  <rect x="357" y="232" width="286" height="114" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="371" y="244" width="32" height="32" rx="16" fill="#7C3AED"/>
+  <text x="387" y="265" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="413" y="265" class="f" font-size="15" font-weight="700" fill="#0F172A">互评打磨 · 纠错升级</text>
+  <rect x="371" y="286" width="124" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="433" y="301" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#1D4ED8">👤 人类主导：同学反馈修改</text>
+  <rect x="501" y="286" width="130" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="566" y="301" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#C2410C">🤖 AI 协助：红队模拟挑刺</text>
+  <text x="371" y="330" class="f" font-size="11.5" fill="#475569">检查逻辑漏洞、字号版权与 AI 内容标注</text>
+
+  <line x1="352" y1="289" x2="324" y2="289" stroke="#475569" stroke-width="2.4" marker-end="url(#arPbl)"/>
+
+  <!-- Step 6 -->
+  <rect x="34" y="232" width="286" height="114" rx="14" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2"/>
+  <rect x="48" y="244" width="32" height="32" rx="16" fill="#0284C7"/>
+  <text x="64" y="265" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">6</text>
+  <text x="90" y="265" class="f" font-size="15" font-weight="700" fill="#0F172A">路演发布 · 诚实复盘</text>
+  <rect x="48" y="286" width="124" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="110" y="301" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#1D4ED8">👤 人类主导：演讲答辩反思</text>
+  <rect x="178" y="286" width="130" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="243" y="301" text-anchor="middle" class="f" font-size="10.8" font-weight="700" fill="#C2410C">🤖 AI 协助：模拟评委提问</text>
+  <text x="48" y="330" class="f" font-size="11.5" fill="#475569">公开标注 AI 辅助范围，总结下一次新问题</text>
+
+  <path d="M 34 289 Q 12 215 34 141" fill="none" stroke="#14B8A6" stroke-width="2.4" stroke-dasharray="5,4" marker-end="url(#arPbl)"/>
+  <text x="500" y="372" text-anchor="middle" class="f" font-size="12" fill="#475569">合规提醒：涉及使用生成式 AI 辅助制作的图片、音频、视频对外展示时，记得保留显式与隐式标识（参考 GB 45438-2025）！</text>
+</svg>

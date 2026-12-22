@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="55%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.40"/>
+    </linearGradient>
+    <linearGradient id="robotBlue5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="sh5" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F766E" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg5)"/>
+
+  <!-- Background Split Aura -->
+  <circle cx="240" cy="340" r="240" fill="#FEE2E2" opacity="0.42"/>
+  <circle cx="880" cy="340" r="290" fill="#CCFBF1" opacity="0.45"/>
+  <ellipse cx="835" cy="590" rx="250" ry="26" fill="#CBD5E1" opacity="0.4"/>
+
+  <!-- Left Deflected Red Warning Bubbles -->
+  <!-- Bubble 1: Key/Lock (Privacy) -->
+  <g filter="url(#sh5)" transform="translate(230,175) rotate(-12)">
+    <circle r="64" fill="#FFFFFF" stroke="#EF4444" stroke-width="4" stroke-dasharray="10 7"/>
+    <circle r="52" fill="#FEF2F2"/>
+    <path d="M-16,-6 L-16,-18 A16,16 0 0,1 16,-18 L16,-6" fill="none" stroke="#DC2626" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-24" y="-8" width="48" height="36" rx="8" fill="#EF4444" stroke="#991B1B" stroke-width="2.6"/>
+    <circle cx="0" cy="7" r="5" fill="#FEF2F2"/>
+    <rect x="-2.5" y="10" width="5" height="9" rx="2" fill="#FEF2F2"/>
+    <!-- Red bounce lines -->
+    <path d="M74,10 L105,22 M76,-12 L100,-28" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bubble 2: Mask (Deepfake) -->
+  <g filter="url(#sh5)" transform="translate(185,355) rotate(8)">
+    <circle r="64" fill="#FFFFFF" stroke="#F97316" stroke-width="4" stroke-dasharray="10 7"/>
+    <circle r="52" fill="#FFF7ED"/>
+    <path d="M-30,-16 Q0,-26 30,-16 L24,14 Q0,34 -24,14 Z" fill="#FB923C" stroke="#9A3412" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M-18,-2 Q-11,-9 -4,-2 M4,-2 Q11,-9 18,-2" fill="none" stroke="#7C2D12" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M-12,15 Q0,6 12,15" fill="none" stroke="#7C2D12" stroke-width="3" stroke-linecap="round"/>
+    <path d="M72,0 L110,-4 M68,24 L98,38" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bubble 3: Crooked Magnifying Glass (Fake Info) -->
+  <g filter="url(#sh5)" transform="translate(265,520) rotate(-6)">
+    <circle r="58" fill="#FFFFFF" stroke="#EF4444" stroke-width="4" stroke-dasharray="10 7"/>
+    <circle r="46" fill="#FEF2F2"/>
+    <circle cx="-6" cy="-8" r="20" fill="#FECACA" stroke="#DC2626" stroke-width="5"/>
+    <line x1="8" y1="8" x2="26" y2="26" stroke="#991B1B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-13,-15 L1,-1 M1,-15 L-13,-1" stroke="#B91C1C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M68,-14 L98,-32" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Central Large Glowing Mint-Teal Shield Barrier -->
+  <g filter="url(#sh5)">
+    <path d="M510,85 C430,130 390,220 390,340 C390,468 446,558 518,608 C590,558 625,468 625,340 C625,220 582,130 510,85 Z"
+          fill="none" stroke="#14B8A6" stroke-width="20" opacity="0.22"/>
+    <path d="M510,98 C438,140 402,226 402,340 C402,460 452,542 518,590 C578,542 612,460 612,340 C612,226 574,140 510,98 Z"
+          fill="url(#shieldGrad)" stroke="#0F766E" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Inner hex lattice pattern -->
+    <path d="M510,132 L548,154 L548,198 L510,220 L472,198 L472,154 Z" fill="#FFFFFF" opacity="0.28"/>
+    <path d="M510,260 L548,282 L548,326 L510,348 L472,326 L472,282 Z" fill="#FFFFFF" opacity="0.24"/>
+    <path d="M510,388 L548,410 L548,454 L510,476 L472,454 L472,410 Z" fill="#FFFFFF" opacity="0.20"/>
+    <!-- Gloss arc -->
+    <path d="M446,184 Q422,265 426,356" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+    <!-- Shield center checkmark medallion -->
+    <circle cx="510" cy="340" r="44" fill="#FFFFFF" stroke="#0F766E" stroke-width="4.5"/>
+    <path d="M489,341 L504,356 L533,322" fill="none" stroke="#14B8A6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Confident Chinese Student behind shield -->
+  <g filter="url(#sh5)" transform="translate(770,400)">
+    <!-- Backpack -->
+    <rect x="-66" y="-22" width="38" height="118" rx="16" fill="#F97316" stroke="#7C2D12" stroke-width="3.2"/>
+    <!-- Legs & Shoes -->
+    <rect x="-32" y="106" width="28" height="68" rx="10" fill="#1E3A8A" stroke="#0F172A" stroke-width="3"/>
+    <rect x="10" y="106" width="28" height="68" rx="10" fill="#1E3A8A" stroke="#0F172A" stroke-width="3"/>
+    <ellipse cx="-20" cy="176" rx="22" ry="11" fill="#F97316" stroke="#7C2D12" stroke-width="2.8"/>
+    <ellipse cx="22" cy="176" rx="22" ry="11" fill="#F97316" stroke="#7C2D12" stroke-width="2.8"/>
+    <!-- Torso (jacket) -->
+    <rect x="-50" y="-28" width="106" height="142" rx="34" fill="#2563EB" stroke="#1E3A8A" stroke-width="3.5"/>
+    <rect x="-18" y="-24" width="42" height="134" rx="10" fill="#FFFDF7"/>
+    <rect x="-14" y="18" width="34" height="18" rx="6" fill="#FACC15"/>
+    <!-- Confident Raised Arms -->
+    <path d="M-46,10 L-96,-34" stroke="#1E3A8A" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-46,10 L-96,-34" stroke="#2563EB" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="-100" cy="-38" r="14" fill="#FCD9B6" stroke="#7C2D12" stroke-width="2.6"/>
+    <path d="M52,10 L96,40" stroke="#1E3A8A" stroke-width="22" stroke-linecap="round"/>
+    <path d="M52,10 L96,40" stroke="#2563EB" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="100" cy="43" r="14" fill="#FCD9B6" stroke="#7C2D12" stroke-width="2.6"/>
+    <!-- Head -->
+    <circle cx="2" cy="-84" r="58" fill="#FCD9B6" stroke="#7C2D12" stroke-width="3.4"/>
+    <!-- Dark neat hair -->
+    <path d="M-56,-92 C-58,-154 62,-154 60,-92 C48,-112 24,-118 0,-112 C-24,-118 -46,-110 -56,-92 Z" fill="#1E293B"/>
+    <!-- Friendly eyes & smile -->
+    <circle cx="-18" cy="-82" r="5.5" fill="#0F172A"/>
+    <circle cx="22" cy="-82" r="5.5" fill="#0F172A"/>
+    <circle cx="-16" cy="-84" r="1.8" fill="#FFFFFF"/>
+    <circle cx="24" cy="-84" r="1.8" fill="#FFFFFF"/>
+    <circle cx="-30" cy="-68" r="8" fill="#FB7185" opacity="0.4"/>
+    <circle cx="34" cy="-68" r="8" fill="#FB7185" opacity="0.4"/>
+    <path d="M-12,-62 Q2,-48 16,-62" fill="none" stroke="#7C2D12" stroke-width="3.6" stroke-linecap="round"/>
+    <!-- Cute headphones resting on neck -->
+    <path d="M-36,-32 Q2,-18 40,-32" fill="none" stroke="#14B8A6" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="-34" cy="-32" r="12" fill="#0F766E" stroke="#FFFFFF" stroke-width="2.5"/>
+    <circle cx="38" cy="-32" r="12" fill="#0F766E" stroke="#FFFFFF" stroke-width="2.5"/>
+  </g>
+
+  <!-- Original Cute Robot beside Student -->
+  <g filter="url(#sh5)" transform="translate(965,360) scale(0.86)">
+    <ellipse cx="0" cy="134" rx="28" ry="10" fill="#F97316" opacity="0.28"/>
+    <path d="M-14,116 Q0,142 14,116 Z" fill="#FACC15"/>
+    <rect x="-50" y="34" width="100" height="86" rx="38" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.8"/>
+    <rect x="-26" y="58" width="52" height="30" rx="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.4"/>
+    <path d="M-54,60 Q-84,34 -76,12" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-54,60 Q-84,34 -76,12" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <path d="M54,60 Q82,78 74,98" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linecap="round"/>
+    <path d="M54,60 Q82,78 74,98" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <line x1="-38" y1="-82" x2="-46" y2="-106" stroke="#1E3A8A" stroke-width="3.8" stroke-linecap="round"/>
+    <circle cx="-48" cy="-112" r="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.8"/>
+    <line x1="38" y1="-82" x2="46" y2="-106" stroke="#1E3A8A" stroke-width="3.8" stroke-linecap="round"/>
+    <circle cx="48" cy="-112" r="8" fill="#3B82F6" stroke="#1E3A8A" stroke-width="2.8"/>
+    <rect x="-86" y="-50" width="22" height="50" rx="11" fill="url(#robotBlue5)" stroke="#1E3A8A" stroke-width="3"/>
+    <rect x="64" y="-50" width="22" height="50" rx="11" fill="url(#robotBlue5)" stroke="#1E3A8A" stroke-width="3"/>
+    <rect x="-72" y="-88" width="144" height="122" rx="52" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.8"/>
+    <path d="M-56,-56 C-42,-88 42,-88 56,-56 C30,-68 -30,-68 -56,-56 Z" fill="#2563EB"/>
+    <rect x="-54" y="-58" width="108" height="72" rx="28" fill="#0F172A"/>
+    <path d="M-32,-24 Q-20,-39 -8,-24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M8,-24 Q20,-39 32,-24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-12,-6 Q0,6 12,-6" fill="none" stroke="#5EEAD4" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Safe Stars, Open Book & Check Badge floating inside the shield side -->
+  <g filter="url(#sh5)">
+    <!-- Open Book -->
+    <g transform="translate(880,152) rotate(-8)">
+      <path d="M0,12 Q-26,0 -52,12 L-52,-28 Q-26,-40 0,-28 Z" fill="#FFFFFF" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M0,12 Q26,0 52,12 L52,-28 Q26,-40 0,-28 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+      <line x1="-38" y1="-12" x2="-12" y2="-16" stroke="#93C5FD" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="12" y1="-16" x2="38" y2="-12" stroke="#93C5FD" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <!-- Green check medallion -->
+    <circle cx="1065" cy="185" r="28" fill="#DCFCE7" stroke="#16A34A" stroke-width="3.5"/>
+    <path d="M1052,185 L1061,194 L1079,174" fill="none" stroke="#16A34A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Glowing Star -->
+    <path d="M710,165 l8,20 l20,8 l-20,8 l-8,20 l-8,-20 l-20,-8 l20,-8 z" fill="#FACC15" stroke="#CA8A04" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M1085,495 l6,15 l15,6 l-15,6 l-6,15 l-6,-15 l-15,-6 l15,-6 z" fill="#FACC15"/>
+  </g>
+</svg>

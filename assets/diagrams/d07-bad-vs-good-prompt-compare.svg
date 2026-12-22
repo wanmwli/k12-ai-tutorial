@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="420" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">一眼看穿差距：青铜模糊提问 vs 王者精准提问</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">同样是 10 秒钟敲出的话，多交代几个关键信息，收到的回答天差地别</text>
+
+  <!-- Column Headers -->
+  <rect x="28" y="80" width="444" height="36" rx="10" fill="#DC2626"/>
+  <text x="250" y="103" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">✕ 青铜模糊提问（容易踩坑）</text>
+
+  <rect x="528" y="80" width="444" height="36" rx="10" fill="#16A34A"/>
+  <text x="750" y="103" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">✓ 王者 R-C-T-F 提问（真正变聪明）</text>
+
+  <!-- Case 1: Math -->
+  <rect x="28" y="128" width="444" height="128" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
+  <text x="46" y="151" class="f" font-size="12.5" font-weight="700" fill="#991B1B">场景 1 · 数学应用题（鸡兔同笼）</text>
+  <rect x="46" y="160" width="408" height="34" rx="8" fill="#FFFFFF" stroke="#FECACA"/>
+  <text x="58" y="182" class="f" font-size="12.4" fill="#1E293B">你问：“鸡兔同笼 10 个头 28 条腿，各几只？”</text>
+  <text x="46" y="216" class="f" font-size="11.8" fill="#7F1D1D">
+    <tspan x="46" dy="0">结果：AI 啪一下直接甩出完整方程和答案 6 鸡 4 兔。</tspan>
+    <tspan x="46" dy="19">后果：抄得飞快，但明天考场换个数字你还是不会！</tspan>
+  </text>
+
+  <line x1="478" y1="192" x2="520" y2="192" stroke="#2563EB" stroke-width="3" marker-end="url(#arB)"/>
+
+  <rect x="528" y="128" width="444" height="128" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.8"/>
+  <text x="546" y="151" class="f" font-size="12.5" font-weight="700" fill="#166534">场景 1 · 升级后（不剧透教练）</text>
+  <rect x="546" y="160" width="408" height="44" rx="8" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="558" y="179" class="f" font-size="11.5" fill="#1E293B">
+    <tspan x="558" dy="0">“我是四年级学生，请先别给答案！用‘假设全是鸡’的</tspan>
+    <tspan x="558" dy="17">画图法提示我第一步该算什么，等我回复再往下讲。”</tspan>
+  </text>
+  <text x="546" y="224" class="f" font-size="11.8" fill="#14532D">
+    <tspan x="546" dy="0">结果：你自己推出“少 12 条腿 → 换 6 只？再验算！”，</tspan>
+    <tspan x="546" dy="19">真本事稳稳装进自己脑子里！</tspan>
+  </text>
+
+  <!-- Case 2: Chinese Essay -->
+  <rect x="28" y="268" width="444" height="128" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
+  <text x="46" y="291" class="f" font-size="12.5" font-weight="700" fill="#991B1B">场景 2 · 语文作文评改</text>
+  <rect x="46" y="300" width="408" height="34" rx="8" fill="#FFFFFF" stroke="#FECACA"/>
+  <text x="58" y="322" class="f" font-size="12.4" fill="#1E293B">你问：“帮我改一下这篇作文。”</text>
+  <text x="46" y="356" class="f" font-size="11.8" fill="#7F1D1D">
+    <tspan x="46" dy="0">结果：AI 顺手整篇重写，满屏华丽辞藻和模板套话。</tspan>
+    <tspan x="46" dy="19">后果：完全不像你的声音，老师一眼看出不是本人！</tspan>
+  </text>
+
+  <line x1="478" y1="332" x2="520" y2="332" stroke="#2563EB" stroke-width="3" marker-end="url(#arB)"/>
+
+  <rect x="528" y="268" width="444" height="128" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.8"/>
+  <text x="546" y="291" class="f" font-size="12.5" font-weight="700" fill="#166534">场景 2 · 升级后（五感追问放大镜）</text>
+  <rect x="546" y="300" width="408" height="44" rx="8" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="558" y="319" class="f" font-size="11.5" fill="#1E293B">
+    <tspan x="558" dy="0">“不要重写！先夸我 2 句写得真的句子，再找出 3 处</tspan>
+    <tspan x="558" dy="17">干巴巴的地方，用五感问题引导我自己补充细节。”</tspan>
+  </text>
+  <text x="546" y="364" class="f" font-size="11.8" fill="#14532D">
+    <tspan x="546" dy="0">结果：补进了“煎锅滋啦作响”“差点吓掉锅铲”的真画面，</tspan>
+    <tspan x="546" dy="19">既保住原创真实感，文采又明显升级！</tspan>
+  </text>
+</svg>

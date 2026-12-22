@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arDk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arGr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arRd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="410" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="38" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">AI 回答“三步查证法”防幻觉决策流程图</text>
+  <text x="500" y="61" text-anchor="middle" class="f" font-size="13" fill="#475569">看到自信满满的 AI 回答时，先别急着抄进笔记或演讲稿，按顺序过三道安检门</text>
+
+  <rect x="28" y="138" width="128" height="84" rx="14" fill="#0F172A"/>
+  <text x="92" y="172" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">收到 AI 回答</text>
+  <text x="92" y="194" text-anchor="middle" class="f" font-size="11.2" fill="#CBD5E1">数据 / 史实 / 公式</text>
+  <text x="92" y="210" text-anchor="middle" class="f" font-size="11.2" fill="#CBD5E1">名言 / 书目 / 法规</text>
+
+  <line x1="160" y1="180" x2="188" y2="180" stroke="#475569" stroke-width="2.5" marker-end="url(#arDk)"/>
+
+  <rect x="194" y="102" width="196" height="156" rx="14" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2.2"/>
+  <rect x="194" y="102" width="196" height="36" rx="12" fill="#14B8A6"/>
+  <rect x="194" y="124" width="196" height="14" fill="#14B8A6"/>
+  <text x="292" y="126" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#FFFFFF">安检门 1 · 常识逻辑体检</text>
+  <text x="210" y="160" class="f" font-size="12" fill="#1E293B">
+    <tspan x="210" dy="0">• 时间线前后矛盾吗？</tspan>
+    <tspan x="210" dy="22">• 数量级离谱吗？</tspan>
+    <tspan x="210" dy="22">• 语气是否过于肯定却</tspan>
+    <tspan x="210" dy="18">  没给出任何出处？</tspan>
+  </text>
+  <text x="292" y="246" text-anchor="middle" class="f" font-size="11" font-weight="700" fill="#0F766E">警惕“一本正经胡说”</text>
+
+  <line x1="394" y1="180" x2="422" y2="180" stroke="#475569" stroke-width="2.5" marker-end="url(#arDk)"/>
+
+  <rect x="428" y="102" width="196" height="156" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.2"/>
+  <rect x="428" y="102" width="196" height="36" rx="12" fill="#2563EB"/>
+  <rect x="428" y="124" width="196" height="14" fill="#2563EB"/>
+  <text x="526" y="126" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#FFFFFF">安检门 2 · 权威一手核验</text>
+  <text x="444" y="160" class="f" font-size="12" fill="#1E293B">
+    <tspan x="444" dy="0">• 查课本与权威工具书</tspan>
+    <tspan x="444" dy="22">• 查政府/科普/高校官网</tspan>
+    <tspan x="444" dy="22">• 查原著论文与可打开</tspan>
+    <tspan x="444" dy="18">  的真实参考链接</tspan>
+  </text>
+  <text x="526" y="246" text-anchor="middle" class="f" font-size="11" font-weight="700" fill="#1D4ED8">不只信 AI 给的链接文字</text>
+
+  <line x1="628" y1="180" x2="656" y2="180" stroke="#475569" stroke-width="2.5" marker-end="url(#arDk)"/>
+
+  <rect x="662" y="102" width="186" height="156" rx="14" fill="#FFFFFF" stroke="#F97316" stroke-width="2.2"/>
+  <rect x="662" y="102" width="186" height="36" rx="12" fill="#F97316"/>
+  <rect x="662" y="124" width="186" height="14" fill="#F97316"/>
+  <text x="755" y="126" text-anchor="middle" class="f" font-size="13.5" font-weight="700" fill="#FFFFFF">安检门 3 · 交叉复核</text>
+  <text x="678" y="160" class="f" font-size="12" fill="#1E293B">
+    <tspan x="678" dy="0">• 换个问法或换个模型</tspan>
+    <tspan x="678" dy="20">  再核对一次关键点</tspan>
+    <tspan x="678" dy="22">• 算式自己动手验算</tspan>
+    <tspan x="678" dy="22">• 存疑之处请教老师</tspan>
+  </text>
+  <text x="755" y="246" text-anchor="middle" class="f" font-size="11" font-weight="700" fill="#C2410C">人类做最终裁判</text>
+
+  <path d="M 852 146 L 876 146" stroke="#0D9488" stroke-width="2.4" marker-end="url(#arGr)"/>
+  <path d="M 852 180 L 876 180" stroke="#CA8A04" stroke-width="2.4" marker-end="url(#arDk)"/>
+  <path d="M 852 214 L 876 214" stroke="#DC2626" stroke-width="2.4" marker-end="url(#arRd)"/>
+
+  <rect x="882" y="110" width="94" height="44" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <text x="929" y="129" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#047857">✓ 采纳</text>
+  <text x="929" y="145" text-anchor="middle" class="f" font-size="10.2" fill="#065F46">核实并标来源</text>
+
+  <rect x="882" y="160" width="94" height="44" rx="9" fill="#FEFCE8" stroke="#EAB308" stroke-width="2"/>
+  <text x="929" y="179" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#A16207">✎ 修正</text>
+  <text x="929" y="195" text-anchor="middle" class="f" font-size="10.2" fill="#854D0E">补正局部错误</text>
+
+  <rect x="882" y="210" width="94" height="44" rx="9" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="929" y="229" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#B91C1C">✕ 丢弃</text>
+  <text x="929" y="245" text-anchor="middle" class="f" font-size="10.2" fill="#991B1B">杜撰内容勿用</text>
+
+  <path d="M 292 258 L 292 308 L 929 308 L 929 260" fill="none" stroke="#EF4444" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arRd)"/>
+  <rect x="442" y="294" width="290" height="28" rx="14" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="587" y="313" text-anchor="middle" class="f" font-size="11.5" font-weight="700" fill="#B91C1C">任一关发现明显造假或查无此据 → 直接标记并核实/丢弃</text>
+
+  <rect x="28" y="338" width="948" height="48" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="502" y="359" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#0F766E">反常识提示：AI 说“我非常确定”“根据权威报告”并不等于它真的核实过！</text>
+  <text x="502" y="377" text-anchor="middle" class="f" font-size="11.8" fill="#334155">最好的习惯：把 AI 当作“博学但偶尔爱编故事的实习助理”，重要结论永远由你用一手资料敲定。</text>
+</svg>

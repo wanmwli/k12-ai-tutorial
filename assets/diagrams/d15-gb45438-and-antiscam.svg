@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="420" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">看懂两张安全牌：GB 45438-2025 标识 &amp; 防换脸诈骗三招</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">对外发作品要坦诚留标，接到急电视频要冷静验真</text>
+
+  <!-- Left Half: GB 45438-2025 -->
+  <rect x="28" y="82" width="466" height="312" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="44" y="96" width="268" height="30" rx="15" fill="#2563EB"/>
+  <text x="178" y="116" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">📜 GB 45438-2025 双重内容标识</text>
+
+  <!-- Mock Image Card showing explicit & implicit marks -->
+  <rect x="52" y="142" width="418" height="148" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <!-- Mini landscape picture -->
+  <rect x="66" y="156" width="184" height="118" rx="8" fill="#DBEAFE"/>
+  <circle cx="104" cy="186" r="14" fill="#FACC15"/>
+  <polygon points="66,274 128,214 178,274" fill="#14B8A6"/>
+  <polygon points="136,274 198,224 250,274" fill="#0D9488"/>
+  <!-- Explicit badge -->
+  <rect x="172" y="246" width="70" height="20" rx="4" fill="#0F172A" opacity="0.82"/>
+  <text x="207" y="260" text-anchor="middle" class="f" font-size="10.2" font-weight="700" fill="#FFFFFF">AI 生成</text>
+
+  <!-- Callout annotations -->
+  <rect x="266" y="156" width="190" height="54" rx="8" fill="#CCFBF1" stroke="#14B8A6" stroke-width="1.6"/>
+  <text x="278" y="176" class="f" font-size="12" font-weight="700" fill="#0F766E">👁️ 显式标识（明处可见）</text>
+  <text x="278" y="196" class="f" font-size="10.8" fill="#1E293B">角标水印、片头提示、文字声明</text>
+
+  <rect x="266" y="220" width="190" height="54" rx="8" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1.6"/>
+  <text x="278" y="240" class="f" font-size="12" font-weight="700" fill="#6D28D9">🔐 隐式标识（文件内元数据）</text>
+  <text x="278" y="260" class="f" font-size="10.8" fill="#1E293B">机器可读“数字身份证”溯源</text>
+
+  <!-- Prohibition Bar -->
+  <rect x="52" y="304" width="418" height="72" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
+  <text x="68" y="328" class="f" font-size="12.5" font-weight="700" fill="#B91C1C">⛔ 严禁恶意删除、篡改、伪造或隐匿标识！</text>
+  <text x="68" y="350" class="f" font-size="11.2" fill="#7F1D1D">
+    <tspan x="68" dy="0">不要裁掉角标或用去水印工具伪装成纯手绘参赛，</tspan>
+    <tspan x="68" dy="17">诚实标注“AI 辅助了哪一步”才最受尊重！</tspan>
+  </text>
+
+  <!-- Right Half: Anti-Deepfake 3 Steps -->
+  <rect x="510" y="82" width="462" height="312" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+  <rect x="526" y="96" width="268" height="30" rx="15" fill="#EA580C"/>
+  <text x="660" y="116" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#FFFFFF">🚨 防 Deepfake 换脸拟声三招</text>
+
+  <text x="530" y="148" class="f" font-size="11.8" fill="#9A3412">接到“爸妈/老师”急电或视频说要验证码/转钱？照做这 3 步：</text>
+
+  <!-- Step 1 -->
+  <rect x="528" y="160" width="426" height="58" rx="10" fill="#FFFFFF" stroke="#FB923C" stroke-width="1.8"/>
+  <circle cx="556" cy="189" r="16" fill="#EA580C"/>
+  <text x="556" y="194" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="584" y="183" class="f" font-size="13" font-weight="700" fill="#9A3412">立刻挂断，主动回拨核实</text>
+  <text x="584" y="203" class="f" font-size="11.2" fill="#475569">不回拨来电号码，用自己通讯录早已存好的真实号码打回去</text>
+
+  <line x1="741" y1="220" x2="741" y2="232" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arS)"/>
+
+  <!-- Step 2 -->
+  <rect x="528" y="236" width="426" height="58" rx="10" fill="#FFFFFF" stroke="#FB923C" stroke-width="1.8"/>
+  <circle cx="556" cy="265" r="16" fill="#EA580C"/>
+  <text x="556" y="270" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="584" y="259" class="f" font-size="13" font-weight="700" fill="#9A3412">对提前约好的“家庭防伪暗号”</text>
+  <text x="584" y="279" class="f" font-size="11.2" fill="#475569">如：“阳台那盆植物叫啥？”“上周日去哪了？”骗子绝对答不上</text>
+
+  <line x1="741" y1="296" x2="741" y2="308" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arS)"/>
+
+  <!-- Step 3 -->
+  <rect x="528" y="312" width="426" height="64" rx="10" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+  <circle cx="556" cy="344" r="16" fill="#16A34A"/>
+  <text x="556" y="349" text-anchor="middle" class="f" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="584" y="336" class="f" font-size="13" font-weight="700" fill="#166534">第一时间告诉身边真实大人</text>
+  <text x="584" y="357" class="f" font-size="11.2" fill="#334155">凡提“验证码、转账、独自出门见面”，统统暂停并找监护人/老师！</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+    <marker id="arG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arBl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arOr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="430" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="38" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">传统程序 vs 机器学习 vs 生成式大模型：三轨工作机制</text>
+  <text x="500" y="61" text-anchor="middle" class="f" font-size="13" fill="#475569">三条轨道秒懂“死板执行规则”与“自己从数据学规律”的本质区别</text>
+
+  <!-- Track 1 -->
+  <rect x="28" y="84" width="944" height="96" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+  <rect x="44" y="100" width="144" height="64" rx="10" fill="#475569"/>
+  <text x="116" y="128" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">① 传统程序</text>
+  <text x="116" y="149" text-anchor="middle" class="f" font-size="11.5" fill="#E2E8F0">人类写死规则</text>
+  <rect x="216" y="104" width="166" height="56" rx="9" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="299" y="127" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1E293B">人类写规则 + 数据</text>
+  <text x="299" y="147" text-anchor="middle" class="f" font-size="11" fill="#475569">如果温度&gt;28°C就开空调</text>
+  <line x1="386" y1="132" x2="424" y2="132" stroke="#475569" stroke-width="2.2" marker-end="url(#arG)"/>
+  <rect x="430" y="104" width="150" height="56" rx="9" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+  <text x="505" y="128" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#0F172A">电脑严格执行</text>
+  <text x="505" y="147" text-anchor="middle" class="f" font-size="11" fill="#334155">一步不错，不会变通</text>
+  <line x1="584" y1="132" x2="622" y2="132" stroke="#475569" stroke-width="2.2" marker-end="url(#arG)"/>
+  <rect x="628" y="104" width="136" height="56" rx="9" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="696" y="128" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1E293B">固定确定答案</text>
+  <text x="696" y="147" text-anchor="middle" class="f" font-size="11" fill="#475569">启动制冷</text>
+  <rect x="782" y="104" width="174" height="56" rx="9" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="794" y="126" class="f" font-size="11.5" font-weight="700" fill="#334155">典型例子</text>
+  <text x="794" y="146" class="f" font-size="11.2" fill="#475569">计算器、闹钟、自动门</text>
+
+  <!-- Track 2 -->
+  <rect x="28" y="196" width="944" height="96" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.8"/>
+  <rect x="44" y="212" width="144" height="64" rx="10" fill="#2563EB"/>
+  <text x="116" y="240" text-anchor="middle" class="f" font-size="15" font-weight="700" fill="#FFFFFF">② 机器学习</text>
+  <text x="116" y="261" text-anchor="middle" class="f" font-size="11.5" fill="#DBEAFE">从例子里找规律</text>
+  <rect x="216" y="216" width="166" height="56" rx="9" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="299" y="239" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1D4ED8">大量数据 + 答案标签</text>
+  <text x="299" y="259" text-anchor="middle" class="f" font-size="11" fill="#475569">10万张标好猫/狗的照片</text>
+  <line x1="386" y1="244" x2="424" y2="244" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arBl)"/>
+  <rect x="430" y="216" width="150" height="56" rx="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="505" y="240" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#1E3A8A">训练并调整参数</text>
+  <text x="505" y="259" text-anchor="middle" class="f" font-size="11" fill="#1E40AF">反复试错总结特征</text>
+  <line x1="584" y1="244" x2="622" y2="244" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arBl)"/>
+  <rect x="628" y="216" width="136" height="56" rx="9" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="696" y="240" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#1D4ED8">自动生成“规则”</text>
+  <text x="696" y="259" text-anchor="middle" class="f" font-size="11" fill="#475569">分类 / 预测判断</text>
+  <rect x="782" y="216" width="174" height="56" rx="9" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="794" y="238" class="f" font-size="11.5" font-weight="700" fill="#1D4ED8">典型例子</text>
+  <text x="794" y="258" class="f" font-size="11.2" fill="#334155">垃圾邮件拦截、拍照识花</text>
+
+  <!-- Track 3 -->
+  <rect x="28" y="308" width="944" height="98" rx="14" fill="#FFF7ED" stroke="#F97316" stroke-width="1.8"/>
+  <rect x="44" y="325" width="144" height="64" rx="10" fill="#EA580C"/>
+  <text x="116" y="352" text-anchor="middle" class="f" font-size="14.5" font-weight="700" fill="#FFFFFF">③ 生成式大模型</text>
+  <text x="116" y="373" text-anchor="middle" class="f" font-size="11.5" fill="#FFEDD5">理解上下文并创作</text>
+  <rect x="216" y="329" width="166" height="56" rx="9" fill="#FFFFFF" stroke="#FB923C" stroke-width="1.5"/>
+  <text x="299" y="352" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#C2410C">海量图文 + 人类反馈</text>
+  <text x="299" y="372" text-anchor="middle" class="f" font-size="11" fill="#475569">百科书籍、代码与对话</text>
+  <line x1="386" y1="357" x2="424" y2="357" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arOr)"/>
+  <rect x="430" y="329" width="150" height="56" rx="9" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="505" y="353" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#7C2D12">预训练 + 对齐微调</text>
+  <text x="505" y="372" text-anchor="middle" class="f" font-size="11" fill="#9A3412">学会语言规律与偏好</text>
+  <line x1="584" y1="357" x2="622" y2="357" stroke="#EA580C" stroke-width="2.2" marker-end="url(#arOr)"/>
+  <rect x="628" y="329" width="136" height="56" rx="9" fill="#FFFFFF" stroke="#FB923C" stroke-width="1.5"/>
+  <text x="696" y="353" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#C2410C">生成全新内容</text>
+  <text x="696" y="372" text-anchor="middle" class="f" font-size="11" fill="#475569">文章、代码、图音视频</text>
+  <rect x="782" y="329" width="174" height="56" rx="9" fill="#FFFFFF" stroke="#FED7AA"/>
+  <text x="794" y="351" class="f" font-size="11.5" font-weight="700" fill="#C2410C">典型例子</text>
+  <text x="794" y="371" class="f" font-size="11.2" fill="#334155">AI 对话助手、文生图工具</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Alibaba PuHuiTi', 'PingFang SC', 'Hiragino Sans GB', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="470" rx="18" fill="#FFFDF7" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="500" y="36" text-anchor="middle" class="f" font-size="22" font-weight="700" fill="#0F172A">一张图看懂：AI 四层“俄罗斯套娃”与 70 年冒险时间轴</text>
+  <text x="500" y="59" text-anchor="middle" class="f" font-size="13" fill="#475569">分清新闻里最常出现的 4 个缩写，以及今天的大模型是怎么一步步接力出来的</text>
+
+  <!-- Top Section: Nesting Dolls -->
+  <rect x="44" y="78" width="912" height="214" rx="22" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.6"/>
+  <text x="70" y="106" class="f" font-size="15.5" font-weight="700" fill="#1D4ED8">第 1 层 · 人工智能 AI（Artificial Intelligence）—— 最大外层</text>
+  <text x="70" y="126" class="f" font-size="12" fill="#334155">凡能让机器表现出“像人一样感知、推断、下棋或创作”的技术，都在这个大娃娃里</text>
+
+  <rect x="136" y="138" width="794" height="142" rx="18" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2.4"/>
+  <text x="160" y="164" class="f" font-size="14.5" font-weight="700" fill="#0F766E">第 2 层 · 机器学习 ML（Machine Learning）</text>
+  <text x="500" y="164" class="f" font-size="11.8" fill="#475569">不靠人写死规则，让机器自己从大量数据样本里总结规律</text>
+
+  <rect x="242" y="176" width="664" height="92" rx="15" fill="#FFF7ED" stroke="#F97316" stroke-width="2.2"/>
+  <text x="266" y="200" class="f" font-size="13.8" font-weight="700" fill="#C2410C">第 3 层 · 深度学习 DL（Deep Learning）</text>
+  <text x="556" y="200" class="f" font-size="11.4" fill="#475569">多层人工神经网络，擅长看图、听声、翻译</text>
+
+  <rect x="358" y="212" width="522" height="44" rx="12" fill="#FEF08A" stroke="#CA8A04" stroke-width="2.2"/>
+  <text x="619" y="239" text-anchor="middle" class="f" font-size="13.2" font-weight="700" fill="#713F12">第 4 层 · 大语言模型 LLM / 生成式 AI（读完海量书，能写能画能编程！）</text>
+
+  <!-- Bottom Section: 70-Year Timeline -->
+  <text x="500" y="324" text-anchor="middle" class="f" font-size="15.5" font-weight="700" fill="#0F172A">AI 70 多年简明接力时间轴（不是突然变出来的魔法）</text>
+
+  <!-- Horizontal spine -->
+  <line x1="78" y1="366" x2="922" y2="366" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Node 1: 1950 -->
+  <circle cx="96" cy="366" r="11" fill="#14B8A6" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="96" y="346" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#0F766E">1950</text>
+  <text x="96" y="394" text-anchor="middle" class="f" font-size="11.4" font-weight="700" fill="#1E293B">图灵测试</text>
+  <text x="96" y="412" text-anchor="middle" class="f" font-size="10.2" fill="#475569">首次发问：机器</text>
+  <text x="96" y="427" text-anchor="middle" class="f" font-size="10.2" fill="#475569">能不能会思考？</text>
+
+  <!-- Node 2: 1956 -->
+  <circle cx="248" cy="366" r="11" fill="#0EA5E9" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="248" y="346" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#0369A1">1956</text>
+  <text x="248" y="394" text-anchor="middle" class="f" font-size="11.4" font-weight="700" fill="#1E293B">达特茅斯会议</text>
+  <text x="248" y="412" text-anchor="middle" class="f" font-size="10.2" fill="#475569">正式定名</text>
+  <text x="248" y="427" text-anchor="middle" class="f" font-size="10.2" fill="#475569">“人工智能”</text>
+
+  <!-- Node 3: 1997 -->
+  <circle cx="400" cy="366" r="11" fill="#2563EB" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="400" y="346" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#1D4ED8">1997</text>
+  <text x="400" y="394" text-anchor="middle" class="f" font-size="11.4" font-weight="700" fill="#1E293B">深蓝赢国际象棋</text>
+  <text x="400" y="412" text-anchor="middle" class="f" font-size="10.2" fill="#475569">超快规则算力</text>
+  <text x="400" y="427" text-anchor="middle" class="f" font-size="10.2" fill="#475569">战胜人类冠军</text>
+
+  <!-- Node 4: 2012 -->
+  <circle cx="556" cy="366" r="11" fill="#7C3AED" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="556" y="346" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#6D28D9">2012</text>
+  <text x="556" y="394" text-anchor="middle" class="f" font-size="11.4" font-weight="700" fill="#1E293B">深度学习爆发</text>
+  <text x="556" y="412" text-anchor="middle" class="f" font-size="10.2" fill="#475569">大数据+GPU 让</text>
+  <text x="556" y="427" text-anchor="middle" class="f" font-size="10.2" fill="#475569">认猫认狗大提速</text>
+
+  <!-- Node 5: 2016 -->
+  <circle cx="716" cy="366" r="11" fill="#F97316" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="716" y="346" text-anchor="middle" class="f" font-size="13" font-weight="700" fill="#C2410C">2016</text>
+  <text x="716" y="394" text-anchor="middle" class="f" font-size="11.4" font-weight="700" fill="#1E293B">AlphaGo 胜围棋</text>
+  <text x="716" y="412" text-anchor="middle" class="f" font-size="10.2" fill="#475569">自我对弈强化</text>
+  <text x="716" y="427" text-anchor="middle" class="f" font-size="10.2" fill="#475569">学习下出妙手</text>
+
+  <!-- Node 6: 2022-2026 -->
+  <circle cx="888" cy="366" r="13" fill="#CA8A04" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="888" y="344" text-anchor="middle" class="f" font-size="12.5" font-weight="700" fill="#A16207">2017–2026</text>
+  <text x="888" y="394" text-anchor="middle" class="f" font-size="11.4" font-weight="700" fill="#1E293B">大模型与智能体</text>
+  <text x="888" y="412" text-anchor="middle" class="f" font-size="10.2" fill="#475569">多模态创作普及</text>
+  <text x="888" y="427" text-anchor="middle" class="f" font-size="10.2" fill="#475569">法规标识同步落地</text>
+
+  <text x="500" y="454" text-anchor="middle" class="f" font-size="11.5" fill="#64748B">三大驱动力：越来越巧妙的数学算法  +  越来越丰富的数据  +  越来越快的计算芯片</text>
+</svg>
